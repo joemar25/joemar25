@@ -1,12 +1,26 @@
 ---
-title: Offline-First Courier Mobile Application
+title: GDTMS v2 Mobile App
 summary: Unpublished case-study structure; evidence and contribution details required.
 category: Case study
 classification: Professional
 published: false
+stack:
+  - Flutter
+  - Dart
+  - SQLite
+capabilities:
+  - Offline delivery queues
+  - API synchronization
+  - Connectivity-aware coordination
 ---
 
 Authoring structure only. Active evidence and publication acceptance: PORT-006; professional disclosure: PORT-001. Do not add confidential material to this repository.
+
+## Source-reviewed scope
+
+Selected manifest and synchronization modules were reviewed December 9, 2026 in the specifically linked courier application repository. They establish Flutter/Dart, SQLite dependencies, delivery synchronization state, queued work coordination, and startup/login/reconnect synchronization triggers. The owner identifies this project as GDTMS v2 Mobile App; confirm that naming before publication because the source package uses different courier branding.
+
+This is a source review only. The application and its tests were not run, and the full source/history, individual contribution, security, media, and disclosure acceptance remain open. Public repository visibility does not establish employer permission or production reliability.
 
 ## Overview and project context
 

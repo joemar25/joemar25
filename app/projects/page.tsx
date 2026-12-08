@@ -4,6 +4,7 @@ import { PageIntro } from "@/components/page-intro";
 import { ProjectCard } from "@/components/project-card";
 import { readCollection } from "@/lib/content.mjs";
 import { projectAreas } from "@/lib/project-areas.mjs";
+import { profile } from "@/lib/profile";
 export const metadata: Metadata = { title: "Projects" };
 export default async function Projects({
   searchParams,
@@ -26,6 +27,7 @@ export default async function Projects({
           Explore implementation decisions, actual technologies, and
           verification scope alongside demos and available source code.
         </p>
+        <p>{profile.projectVisibility}</p>
       </PageIntro>
       <nav
         className="project-filters"

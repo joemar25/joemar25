@@ -1,65 +1,48 @@
 ---
-title: Desktop Synchronization and Batch Processing
+title: ITMS Desktop App
 summary: Unpublished case-study structure; evidence and contribution details required.
 category: Case study
 classification: Professional
 published: false
+stack:
+  - C#
+  - .NET
+  - WPF
+capabilities:
+  - Batch image uploads
+  - Persistent upload queues
+  - File integrity verification
+  - Progress and recovery workflows
 ---
 
-Authoring structure only. Active evidence and publication acceptance: PORT-011; professional disclosure: PORT-001. Do not add confidential material to this repository.
+Unpublished case-study material. Active evidence and publication acceptance: PORT-011; professional disclosure: PORT-001. Selected source was privately reviewed December 9, 2026; disclosure, individual contribution, runtime validation, and media acceptance remain open. Keep confidential evidence outside this repository.
 
-## Overview and project context
+## Owner-described purpose
 
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
+A C# desktop application for batch image uploads, file synchronization, and operational automation. This case study covers the ITMS Desktop App separately from ITMS DMS (Syncker).
 
-## Business problem
+## Source-reviewed engineering
 
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
+- A WPF application with a separate .NET core library.
+- Locally staged image batches and a persistent pending-upload journal.
+- Upload progress states and recovery of interrupted work after restart.
+- Destination size/hash verification and reuse of a previously verified copy during retry.
+- Duplicate filename checks within a batch and locks around concurrent queue changes.
+- Audit recording and failure feedback when delivery or tracking does not complete.
 
-## My role and responsibilities
+These are source observations, not a claim of passing runtime tests, measured processing capacity, or production impact. Test modules exist; they were not executed during this portfolio review.
 
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
+## Repository review required
 
-## Implemented solution and features
+The private repository's application manifest, uploader, and local queue were inspected. Full history, access control, complete background/UI behavior, deployment, and broader synchronization claims still need review. No private source link or operational details are intended for publication.
 
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
+- Establish business context and individual contributions.
+- Trace batch selection, image processing, upload progress, status management, and background work.
+- Verify error handling, partial failures, cancellation, retry/restart behavior, and duplicate-upload handling where implemented.
+- Review credentials, file access, transport security, and data integrity.
+- Collect resource/performance evidence and operational benefits without inventing capacity or time savings.
+- Prepare approved desktop screenshots and a GIF/video demonstrating batch operations with synthetic files.
 
-## Technology stack and architecture
+## Shared case-study evidence
 
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## Technical challenges and engineering decisions
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## AI-assisted development and human review
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## Security and data protection
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## Performance and reliability
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## Testing and quality assurance
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## Deployment and infrastructure
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## Verified business impact
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## Lessons learned
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
-
-## Approved media and availability
-
-Add only approved, verified information relevant to this project. Remove this heading if it does not apply.
+Use the [case-study contract](../../docs/content/authoring.md) for business context, individual contributions, architecture, decisions, AI assistance where applicable, security, reliability, tests, verified impact, approved media, and permitted links. Omit unsupported claims and empty media. No metrics or company assets are approved here.

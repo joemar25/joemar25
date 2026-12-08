@@ -5,6 +5,7 @@ import { ProjectCard } from "@/components/project-card";
 import { SkillList } from "@/components/skill-list";
 import { ConnectedSystems } from "@/components/connected-systems";
 import { projectAreas } from "@/lib/project-areas.mjs";
+import { EngineeringFocus } from "@/components/engineering-focus";
 
 export default function Home() {
   const projects = readCollection("projects").filter(
@@ -87,6 +88,11 @@ export default function Home() {
             More about my approach →
           </Link>
         </div>
+      </section>
+      <section className="section skills-section">
+        <p className="eyebrow">HOW I APPROACH THE WORK</p>
+        <h2>Engineering across systems.</h2>
+        <EngineeringFocus />
       </section>
       <section className="section skills-section">
         <p className="eyebrow">MY TOOLBOX</p>

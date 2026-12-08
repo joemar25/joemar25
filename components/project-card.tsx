@@ -37,6 +37,13 @@ export function ProjectCard({
           {project.title} <span aria-hidden="true">↗</span>
         </h3>
         <p>{project.summary}</p>
+        {project.stack.length > 0 && (
+          <ul className="card-stack" aria-label="Technologies">
+            {project.stack.map((technology) => (
+              <li key={technology}>{technology}</li>
+            ))}
+          </ul>
+        )}
         {project.demoStatus && (
           <p className="project-status">
             {project.demoStatus === "reachable"

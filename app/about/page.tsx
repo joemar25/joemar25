@@ -4,6 +4,7 @@ import { PageIntro } from "@/components/page-intro";
 import { profile } from "@/lib/profile";
 import { SkillList } from "@/components/skill-list";
 import { Toolbox } from "@/components/toolbox";
+import { EngineeringFocus } from "@/components/engineering-focus";
 export const metadata: Metadata = { title: "About" };
 export default function About() {
   return (
@@ -17,8 +18,8 @@ export default function About() {
         <h2>Across applications and systems</h2>
         <p>{profile.statement}</p>
         <p>
-          I work across web and mobile development, with an interest in
-          enterprise applications, integrations, and cloud infrastructure. My
+          My work spans full-stack web development, desktop and mobile
+          applications, data synchronization, and cloud infrastructure. My
           approach starts with understanding the workflow and the people who
           depend on it.
         </p>
@@ -35,15 +36,21 @@ export default function About() {
           show different parts of my development work. Each overview separates
           implemented behavior from work that still needs validation.
         </p>
+        <p>{profile.projectVisibility}</p>
         <h2>AI-assisted engineering</h2>
         <p>
           I use AI to support implementation planning, code changes, test
-          planning, debugging, and documentation. In this portfolio repository,
-          the workflow starts with requirements and constraints, keeps changes
-          focused, and checks the result with tests and a production build.
+          planning, debugging, refactoring, and documentation. In this portfolio
+          repository, the workflow starts with requirements and constraints,
+          keeps changes focused, and checks the result with tests and a
+          production build.
         </p>
         <ul>
           <li>Define scope and acceptance criteria before implementation.</li>
+          <li>
+            Build useful context from source code, dependencies, and business
+            rules before asking an agent to propose a change.
+          </li>
           <li>
             Inspect generated changes and test failure paths and regressions.
           </li>
@@ -64,7 +71,9 @@ export default function About() {
           </a>{" "}
           provides the implementation context for this workflow.
         </p>
-        <h2>Engineering interests</h2>
+        <h2>Engineering focus</h2>
+        <EngineeringFocus />
+        <h2>Tools across the stack</h2>
         <SkillList skills={profile.skills} />
         <Toolbox />
         <p>
