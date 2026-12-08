@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio content and resume architecture</title>
+  <desc id="desc">Reviewed Markdown and a shared toolbox feed Next.js pages. Resume requests pass server-side validation and Turnstile before Resend sends a signed link. Valid links access a private mounted PDF. No browser receives provider credentials.</desc>
+  <rect width="1120" height="680" rx="18" fill="#f7f7f0"/>
+  <g font-family="Arial, sans-serif" fill="#203a32">
+    <text x="48" y="58" font-size="27" font-weight="bold">Content, verification, and private resume delivery</text>
+    <text x="48" y="91" font-size="16">Architecture illustration based on the portfolio source · not a production topology</text>
+    <g fill="#e6ecd9" stroke="#63716a">
+      <rect x="48" y="139" width="286" height="104" rx="8"/>
+      <rect x="416" y="139" width="286" height="104" rx="8"/>
+      <rect x="786" y="139" width="286" height="104" rx="8"/>
+      <rect x="48" y="354" width="286" height="114" rx="8"/>
+      <rect x="416" y="354" width="286" height="114" rx="8"/>
+      <rect x="786" y="354" width="286" height="114" rx="8"/>
+      <rect x="416" y="533" width="286" height="102" rx="8"/>
+      <rect x="786" y="533" width="286" height="102" rx="8"/>
+    </g>
+    <g font-size="20" font-weight="bold">
+      <text x="70" y="177">Reviewed content</text><text x="438" y="177">Build-time checks</text><text x="808" y="177">Public pages</text>
+      <text x="70" y="393">Resume request</text><text x="438" y="393">Server validation</text><text x="808" y="393">Email delivery</text>
+      <text x="438" y="571">Private PDF</text><text x="808" y="571">Signed download</text>
+    </g>
+    <g font-size="16">
+      <text x="70" y="209">Markdown · toolbox · local media</text><text x="438" y="209">Publication · URLs · assets · tests</text><text x="808" y="209">Next.js · server components</text>
+      <text x="70" y="427">Email · consent · challenge</text><text x="438" y="427">Origin · input · Turnstile</text><text x="808" y="427">Resend sends an expiring link</text>
+      <text x="438" y="603">Mounted outside public assets</text><text x="808" y="603">Token verified before access</text>
+      <text x="48" y="293">Shared toolbox also generates the README technology section.</text>
+      <text x="48" y="509">Provider credentials stay server-side. Live configuration and delivery are separate acceptance steps.</text>
+    </g>
+    <g stroke="#203a32" stroke-width="2" fill="none">
+      <path d="M334 191h72m-9-6 9 6-9 6M702 191h74m-9-6 9 6-9 6M334 411h72m-9-6 9 6-9 6M702 411h74m-9-6 9 6-9 6M929 468v55m-6-9 6 9 6-9M786 584h-74m9-6-9 6 9 6"/>
+    </g>
+  </g>
+</svg>

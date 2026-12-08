@@ -1,0 +1,79 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageIntro } from "@/components/page-intro";
+import { profile } from "@/lib/profile";
+import { SkillList } from "@/components/skill-list";
+import { Toolbox } from "@/components/toolbox";
+export const metadata: Metadata = { title: "About" };
+export default function About() {
+  return (
+    <>
+      <PageIntro label="BEHIND THE WORK" title="Hi, I’m Joemar.">
+        <p>
+          {profile.role} | {profile.specialization}
+        </p>
+      </PageIntro>
+      <section className="prose">
+        <h2>Across applications and systems</h2>
+        <p>{profile.statement}</p>
+        <p>
+          I work across web and mobile development, with an interest in
+          enterprise applications, integrations, and cloud infrastructure. My
+          approach starts with understanding the workflow and the people who
+          depend on it.
+        </p>
+        <h2>Engineering evidence</h2>
+        <p>
+          <Link href="/projects/github-followers-checker">
+            GitHub account integration
+          </Link>
+          ,{" "}
+          <Link href="/projects/entropy-airquant">
+            sensor-data visualization
+          </Link>
+          , and <Link href="/projects/file-organizer">file automation</Link>{" "}
+          show different parts of my development work. Each overview separates
+          implemented behavior from work that still needs validation.
+        </p>
+        <h2>AI-assisted engineering</h2>
+        <p>
+          I use AI to support implementation planning, code changes, test
+          planning, debugging, and documentation. In this portfolio repository,
+          the workflow starts with requirements and constraints, keeps changes
+          focused, and checks the result with tests and a production build.
+        </p>
+        <ul>
+          <li>Define scope and acceptance criteria before implementation.</li>
+          <li>
+            Inspect generated changes and test failure paths and regressions.
+          </li>
+          <li>
+            Keep confidential material and credentials out of public content.
+          </li>
+          <li>
+            Keep architectural decisions and release approval under human
+            control.
+          </li>
+        </ul>
+        <p>
+          AI output is a starting point for review. Passing automated checks
+          does not establish security, production readiness, or business impact.
+          The{" "}
+          <a href="https://github.com/joemar25/joemar25">
+            portfolio repository
+          </a>{" "}
+          provides the implementation context for this workflow.
+        </p>
+        <h2>Engineering interests</h2>
+        <SkillList skills={profile.skills} />
+        <Toolbox />
+        <p>
+          <Link href="/projects">Explore my projects →</Link>
+        </p>
+        <p>
+          <Link href="/contact">Get in touch →</Link>
+        </p>
+      </section>
+    </>
+  );
+}

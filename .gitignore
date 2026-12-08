@@ -1,6 +1,5 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-migrations/
 *.py[cod]
 *$py.class
 *pyc
@@ -13,13 +12,17 @@ migrations/
 venv/
 .venv/
 .env
+.env.*
+!.env.example
 
 # my folders
 /_
 /old
-*migrations
 *blog_img
 node_modules/
+.next/
+out/
+*.tsbuildinfo
 Documentations/
 CACHE/
 apollo-master/
@@ -27,9 +30,13 @@ apollo-master/
 # my choice
 profile.json
 *.txt
+!requirements.txt
 
 # Database
 *.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
 
 # Static files
 /staticfiles/
@@ -43,9 +50,6 @@ profile.json
 # Local development settings
 local_settings.py
 
-# Django migration files
-*/migrations/
-
 # Secret key
 *.secret_key
 
@@ -54,3 +58,10 @@ local_settings.py
 *.bak
 *.swp
 *.swo
+
+# Local agent tooling and generated architecture maps
+/private/
+.tools/
+docs/generated/graphify/
+graphify-out/
+!tools/requirements.txt

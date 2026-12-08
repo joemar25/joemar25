@@ -1,0 +1,109 @@
+import Link from "next/link";
+import { readCollection } from "@/lib/content.mjs";
+import { profile } from "@/lib/profile";
+import { ProjectCard } from "@/components/project-card";
+import { SkillList } from "@/components/skill-list";
+import { ConnectedSystems } from "@/components/connected-systems";
+import { projectAreas } from "@/lib/project-areas.mjs";
+
+export default function Home() {
+  const projects = readCollection("projects").filter(
+    (project) => project.featured,
+  );
+  return (
+    <>
+      <section className="hero">
+        <div className="hero-copy">
+          <p className="eyebrow">
+            <span className="status-dot" /> FULL-STACK SOFTWARE ENGINEER
+          </p>
+          <h1>
+            Software for
+            <br />
+            the <em>real world.</em>
+          </h1>
+          <p className="hero-description">
+            I’m {profile.name}. {profile.statement}
+          </p>
+          <p className="professional-focus">{profile.specialization}</p>
+          <div className="actions">
+            <Link className="button" href="/projects">
+              Explore my work <span aria-hidden="true">↗</span>
+            </Link>
+            <Link className="button button-secondary" href="/resume">
+              Download my resume <span aria-hidden="true">↓</span>
+            </Link>
+            <Link className="text-link" href="/about">
+              A little about me <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+          <p className="location">
+            <span aria-hidden="true">◉</span> Based in the Philippines
+          </p>
+        </div>
+        <ConnectedSystems skills={profile.skills} />
+      </section>
+      <nav className="expertise-strip" aria-label="Areas of engineering">
+        {projectAreas.map((area) => (
+          <Link key={area.id} href={`/projects?area=${area.id}`}>
+            {area.label}
+          </Link>
+        ))}
+      </nav>
+      <section className="section">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">A LOOK AT MY WORK</p>
+            <h2>
+              Selected projects<span>.</span>
+            </h2>
+          </div>
+          <Link className="text-link" href="/projects">
+            View all work ↗
+          </Link>
+        </div>
+        <div className="project-grid">
+          {projects.map((project, index) => (
+            <ProjectCard key={project.slug} project={project} index={index} />
+          ))}
+        </div>
+      </section>
+      <section className="about-band">
+        <p className="eyebrow">THE WAY I THINK</p>
+        <h2>
+          Useful software starts
+          <br />
+          with understanding
+          <br />
+          <em>the problem.</em>
+        </h2>
+        <div>
+          <p>
+            My interests sit at the intersection of application development,
+            operational workflows, and reliable systems. I care about the
+            details that make software useful beyond its first release.
+          </p>
+          <Link className="text-link" href="/about">
+            More about my approach →
+          </Link>
+        </div>
+      </section>
+      <section className="section skills-section">
+        <p className="eyebrow">MY TOOLBOX</p>
+        <h2>Across the stack.</h2>
+        <SkillList skills={profile.skills} />
+      </section>
+      <section className="contact-band">
+        <p className="eyebrow">LET’S BUILD SOMETHING USEFUL</p>
+        <h2>
+          Have a problem
+          <br />
+          worth solving?
+        </h2>
+        <Link href="/contact" className="button">
+          Let’s talk ↗
+        </Link>
+      </section>
+    </>
+  );
+}

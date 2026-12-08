@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.tools/
+.venv/
+venv/
+out/
+archive/
+private/
+docs/generated/
+docs/archive/
+docs/source/
+/README.md
+package-lock.json
+next-env.d.ts
+*.tsbuildinfo
+
