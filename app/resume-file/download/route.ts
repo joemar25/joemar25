@@ -1,0 +1,15 @@
+import { downloadResume, resumeConfig } from "@/lib/resume-server";
+export const runtime = "nodejs";
+export async function GET(request: Request) {
+  try {
+    return await downloadResume(request, resumeConfig());
+  } catch {
+    return new Response("Resume delivery is not available yet.", {
+      status: 503,
+      headers: {
+        "Cache-Control": "no-store",
+        "X-Robots-Tag": "noindex, nofollow",
+      },
+    });
+  }
+}

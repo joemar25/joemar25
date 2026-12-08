@@ -1,0 +1,18 @@
+# Exclude retired sources, local tooling, private files and generated output.
+archive/
+private/
+.tools/
+.venv/
+venv/
+node_modules/
+.next/
+out/
+docs/generated/
+docs/archive/
+docs/source/
+.env
+.env.*
+*.secret_key
+*.sqlite3*
+*.tsbuildinfo
+package-lock.json

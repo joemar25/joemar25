@@ -1,0 +1,44 @@
+{
+  "name": "joemar-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "profile:sync": "node scripts/sync-profile.mjs",
+    "profile:check": "node scripts/sync-profile.mjs --check",
+    "build:check": "node tests/build-trace.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "docs:check": "node scripts/check-docs.mjs",
+    "graph:build": "node scripts/graphify.mjs build",
+    "graph:status": "node scripts/graphify.mjs status",
+    "graph:query": "node scripts/graphify.mjs query",
+    "check": "npm run format:check && npm run docs:check && npm run profile:check && npm run lint && npm test && npm run build && npm run build:check && npm run typecheck"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.1",
+    "prettier": "3.10.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
