@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Joemar Cardiño</h1>
 <h3 align="center">Full-Stack Software Engineer</h3>
-<p align="center">Enterprise Applications, Cloud &amp; AI-Assisted Engineering</p>
+<p align="center">Enterprise Systems, Desktop &amp; Mobile Applications, Cloud &amp; AI-Assisted Engineering</p>
 
-<p align="center">Building software for real-world business operations, with a focus on reliability, security, and maintainability.</p>
+<p align="center">Building enterprise applications, desktop and mobile tools, and data synchronization systems for real-world business operations, with a focus on reliability, security, and maintainability.</p>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img alt="SQL-inspired introduction" src="https://readme-typing-svg.demolab.com?font=Source+Serif+Pro&size=30&duration=3000&pause=1000&color=00DA22&center=true&vCenter=true&width=435&lines=SELECT+*+FROM+'World';+WHERE+'Someone'+LIKE+'%25You%25'"></a>

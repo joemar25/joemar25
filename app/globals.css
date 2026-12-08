@@ -61,8 +61,6 @@
 }
 * {
   box-sizing: border-box;
-  -webkit-user-select: none;
-  user-select: none;
   -webkit-user-drag: none;
 }
 html {
@@ -110,6 +108,7 @@ a {
 button,
 a {
   -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 a:focus-visible,
 button:focus-visible,
@@ -786,6 +785,62 @@ h2 {
   color: var(--muted);
   max-width: 440px;
 }
+.engineering-focus {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 0;
+  margin: 28px 0 0;
+  list-style: none;
+}
+.engineering-focus li {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.engineering-focus h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 500;
+  text-wrap: balance;
+}
+.engineering-focus p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+.prose .engineering-focus {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 36px;
+}
+.prose .engineering-focus p {
+  margin: 0;
+}
+.project-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.project-card:focus-visible .project-art {
+  border-color: var(--focus);
+}
+.card-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+.card-stack li {
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
 .project-facts {
   display: grid;
   gap: 18px;
@@ -1022,7 +1077,6 @@ h2 {
 .project-status {
   font-size: 12px;
   color: var(--ink);
-  border-top: 1px solid var(--line);
   padding-top: 12px;
 }
 .demo-note {
@@ -1178,6 +1232,10 @@ h2 {
   }
 }
 @media (max-width: 600px) {
+  .engineering-focus,
+  .prose .engineering-focus {
+    grid-template-columns: 1fr;
+  }
   .site-shell {
     padding: 0 6%;
   }
