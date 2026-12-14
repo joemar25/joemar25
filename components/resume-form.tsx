@@ -6,6 +6,10 @@ type Turnstile = {
   reset: (id: string) => void;
   remove: (id: string) => void;
 };
+const errors = {
+  email: "Enter an email address in the format you@example.com.",
+  consent: "Check this box so the resume can be sent to you.",
+};
 export function ResumeForm({ siteKey }: { siteKey: string }) {
   const container = useRef<HTMLDivElement>(null);
   const widget = useRef<string | null>(null);
@@ -14,10 +18,14 @@ export function ResumeForm({ siteKey }: { siteKey: string }) {
   const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState(false);
   const [message, setMessage] = useState("");
+  const [invalid, setInvalid] = useState({ email: false, consent: false });
+  const announcer = useRef<HTMLParagraphElement>(null);
+  const announceTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const turnstile = () =>
     (window as Window & { turnstile?: Turnstile }).turnstile;
   useEffect(
     () => () => {
+      clearTimeout(announceTimer.current);
       if (widget.current !== null) {
         turnstile()?.remove(widget.current);
         widget.current = null;
@@ -48,6 +56,32 @@ export function ResumeForm({ siteKey }: { siteKey: string }) {
           );
         },
       }) ?? null;
+  }
+  // Errors follow :user-invalid, so they appear only after the visitor leaves or
+  // submits a field, and aria-invalid/aria-describedby match what is on screen.
+  function sync(field: EventTarget, announce: boolean) {
+    if (!(field instanceof HTMLInputElement)) return;
+    const name = field.name as keyof typeof invalid;
+    if (!(name in invalid)) return;
+    let isInvalid = false;
+    try {
+      isInvalid = field.matches(":user-invalid");
+    } catch {
+      return;
+    }
+    if (invalid[name] === isInvalid) return;
+    clearTimeout(announceTimer.current);
+    if (announcer.current) announcer.current.textContent = "";
+    if (announce && isInvalid) {
+      const label = name === "email" ? "Your email address" : "Consent";
+      const text = errors[name];
+      // Wait until the screen reader has read the next focused control.
+      announceTimer.current = setTimeout(() => {
+        if (announcer.current)
+          announcer.current.textContent = `${label}: Error: ${text}`;
+      }, 500);
+    }
+    setInvalid((current) => ({ ...current, [name]: isInvalid }));
   }
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -86,7 +120,18 @@ export function ResumeForm({ siteKey }: { siteKey: string }) {
   }
   return (
     <>
-      <form className="resume-form" onSubmit={submit} aria-busy={busy}>
+      <form
+        className="resume-form"
+        onSubmit={submit}
+        aria-busy={busy}
+        onBlur={(event) => sync(event.target, true)}
+        onChange={(event) =>
+          sync(event.target, event.target.type === "checkbox")
+        }
+        onReset={() =>
+          setTimeout(() => setInvalid({ email: false, consent: false }))
+        }
+      >
         <label htmlFor="resume-email">Your email address</label>
         <input
           id="resume-email"
@@ -95,9 +140,21 @@ export function ResumeForm({ siteKey }: { siteKey: string }) {
           autoComplete="email"
           maxLength={254}
           required
-          aria-describedby="resume-privacy"
+          onInvalid={(event) => sync(event.target, false)}
+          aria-invalid={invalid.email}
+          aria-describedby={
+            invalid.email
+              ? "resume-privacy resume-email-error"
+              : "resume-privacy"
+          }
           disabled={busy || sent}
         />
+        <p id="resume-email-error" className="field-error">
+          <span role="img" aria-label="Error">
+            ⚠
+          </span>{" "}
+          {errors.email}
+        </p>
         <p id="resume-privacy">
           Your email is used to send this resume through our email provider,
           Resend. Cloudflare Turnstile checks this form for abuse. This request
@@ -108,10 +165,21 @@ export function ResumeForm({ siteKey }: { siteKey: string }) {
             name="consent"
             type="checkbox"
             required
+            onInvalid={(event) => sync(event.target, false)}
+            aria-invalid={invalid.consent}
+            aria-describedby={
+              invalid.consent ? "resume-consent-error" : undefined
+            }
             disabled={busy || sent}
           />
           <span>I agree to receive the requested resume by email.</span>
         </label>
+        <p id="resume-consent-error" className="field-error">
+          <span role="img" aria-label="Error">
+            ⚠
+          </span>{" "}
+          {errors.consent}
+        </p>
         <div ref={container} />
         <button
           className="button"
@@ -128,6 +196,7 @@ export function ResumeForm({ siteKey }: { siteKey: string }) {
           Enable JavaScript to complete the security check and request the
           resume.
         </noscript>
+        <p className="visually-hidden" aria-live="polite" ref={announcer} />
         <p role="status" aria-live="polite">
           {message || "Complete the security check to send your request."}
         </p>

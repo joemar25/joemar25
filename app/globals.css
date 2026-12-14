@@ -27,7 +27,9 @@
   --art-grid: #80937318;
   --contact-bg: #e6ecd9;
   --selection-ink: #203a32;
+  --error: #a8322a;
   color-scheme: light;
+  accent-color: var(--brand);
 }
 :root[data-theme="vice"] {
   --paper: #15111f;
@@ -57,6 +59,7 @@
   --art-grid: #dda1d51c;
   --contact-bg: #2d203e;
   --selection-ink: #faf3fa;
+  --error: #ffb4ab;
   color-scheme: dark;
 }
 * {
@@ -525,6 +528,36 @@ em {
   margin-top: 7px;
   min-width: 18px;
   min-height: 18px;
+}
+/* Errors wait for :user-invalid so empty required fields are not flagged on load. */
+.resume-form .field-error {
+  display: none;
+  margin-top: -10px;
+  color: var(--error);
+  font-weight: 600;
+}
+.resume-form input[type="email"]:user-invalid {
+  border-color: var(--error);
+  box-shadow: inset 0 0 0 1px var(--error);
+}
+.resume-form input[type="email"]:user-invalid + .field-error,
+.resume-consent:has(input:user-invalid) + .field-error {
+  display: block;
+}
+.resume-consent input:user-invalid {
+  outline: 2px solid var(--error);
+  outline-offset: 2px;
+}
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
 }
 .resume-form .button {
   border: 0;
