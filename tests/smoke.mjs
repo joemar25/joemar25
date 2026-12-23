@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { readCollection } from "../lib/content.mjs";
-import { projectAreas } from "../lib/project-areas.mjs";
+import { projectAreas, publishedAreas } from "../lib/project-areas.mjs";
 const origin = process.env.PORTFOLIO_TEST_ORIGIN || "http://127.0.0.1:3000";
 const resumeEnabled = process.env.PORTFOLIO_TEST_RESUME_ENABLED === "true";
 const cases = [
@@ -13,7 +13,7 @@ const cases = [
   ["/projects/github-followers-checker", 200, "View source on GitHub"],
   ["/projects/entropy-airquant", 200, "Entropy AirQuant"],
   ["/projects/microservices", 200, "Microservices"],
-  ["/engineering", 200, "The notebook."],
+  ["/engineering", 200, "Articles."],
   ["/contact", 200, "Pick your starting point."],
   [
     "/resume",
@@ -99,7 +99,21 @@ for (const [route, status, expected] of cases) {
         currentLinks[0][0].includes(`href="${currentSection}"`),
         `${route}: wrong active navigation section`,
       );
+    assert.equal(
+      /<a\b(?=[^>]*class="header-contact")(?=[^>]*aria-current="page")[^>]*>/.test(
+        body,
+      ),
+      route === "/contact",
+      `${route}: header contact current state`,
+    );
+    assert.ok(
+      !/<a\b[^>]*href="[/#][^"]*"[^>]*>(?:(?!<\/a>)[\s\S])*↗/.test(body),
+      `${route}: ↗ is reserved for external links`,
+    );
     if (route === "/contact") {
+      assert.ok(
+        body.includes("PRIMARY EMAIL") && body.includes("BACKUP EMAIL"),
+      );
       for (const email of [
         "joemar.cardino00@gmail.com",
         "joemar.cardino000@gmail.com",
@@ -199,10 +213,15 @@ assert.equal((homepage.match(/class="project-card"/g) || []).length, 3);
 const projectCount = readCollection("projects").length;
 for (const area of projectAreas) {
   const href = `/projects?area=${area.id}`;
-  assert.ok(
-    homepage.includes(`href="${href}"`),
-    `${area.id}: home link missing`,
+  const linked = publishedAreas(readCollection("projects")).some(
+    ({ id }) => id === area.id,
   );
+  for (const [name, html] of Object.entries({ homepage, catalog }))
+    assert.equal(
+      html.includes(`href="${href}"`),
+      linked,
+      `${area.id}: ${name} links only areas with projects`,
+    );
   const response = await fetch(new URL(href, origin));
   assert.equal(response.status, 200);
   const html = await response.text();
@@ -220,12 +239,13 @@ for (const area of projectAreas) {
       `${area.id}: incorrect visibility for ${project.slug}`,
     );
   }
-  assert.ok(
+  assert.equal(
     [...html.matchAll(/<a\b[^>]*>/g)].some(
       ([tag]) =>
         tag.includes(`href="${href}"`) && tag.includes('aria-current="page"'),
     ),
-    `${area.id}: selected filter missing`,
+    linked,
+    `${area.id}: selected filter state`,
   );
   if (!expected.length)
     assert.ok(html.includes("No published projects in this area yet"));
@@ -240,7 +260,7 @@ for (const query of ["area=unknown", "area=web-applications&area=cloud-data"]) {
   );
 }
 console.log(
-  "PASS four engineering-area links, filtered cards, empty state and unrecognized queries",
+  "PASS populated engineering-area links, filtered cards, empty state and unrecognized queries",
 );
 assert.equal(
   (catalog.match(/class="project-card"/g) || []).length,
@@ -314,7 +334,7 @@ for (const note of notes) {
   );
   assert.ok(html.includes('property="og:type" content="article"'));
   assert.ok(html.includes('name="author" content="Joemar Jane Cardiño"'));
-  assert.ok(html.includes("The notebook"));
+  assert.ok(html.includes("← All writing"));
   assert.ok(html.includes("Keep thinking."));
 }
 for (const category of new Set(notes.map((note) => note.category))) {

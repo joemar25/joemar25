@@ -155,7 +155,7 @@
 @media (max-width: 1000px) {
   .about-layout {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "intro" "play" "body";
+    grid-template-areas: "intro" "body" "play";
   }
   .about-play {
     position: static;

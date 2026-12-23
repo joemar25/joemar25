@@ -26,7 +26,7 @@ export function ArticleCard({
         <span>
           {featured
             ? "START HERE"
-            : `NOTE / ${String(index + 1).padStart(2, "0")}`}
+            : `ARTICLE / ${String(index + 1).padStart(2, "0")}`}
         </span>
         <span>{readingMinutes(article.content)} MIN READ</span>
       </div>
@@ -39,7 +39,7 @@ export function ArticleCard({
         <h3>{article.title}</h3>
         <p>{article.summary}</p>
         <span className="note-card-action">
-          Read the note <span aria-hidden="true">↗</span>
+          Read the article <span aria-hidden="true">→</span>
         </span>
       </div>
     </Link>

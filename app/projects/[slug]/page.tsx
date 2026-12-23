@@ -6,6 +6,7 @@ import { ContentMarkdown } from "@/components/content-markdown";
 import { readCollection } from "@/lib/content.mjs";
 import { PageIntro } from "@/components/page-intro";
 import { ProjectMedia } from "@/components/project-media";
+import { demoStatusLabel } from "@/lib/demo-status";
 export const dynamicParams = false;
 export function generateStaticParams() {
   return readCollection("projects").map(({ slug }) => ({ slug }));
@@ -36,6 +37,9 @@ export default async function Project({
   if (!project) notFound();
   return (
     <>
+      <Link className="back-link text-link" href="/projects">
+        ← All projects
+      </Link>
       <PageIntro
         label={[project.classification, project.category]
           .filter(Boolean)
@@ -44,6 +48,36 @@ export default async function Project({
       >
         <p>{project.summary}</p>
       </PageIntro>
+      {(project.demo || project.repository) && (
+        <div className="project-links">
+          <div className="actions">
+            {project.demo && (
+              <ResourceLink className="button" href={project.demo}>
+                {project.demoStatus === "reachable"
+                  ? "Open live demo"
+                  : "Try the demo"}{" "}
+                ↗
+              </ResourceLink>
+            )}
+            {project.repository && (
+              <ResourceLink
+                className={`button${project.demo ? " button-secondary" : ""}`}
+                href={project.repository}
+              >
+                View source on GitHub ↗
+              </ResourceLink>
+            )}
+          </div>
+          {project.demo && (
+            <p className="project-status">
+              {demoStatusLabel(project.demoStatus, project.checked)}.{" "}
+              {project.demoStatus === "reachable"
+                ? "The page loaded; sign-in and full features were not tested."
+                : "It did not respond when last checked and may need time to start."}
+            </p>
+          )}
+        </div>
+      )}
       <article className="prose">
         {(project.role || project.stack.length > 0) && (
           <dl className="project-facts">
@@ -71,28 +105,6 @@ export default async function Project({
             </ul>
           </section>
         )}
-        {project.demo && (
-          <div className="demo-note">
-            <p>
-              {project.demoStatus === "reachable"
-                ? "Demo page responded"
-                : "Demo availability unverified"}
-              {" · Checked "}
-              {project.checked}
-            </p>
-            <p>
-              {project.demoStatus === "reachable"
-                ? "The public page was reachable. Sign-in and end-to-end features have not been tested."
-                : "The last request timed out. The hosted service may need time to start; this does not confirm that the app is offline."}
-            </p>
-            <ResourceLink className="text-link" href={project.demo}>
-              {project.demoStatus === "reachable"
-                ? "Visit demo"
-                : "Try original demo"}{" "}
-              ↗
-            </ResourceLink>
-          </div>
-        )}
         <ContentMarkdown>{project.content}</ContentMarkdown>
         {project.metrics.length > 0 && (
           <section aria-label="Verified project results">
@@ -114,11 +126,6 @@ export default async function Project({
           </section>
         )}
         <ProjectMedia items={project.media} />
-        {project.repository && (
-          <ResourceLink className="button" href={project.repository}>
-            View source on GitHub ↗
-          </ResourceLink>
-        )}
         <p>
           <Link href="/projects">← All projects</Link>
         </p>

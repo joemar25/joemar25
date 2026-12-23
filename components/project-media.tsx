@@ -18,7 +18,7 @@ function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
       <span className="text-link">
         Open{" "}
         {after ? "after" : item.type === "comparison" ? "before" : "full-size"}{" "}
-        image ↗
+        image →
       </span>
     </ResourceLink>
   );

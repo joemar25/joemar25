@@ -12,11 +12,13 @@
   line-height: 1.06;
   margin: 26px 0;
 }
-.engineering-hero h1 em {
+.engineering-hero .engineering-tagline {
   color: var(--brand);
-  font-style: normal;
+  font-size: 26px;
+  line-height: 1.3;
+  margin: 0 0 20px;
 }
-.engineering-hero > div > p:not(.eyebrow) {
+.engineering-hero > div > p:not(.eyebrow, .engineering-tagline) {
   max-width: 500px;
   font-size: 17px;
   color: var(--muted);
@@ -24,10 +26,8 @@
   margin-bottom: 26px;
 }
 .engineering-hero .text-link {
-  display: inline-flex;
-  gap: 20px;
-  min-height: 44px;
-  align-items: center;
+  display: inline-block;
+  line-height: 44px;
 }
 .engineering-principles {
   background: var(--visual-bg);
@@ -258,12 +258,6 @@
 }
 .engineering-invitation .button {
   margin-left: auto;
-}
-.article-back {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  margin-top: 40px;
 }
 .engineering-article .page-intro {
   padding-top: 28px;

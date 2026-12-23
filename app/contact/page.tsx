@@ -25,14 +25,14 @@ export default function Contact() {
             about what we can build.
           </p>
           <span className="contact-location">
-            <span aria-hidden="true">↗</span> From the Philippines. One message
+            <span aria-hidden="true">◉</span> From the Philippines. One message
             away.
           </span>
         </div>
         <div className="contact-art" aria-hidden="true">
           <div className="contact-art-grid" />
           <span className="contact-art-caption">
-            IDEAS → CONVERSATIONS → POSSIBILITIES
+            IDEAS / CONVERSATIONS / POSSIBILITIES
           </span>
           <div className="contact-orbit" />
           <div className="contact-monogram">
@@ -57,15 +57,13 @@ export default function Contact() {
                 <span className="contact-icon">
                   <ContactIcon kind="mail" />
                 </span>
-                <span>EMAIL / 0{index + 1}</span>
+                <span>{index === 0 ? "PRIMARY EMAIL" : "BACKUP EMAIL"}</span>
               </div>
               <div className="contact-email-action">
                 <ResourceLink href={`mailto:${email}`}>{email}</ResourceLink>
                 <CopyButton value={email} label={email} />
               </div>
-              <span className="contact-card-hint">
-                Open your email app <span aria-hidden="true">↗</span>
-              </span>
+              <span className="contact-card-hint">Opens your email app</span>
             </div>
           ))}
         </div>
@@ -92,7 +90,7 @@ export default function Contact() {
               <span>
                 <small>THE BUILDING SIDE</small>
                 <strong>
-                  Explore my GitHub <span aria-hidden="true">↗</span>
+                  View my GitHub <span aria-hidden="true">↗</span>
                 </strong>
               </span>
             </ResourceLink>

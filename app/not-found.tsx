@@ -5,9 +5,17 @@ export default function NotFound() {
       <p className="eyebrow">404</p>
       <h1>Page not found.</h1>
       <p>This page isn’t available.</p>
-      <Link className="button" href="/">
-        Back to home →
-      </Link>
+      <div className="actions">
+        <Link className="button" href="/">
+          Go to home →
+        </Link>
+        <Link className="text-link" href="/projects">
+          View my projects →
+        </Link>
+        <Link className="text-link" href="/contact">
+          Contact me →
+        </Link>
+      </div>
     </section>
   );
 }

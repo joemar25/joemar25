@@ -8,12 +8,12 @@ import { profile } from "@/lib/profile";
 import "./styles.css";
 
 export const metadata: Metadata = {
-  title: "Engineering journal",
+  title: "Writing",
   description:
     "Personal reflections by Joemar Jane Cardiño on thoughtful software, professional responsibility and the details that make a product easier to use.",
   authors: [{ name: profile.name, url: profile.linkedin }],
   openGraph: {
-    title: "Engineering journal by Joemar Jane Cardiño",
+    title: "Writing by Joemar Jane Cardiño",
     description:
       "The thinking behind the work: personal reflections on building useful software and caring for the people who use it.",
     type: "website",
@@ -41,19 +41,16 @@ export default async function Engineering({
     <div className="engineering-page">
       <section className="engineering-hero" aria-labelledby="engineering-title">
         <div>
-          <p className="eyebrow">ENGINEERING / A PERSONAL JOURNAL</p>
-          <h1 id="engineering-title">
-            How I think.
-            <br />
-            <em>Why it matters.</em>
-          </h1>
+          <p className="eyebrow">A PERSONAL JOURNAL</p>
+          <h1 id="engineering-title">Writing.</h1>
+          <p className="engineering-tagline">How I think. Why it matters.</p>
           <p>
             Useful software starts with understanding people. These are my
             reflections on decisions, quality, and the details that make a
             product easier to use.
           </p>
           <ResourceLink className="text-link" href={profile.github}>
-            Explore my public work <span aria-hidden="true">↗</span>
+            View my GitHub <span aria-hidden="true">↗</span>
           </ResourceLink>
         </div>
         <div className="engineering-principles">
@@ -77,22 +74,22 @@ export default async function Engineering({
           </ol>
           <div className="principles-footer">
             <span>A WORKING PERSPECTIVE</span>
-            <span>{String(articles.length).padStart(2, "0")} NOTES</span>
+            <span>{String(articles.length).padStart(2, "0")} ARTICLES</span>
           </div>
         </div>
       </section>
       <section className="engineering-notes" aria-labelledby="notes-title">
         <div className="notes-heading">
-          <h2 id="notes-title">The notebook.</h2>
+          <h2 id="notes-title">Articles.</h2>
           <span>REFLECTIONS ON THE WORK AND THE PEOPLE</span>
         </div>
         {articles.length > 0 && (
-          <nav className="note-topics" aria-label="Engineering topics">
+          <nav className="note-topics" aria-label="Filter articles by topic">
             <Link
               href="/engineering"
               aria-current={selected === "all" ? "page" : undefined}
             >
-              All notes <span>{articles.length}</span>
+              All articles <span>{articles.length}</span>
             </Link>
             {categories.map((category) => (
               <Link
@@ -119,8 +116,8 @@ export default async function Engineering({
         </div>
         {!articles.length && (
           <p className="notes-empty">
-            New notes are being prepared.{" "}
-            <Link href="/projects">Explore the projects behind the work →</Link>
+            New articles are being prepared.{" "}
+            <Link href="/projects">View my projects →</Link>
           </p>
         )}
       </section>
@@ -131,7 +128,7 @@ export default async function Engineering({
           <p>I’d like to hear what you’re building.</p>
         </div>
         <Link className="button" href="/contact">
-          Let’s talk <span aria-hidden="true">↗</span>
+          Let’s talk <span aria-hidden="true">→</span>
         </Link>
       </section>
     </div>

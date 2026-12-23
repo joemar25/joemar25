@@ -19,9 +19,6 @@ export default function About() {
           </p>
         </PageIntro>
       </div>
-      <aside className="about-play">
-        <BreakRoom />
-      </aside>
       <section className="prose about-content">
         <h2>Across applications and systems</h2>
         <p>{profile.statement}</p>
@@ -85,12 +82,15 @@ export default function About() {
         <SkillList skills={profile.skills} />
         <Toolbox />
         <p>
-          <Link href="/projects">Explore my projects →</Link>
+          <Link href="/projects">View my projects →</Link>
         </p>
         <p>
           <Link href="/contact">Get in touch →</Link>
         </p>
       </section>
+      <aside className="about-play">
+        <BreakRoom />
+      </aside>
     </div>
   );
 }

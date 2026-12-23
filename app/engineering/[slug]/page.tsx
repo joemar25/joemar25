@@ -54,8 +54,8 @@ export default async function Article({
     .slice(0, 2);
   return (
     <div className="engineering-article">
-      <Link className="article-back text-link" href="/engineering">
-        ← The notebook
+      <Link className="back-link text-link" href="/engineering">
+        ← All writing
       </Link>
       <PageIntro label={article.category} title={article.title}>
         <p>{article.summary}</p>
@@ -63,7 +63,7 @@ export default async function Article({
       <div className="article-byline">
         <span>By {profile.name}</span>
         <span>{readingMinutes(article.content)} min read</span>
-        <span>A personal engineering journal</span>
+        <span>Personal journal</span>
       </div>
       <article className="prose article-body">
         <ContentMarkdown>{article.content}</ContentMarkdown>
@@ -73,7 +73,7 @@ export default async function Article({
           <div className="notes-heading">
             <h2 id="related-title">Keep thinking.</h2>
             <Link className="text-link" href="/engineering">
-              All notes →
+              All writing →
             </Link>
           </div>
           <div className="notes-grid">
@@ -86,7 +86,7 @@ export default async function Article({
       <div className="article-contact">
         <p>Have a similar challenge?</p>
         <Link className="button" href="/contact">
-          Start a conversation ↗
+          Start a conversation →
         </Link>
       </div>
     </div>

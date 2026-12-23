@@ -4,10 +4,27 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const links = [
-  { href: "/projects", label: "Work" },
+  { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
   { href: "/engineering", label: "Writing" },
 ];
+
+function isCurrent(pathname: string, href: string) {
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
+
+export function HeaderContact() {
+  const pathname = usePathname();
+  return (
+    <Link
+      className="header-contact"
+      href="/contact"
+      aria-current={isCurrent(pathname, "/contact") ? "page" : undefined}
+    >
+      Contact <span aria-hidden="true">→</span>
+    </Link>
+  );
+}
 
 export function SiteNavigation() {
   const pathname = usePathname();
@@ -17,11 +34,7 @@ export function SiteNavigation() {
         <Link
           key={href}
           href={href}
-          aria-current={
-            pathname === href || pathname.startsWith(`${href}/`)
-              ? "page"
-              : undefined
-          }
+          aria-current={isCurrent(pathname, href) ? "page" : undefined}
         >
           {label}
         </Link>

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { PageIntro } from "@/components/page-intro";
 import { ProjectCard } from "@/components/project-card";
 import { readCollection } from "@/lib/content.mjs";
-import { projectAreas } from "@/lib/project-areas.mjs";
+import { projectAreas, publishedAreas } from "@/lib/project-areas.mjs";
 import { profile } from "@/lib/profile";
 export const metadata: Metadata = { title: "Projects" };
 export default async function Projects({
@@ -21,7 +21,7 @@ export default async function Projects({
     : projects;
   return (
     <>
-      <PageIntro label="SELECTED WORK" title="Projects & explorations.">
+      <PageIntro label="SELECTED WORK" title="Projects.">
         <p>
           Web applications, automation tools, and academic engineering projects.
           Explore implementation decisions, actual technologies, and
@@ -37,28 +37,28 @@ export default async function Projects({
           href="/projects"
           aria-current={!selectedArea ? "page" : undefined}
         >
-          All work
+          All projects <span>{projects.length}</span>
         </Link>
-        {projectAreas.map((item) => (
+        {publishedAreas(projects).map((item) => (
           <Link
             key={item.id}
             href={`/projects?area=${item.id}`}
-            aria-current={selectedArea === item ? "page" : undefined}
+            aria-current={selectedArea?.id === item.id ? "page" : undefined}
           >
-            {item.label}
+            {item.label} <span>{item.count}</span>
           </Link>
         ))}
       </nav>
       <p className="project-results">
-        {selectedArea ? `${selectedArea.label}: ` : "All work: "}
-        {visibleProjects.length} published{" "}
+        Showing {visibleProjects.length}{" "}
         {visibleProjects.length === 1 ? "project" : "projects"}
+        {selectedArea && ` in ${selectedArea.label}`}
       </p>
       {visibleProjects.length === 0 && (
         <p className="section">
           No published projects in this area yet.{" "}
           <Link className="text-link" href="/projects">
-            Explore all work →
+            View all projects →
           </Link>
         </p>
       )}

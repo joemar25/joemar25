@@ -6,9 +6,10 @@ import { profile } from "@/lib/profile";
 import "./globals.css";
 import { NeonCursor } from "@/components/neon-cursor";
 import { ThemeSelector } from "@/components/theme-selector";
-import { SiteNavigation } from "@/components/site-navigation";
+import { HeaderContact, SiteNavigation } from "@/components/site-navigation";
 import { themeBootstrap } from "@/lib/theme.mjs";
 import { PageMotion } from "@/components/page-motion";
+import { DragScroll } from "@/components/drag-scroll";
 import { ContentGuard } from "@/components/content-guard";
 import { resumeDownloadEnabled } from "@/lib/resume-server";
 
@@ -49,6 +50,7 @@ export default async function RootLayout({
       </head>
       <body>
         <ContentGuard />
+        <DragScroll />
         <NeonCursor />
         <ResourceLink className="skip-link" href="#main">
           Skip to content
@@ -60,9 +62,7 @@ export default async function RootLayout({
             </Link>
             <SiteNavigation />
             <div className="header-actions">
-              <Link className="header-contact" href="/contact">
-                Contact <span aria-hidden="true">↗</span>
-              </Link>
+              <HeaderContact />
               <ThemeSelector />
             </div>
           </header>
@@ -79,7 +79,7 @@ export default async function RootLayout({
             <div className="footer-links">
               <ResourceLink href={profile.github}>GitHub ↗</ResourceLink>
               <ResourceLink href={profile.linkedin}>LinkedIn ↗</ResourceLink>
-              <Link href="/contact">Contact ↗</Link>
+              <Link href="/contact">Contact →</Link>
               {resumeDownloadEnabled() && <Link href="/resume">Resume ↓</Link>}
             </div>
             <p className="copyright">

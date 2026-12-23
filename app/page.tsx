@@ -4,14 +4,13 @@ import { profile } from "@/lib/profile";
 import { ProjectCard } from "@/components/project-card";
 import { SkillList } from "@/components/skill-list";
 import { ConnectedSystems } from "@/components/connected-systems";
-import { projectAreas } from "@/lib/project-areas.mjs";
+import { publishedAreas } from "@/lib/project-areas.mjs";
 import { EngineeringFocus } from "@/components/engineering-focus";
 import { resumeDownloadEnabled } from "@/lib/resume-server";
 
 export default function Home() {
-  const projects = readCollection("projects").filter(
-    (project) => project.featured,
-  );
+  const published = readCollection("projects");
+  const projects = published.filter((project) => project.featured);
   return (
     <>
       <section className="hero">
@@ -30,7 +29,7 @@ export default function Home() {
           <p className="professional-focus">{profile.specialization}</p>
           <div className="actions">
             <Link className="button" href="/projects">
-              Explore my work <span aria-hidden="true">↗</span>
+              View my projects <span aria-hidden="true">→</span>
             </Link>
             {resumeDownloadEnabled() && (
               <Link className="button button-secondary" href="/resume">
@@ -48,7 +47,7 @@ export default function Home() {
         <ConnectedSystems skills={profile.skills} />
       </section>
       <nav className="expertise-strip" aria-label="Areas of engineering">
-        {projectAreas.map((area) => (
+        {publishedAreas(published).map((area) => (
           <Link key={area.id} href={`/projects?area=${area.id}`}>
             {area.label}
           </Link>
@@ -63,7 +62,7 @@ export default function Home() {
             </h2>
           </div>
           <Link className="text-link" href="/projects">
-            View all work ↗
+            View all projects →
           </Link>
         </div>
         <div className="project-grid">
@@ -110,7 +109,7 @@ export default function Home() {
           worth solving?
         </h2>
         <Link href="/contact" className="button">
-          Let’s talk ↗
+          Let’s talk →
         </Link>
       </section>
     </>

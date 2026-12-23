@@ -115,7 +115,10 @@ export function ThemeSelector() {
         }}
       >
         <span className="theme-current-swatch" aria-hidden="true" />
-        <span id={`${menuId}-value`}>{theme === "vice" ? "Vice" : "Sage"}</span>
+        <span>Theme</span>
+        <span className="visually-hidden" id={`${menuId}-value`}>
+          {theme === "vice" ? "Vice City" : "Sage"}
+        </span>
         <svg
           className="theme-chevron"
           width="12"

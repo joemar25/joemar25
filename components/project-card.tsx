@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { ContentEntry } from "@/lib/content.mjs";
+import { demoStatusLabel } from "@/lib/demo-status";
 
 export function ProjectCard({
   project,
@@ -24,7 +25,7 @@ export function ProjectCard({
           <>
             <span>{String(index + 1).padStart(2, "0")}</span>
             <div className="art-grid" />
-            <b>{["{ }", "↗", "⌘"][index % 3]}</b>
+            <b>{["{ }", "</>", "⌘"][index % 3]}</b>
           </>
         )}
       </div>
@@ -34,7 +35,7 @@ export function ProjectCard({
           {project.category}
         </p>
         <h3>
-          {project.title} <span aria-hidden="true">↗</span>
+          {project.title} <span aria-hidden="true">→</span>
         </h3>
         <p>{project.summary}</p>
         {project.stack.length > 0 && (
@@ -46,9 +47,7 @@ export function ProjectCard({
         )}
         {project.demoStatus && (
           <p className="project-status">
-            {project.demoStatus === "reachable"
-              ? "Demo page responded"
-              : "Demo availability unverified"}
+            {demoStatusLabel(project.demoStatus, project.checked)}
           </p>
         )}
       </div>
