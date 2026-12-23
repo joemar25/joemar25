@@ -84,6 +84,7 @@ assert.ok(
   "Ungated resume download must fail",
 );
 assert.ok(download.headers.get("cache-control").includes("no-store"));
+assert.equal(download.headers.get("referrer-policy"), "no-referrer");
 console.log(`PASS ${download.status} /resume-file/download (no token)`);
 
 const invalidRequest = await fetch(new URL("/api/resume", origin), {
@@ -209,3 +210,25 @@ assert.ok(about.includes("AI-assisted engineering"));
 console.log(
   "PASS project media, hidden empty sections, draft exclusion and professional positioning",
 );
+
+const nonces = new Set();
+for (const route of ["/", "/", "/projects/word-to-pdf", "/nonexistent"]) {
+  const response = await fetch(new URL(route, origin), {
+    headers: { "x-nonce": "attacker" },
+  });
+  const html = await response.text();
+  const policy = response.headers.get("content-security-policy");
+  const nonce = policy?.match(/script-src[^;]*'nonce-([^']+)'/)?.[1];
+  assert.ok(nonce && nonce !== "attacker", `${route}: CSP nonce missing`);
+  nonces.add(nonce);
+  const scripts = [...html.matchAll(/<script\b[^>]*>/g)];
+  assert.ok(scripts.length > 0);
+  for (const [tag] of scripts)
+    assert.ok(tag.includes(`nonce="${nonce}"`), `${route}: blocked ${tag}`);
+  assert.equal(response.headers.get("x-frame-options"), "DENY");
+  assert.equal(response.headers.get("x-content-type-options"), "nosniff");
+  assert.ok(response.headers.get("strict-transport-security"));
+  assert.equal(response.headers.get("x-powered-by"), null);
+}
+assert.equal(nonces.size, 4, "Every response needs a fresh nonce");
+console.log("PASS security headers and per-request script nonces");
