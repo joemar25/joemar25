@@ -4,7 +4,7 @@ The homepage and contact page link to `/resume`. Visitors enter an email address
 
 ## Configuration
 
-Copy `.env.example` to ignored `.env.local` and fill the values privately, or set them in the host's secret environment configuration. Do not paste actual credentials into source, documentation, logs or chat.
+Copy `.env.example` to ignored `.env` and fill the values privately, or set them in the host's secret environment configuration. Do not paste actual credentials into source, documentation, logs or chat.
 
 | Variable                 | Purpose                                                                                                                                                                                      |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
