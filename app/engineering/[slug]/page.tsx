@@ -4,6 +4,7 @@ import { ContentMarkdown } from "@/components/content-markdown";
 import { PageIntro } from "@/components/page-intro";
 import { readCollection } from "@/lib/content.mjs";
 import Link from "next/link";
+import { LinkPeek } from "@/components/link-peek";
 import { ArticleCard } from "@/components/article-card";
 import { readingMinutes } from "@/lib/engineering.mjs";
 import { profile } from "@/lib/profile";
@@ -86,6 +87,7 @@ export default async function Article({
       <div className="article-contact">
         <p>Have a similar challenge?</p>
         <Link className="button" href="/contact">
+          <LinkPeek kind="mail" />
           Start a conversation →
         </Link>
       </div>

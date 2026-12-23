@@ -1,6 +1,7 @@
 import { ResourceLink } from "@/components/resource-link";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LinkPeek } from "@/components/link-peek";
 import { PageIntro } from "@/components/page-intro";
 import { profile } from "@/lib/profile";
 import { SkillList } from "@/components/skill-list";
@@ -85,7 +86,10 @@ export default function About() {
           <Link href="/projects">View my projects →</Link>
         </p>
         <p>
-          <Link href="/contact">Get in touch →</Link>
+          <Link href="/contact">
+            <LinkPeek kind="mail" />
+            Get in touch →
+          </Link>
         </p>
       </section>
       <aside className="about-play">

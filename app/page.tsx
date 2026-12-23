@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LinkPeek } from "@/components/link-peek";
 import { readCollection } from "@/lib/content.mjs";
 import { profile } from "@/lib/profile";
 import { ProjectCard } from "@/components/project-card";
@@ -109,6 +110,7 @@ export default function Home() {
           worth solving?
         </h2>
         <Link href="/contact" className="button">
+          <LinkPeek kind="mail" />
           Let’s talk →
         </Link>
       </section>

@@ -4,6 +4,7 @@
   grid-template-areas: "intro play" "body play";
   column-gap: 48px;
   align-items: start;
+  padding-bottom: 64px;
 }
 .about-intro {
   grid-area: intro;
@@ -156,10 +157,11 @@
   .about-layout {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "intro" "body" "play";
+    padding-bottom: 40px;
   }
   .about-play {
     position: static;
-    margin: 0 0 32px;
+    margin: 0;
     width: 100%;
     max-width: 420px;
   }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LinkPeek } from "@/components/link-peek";
 export default function NotFound() {
   return (
     <section className="page-intro">
@@ -13,6 +14,7 @@ export default function NotFound() {
           View my projects →
         </Link>
         <Link className="text-link" href="/contact">
+          <LinkPeek kind="mail" />
           Contact me →
         </Link>
       </div>

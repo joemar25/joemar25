@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { LinkPeek } from "@/components/link-peek";
 import { usePathname } from "next/navigation";
 
 const links = [
@@ -21,6 +22,7 @@ export function HeaderContact() {
       href="/contact"
       aria-current={isCurrent(pathname, "/contact") ? "page" : undefined}
     >
+      <LinkPeek kind="mail" />
       Contact <span aria-hidden="true">→</span>
     </Link>
   );

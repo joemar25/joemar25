@@ -1,4 +1,5 @@
 import { ResourceLink } from "@/components/resource-link";
+import { LinkPeek } from "@/components/link-peek";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Link from "next/link";
@@ -77,10 +78,24 @@ export default async function RootLayout({
               <p>Thoughtful software. Real-world purpose.</p>
             </div>
             <div className="footer-links">
-              <ResourceLink href={profile.github}>GitHub ↗</ResourceLink>
-              <ResourceLink href={profile.linkedin}>LinkedIn ↗</ResourceLink>
-              <Link href="/contact">Contact →</Link>
-              {resumeDownloadEnabled() && <Link href="/resume">Resume ↓</Link>}
+              <ResourceLink href={profile.github}>
+                <LinkPeek kind="github" />
+                GitHub ↗
+              </ResourceLink>
+              <ResourceLink href={profile.linkedin}>
+                <LinkPeek kind="linkedin" />
+                LinkedIn ↗
+              </ResourceLink>
+              <Link href="/contact">
+                <LinkPeek kind="mail" />
+                Contact →
+              </Link>
+              {resumeDownloadEnabled() && (
+                <Link href="/resume">
+                  <LinkPeek kind="resume" />
+                  Resume ↓
+                </Link>
+              )}
             </div>
             <p className="copyright">
               © {new Date().getFullYear()} {profile.name}

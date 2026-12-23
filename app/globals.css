@@ -644,6 +644,18 @@ em {
   background-image: radial-gradient(var(--visual-dot) 1px, transparent 1px);
   background-size: 20px 20px;
 }
+.hero-visual::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--status) 12%, transparent),
+    transparent 68%
+  );
+  pointer-events: none;
+}
 .visual-top {
   position: absolute;
   top: 22px;
@@ -706,6 +718,17 @@ em {
   height: 8px;
   border-radius: 50%;
   background: var(--status);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--status) 55%, transparent);
+}
+.orbit::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 2px solid transparent;
+  border-top-color: color-mix(in srgb, var(--status) 55%, transparent);
+  border-radius: inherit;
+  transform: rotate(-32deg);
+  opacity: 0.65;
 }
 .orbit-two {
   --orbit-start: 40deg;
@@ -718,6 +741,7 @@ em {
   animation-direction: reverse;
 }
 .system-node {
+  --node-tilt: -8deg;
   position: absolute;
   background: var(--node-bg);
   border: 1px solid var(--node-border);
@@ -744,6 +768,7 @@ em {
   transform: rotate(-8deg);
 }
 .node-cloud {
+  --node-tilt: 9deg;
   top: 30%;
   right: 12%;
   background: var(--node-cloud-bg);
@@ -752,6 +777,7 @@ em {
   animation-delay: -2s;
 }
 .node-mobile {
+  --node-tilt: -4deg;
   bottom: 15%;
   left: 34%;
   transform: rotate(-4deg);
@@ -773,6 +799,90 @@ em {
   }
   to {
     transform: rotate(calc(var(--orbit-start) + 360deg));
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-visual::before {
+    animation: systems-breathe 9s ease-in-out infinite;
+  }
+  .system-node {
+    animation:
+      node-float 6s ease-in-out infinite,
+      node-sway 12s ease-in-out infinite;
+  }
+  .node-cloud {
+    animation-delay:
+      -2s,
+      -4s;
+  }
+  .node-mobile {
+    animation-delay:
+      -4s,
+      -8s;
+  }
+  .system-node::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    border: 1px solid var(--status);
+    opacity: 0;
+    pointer-events: none;
+    animation: node-signal 6s ease-out infinite;
+  }
+  .node-cloud::after {
+    animation-delay: -2s;
+  }
+  .node-mobile::after {
+    animation-delay: -4s;
+  }
+  .hero-visual .status-dot {
+    animation: systems-beacon 4s ease-in-out infinite;
+  }
+}
+@keyframes systems-breathe {
+  0%,
+  100% {
+    transform: scale(0.85);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.9;
+  }
+}
+@keyframes node-sway {
+  0%,
+  100% {
+    transform: rotate(var(--node-tilt));
+  }
+  50% {
+    transform: rotate(calc(var(--node-tilt) + 5deg));
+  }
+}
+@keyframes node-signal {
+  0%,
+  65%,
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+  72% {
+    transform: scale(1);
+    opacity: 0.35;
+  }
+  92% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+}
+@keyframes systems-beacon {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+  50% {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--status) 14%, transparent);
   }
 }
 .visual-bottom {
@@ -1198,6 +1308,234 @@ h2 {
   margin-left: auto;
   font-size: 12px;
 }
+a:has(> .link-peek) {
+  position: relative;
+}
+.link-peek {
+  position: absolute;
+  z-index: 2;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  margin-left: -20px;
+  opacity: 0;
+  pointer-events: none;
+}
+/* Bridges the gap so the pointer can travel from the label to the icon. */
+.link-peek::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -12px;
+}
+/* Line from the label to its icon, shown while the icon is being chased. */
+.link-peek-tether {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: calc(50% - 1.5px);
+  width: 3px;
+  height: 32px;
+  background: var(--brand);
+  transform-origin: bottom;
+  opacity: 0;
+  pointer-events: none;
+}
+.link-peek[data-chase] .link-peek-tether {
+  opacity: 1;
+}
+.link-peek-tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--accent);
+  color: var(--ink);
+}
+.link-peek-tile::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 2px solid var(--brand);
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+}
+.header-contact .link-peek {
+  top: calc(100% + 8px);
+  bottom: auto;
+}
+.header-contact .link-peek-tether {
+  top: -8px;
+  height: 28px;
+  transform-origin: top;
+}
+.header-contact .link-peek::before {
+  inset: -8px 0 0;
+}
+:is(.text-link, .prose a, .project-links a) > .link-peek {
+  top: calc(50% - 20px);
+  bottom: auto;
+  left: calc(100% + 16px);
+  margin-left: 0;
+}
+:is(.text-link, .prose a, .project-links a) .link-peek-tether {
+  top: calc(50% - 1px);
+  left: -14px;
+  width: 1px;
+  height: 2px;
+  transform-origin: left;
+}
+:is(.text-link, .prose a, .project-links a) > .link-peek::before {
+  inset: 0 0 0 -16px;
+}
+.link-peek svg,
+.contact-icon svg {
+  overflow: visible;
+}
+a:focus-visible > .link-peek {
+  opacity: 1;
+}
+@media (hover: hover) and (pointer: fine) {
+  a:hover > .link-peek {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  /* Mid-chase only the icon itself is a target, never the spot it left. */
+  a > .link-peek[data-chase] {
+    opacity: 1;
+    pointer-events: none;
+  }
+  .link-peek:is([data-chase="waiting"], [data-chase="caught"]) .link-peek-tile {
+    pointer-events: auto;
+  }
+  .link-peek[data-chase="dodging"] .link-peek-tile {
+    pointer-events: none;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .link-peek {
+    transform: translateY(10px) rotate(-10deg) scale(0.9);
+    transition:
+      transform 200ms cubic-bezier(0.23, 1, 0.32, 1),
+      opacity 150ms ease;
+  }
+  .header-contact .link-peek {
+    transform: translateY(-10px) rotate(-10deg) scale(0.9);
+  }
+  a:is(:hover, :focus-visible) > .link-peek,
+  a > .link-peek[data-chase] {
+    transform: none;
+  }
+  .link-peek-tile {
+    transition: translate 260ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .link-peek-tether {
+    transition:
+      transform 260ms cubic-bezier(0.23, 1, 0.32, 1),
+      opacity 150ms ease;
+  }
+  .link-peek[data-chase="dodging"] .link-peek-tile {
+    animation: peek-hop 260ms ease-in-out;
+  }
+  .link-peek[data-chase="caught"] .link-peek-tile {
+    animation: peek-caught 600ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .link-peek[data-chase="caught"] .link-peek-tile::after {
+    animation: peek-burst 600ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  a:focus-visible > .link-peek {
+    transition: none;
+  }
+  .glyph-tail,
+  .glyph-flap,
+  .glyph-dot {
+    transform-box: view-box;
+  }
+  .glyph-tail {
+    transform-origin: 9px 19px;
+  }
+  .glyph-flap {
+    transform-origin: 12px 7px;
+  }
+  :is(a:has(> .link-peek), .contact-social-card, .contact-email-card):hover {
+    .glyph-tail {
+      animation: glyph-wag 700ms ease-in-out 100ms;
+    }
+    .glyph-flap {
+      animation: glyph-open 700ms ease-in-out 100ms;
+    }
+    .glyph-dot {
+      animation: glyph-hop 500ms ease-in-out 100ms;
+    }
+    .glyph-draw {
+      animation: glyph-draw 500ms cubic-bezier(0.77, 0, 0.175, 1) 100ms
+        backwards;
+    }
+  }
+}
+@keyframes peek-hop {
+  50% {
+    transform: translateY(-10px) rotate(12deg);
+  }
+}
+@keyframes peek-caught {
+  from {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(220deg) scale(1.2);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes peek-burst {
+  from {
+    opacity: 0.9;
+  }
+  to {
+    opacity: 0;
+    transform: scale(2);
+  }
+}
+@keyframes glyph-wag {
+  20%,
+  60% {
+    transform: rotate(24deg);
+  }
+  40%,
+  80% {
+    transform: rotate(-18deg);
+  }
+}
+@keyframes glyph-open {
+  40%,
+  60% {
+    transform: scaleY(-0.8);
+  }
+}
+@keyframes glyph-hop {
+  40% {
+    transform: translateY(-5px);
+  }
+  75% {
+    transform: translateY(1px);
+  }
+}
+@keyframes glyph-draw {
+  from {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+}
 .copyright {
   width: 100%;
   margin: 8px 0 0;
@@ -1481,6 +1819,12 @@ h2 {
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .hero-visual::before,
+  .hero-visual::after,
+  .hero-visual *::before,
+  .hero-visual *::after {
+    animation: none !important;
+  }
   * {
     animation: none !important;
     transition: none !important;

@@ -1,4 +1,5 @@
 import { ResourceLink } from "@/components/resource-link";
+import { LinkPeek } from "@/components/link-peek";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -64,6 +65,7 @@ export default async function Project({
                 className={`button${project.demo ? " button-secondary" : ""}`}
                 href={project.repository}
               >
+                <LinkPeek kind="github" />
                 View source on GitHub ↗
               </ResourceLink>
             )}

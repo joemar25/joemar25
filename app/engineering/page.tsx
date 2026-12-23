@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LinkPeek } from "@/components/link-peek";
 import { ArticleCard } from "@/components/article-card";
 import { ResourceLink } from "@/components/resource-link";
 import { readCollection } from "@/lib/content.mjs";
@@ -50,6 +51,7 @@ export default async function Engineering({
             product easier to use.
           </p>
           <ResourceLink className="text-link" href={profile.github}>
+            <LinkPeek kind="github" />
             View my GitHub <span aria-hidden="true">↗</span>
           </ResourceLink>
         </div>
@@ -128,6 +130,7 @@ export default async function Engineering({
           <p>I’d like to hear what you’re building.</p>
         </div>
         <Link className="button" href="/contact">
+          <LinkPeek kind="mail" />
           Let’s talk <span aria-hidden="true">→</span>
         </Link>
       </section>
