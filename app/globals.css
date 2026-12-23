@@ -1328,21 +1328,37 @@ a:has(> .link-peek) {
   position: absolute;
   inset: 0 0 -12px;
 }
-/* Line from the label to its icon, shown while the icon is being chased. */
-.link-peek-tether {
+/* Striped rope from the label to its icon, shown during a chase. */
+.link-peek-rope {
   position: absolute;
-  z-index: -1;
-  top: 50%;
-  left: calc(50% - 1.5px);
-  width: 3px;
-  height: 32px;
-  background: var(--brand);
-  transform-origin: bottom;
+  inset: 0;
+  fill: none;
+  stroke-linecap: round;
+  overflow: visible;
   opacity: 0;
   pointer-events: none;
 }
-.link-peek[data-chase] .link-peek-tether {
+.link-peek[data-chase] .link-peek-rope {
   opacity: 1;
+}
+.rope-edge {
+  stroke: var(--ink);
+  stroke-width: 9px;
+}
+.rope-body {
+  stroke: var(--brand);
+  stroke-width: 6px;
+}
+.rope-twist {
+  stroke: var(--paper);
+  stroke-width: 6px;
+  stroke-linecap: butt;
+  stroke-dasharray: 3 7;
+}
+.rope-knot {
+  fill: var(--brand);
+  stroke: var(--ink);
+  stroke-width: 1.5px;
 }
 .link-peek-tile {
   position: relative;
@@ -1368,11 +1384,6 @@ a:has(> .link-peek) {
   top: calc(100% + 8px);
   bottom: auto;
 }
-.header-contact .link-peek-tether {
-  top: -8px;
-  height: 28px;
-  transform-origin: top;
-}
 .header-contact .link-peek::before {
   inset: -8px 0 0;
 }
@@ -1381,13 +1392,6 @@ a:has(> .link-peek) {
   bottom: auto;
   left: calc(100% + 16px);
   margin-left: 0;
-}
-:is(.text-link, .prose a, .project-links a) .link-peek-tether {
-  top: calc(50% - 1px);
-  left: -14px;
-  width: 1px;
-  height: 2px;
-  transform-origin: left;
 }
 :is(.text-link, .prose a, .project-links a) > .link-peek::before {
   inset: 0 0 0 -16px;
@@ -1433,22 +1437,26 @@ a:focus-visible > .link-peek {
   .link-peek-tile {
     transition: translate 260ms cubic-bezier(0.23, 1, 0.32, 1);
   }
-  .link-peek-tether {
-    transition:
-      transform 260ms cubic-bezier(0.23, 1, 0.32, 1),
-      opacity 150ms ease;
+  .link-peek-rope {
+    transition: opacity 150ms ease;
+  }
+  .link-peek[data-chase] .rope-twist {
+    animation: rope-flow 500ms linear infinite;
+  }
+  a:hover > .link-peek:not([data-chase]) .link-peek-tile,
+  .link-peek[data-chase="waiting"] .link-peek-tile {
+    animation: peek-float 1200ms ease-in-out infinite;
   }
   .link-peek[data-chase="dodging"] .link-peek-tile {
     animation: peek-hop 260ms ease-in-out;
   }
   .link-peek[data-chase="caught"] .link-peek-tile {
-    animation: peek-caught 600ms cubic-bezier(0.23, 1, 0.32, 1);
+    animation:
+      peek-caught 600ms cubic-bezier(0.23, 1, 0.32, 1),
+      peek-dance 800ms ease-in-out 600ms infinite;
   }
   .link-peek[data-chase="caught"] .link-peek-tile::after {
-    animation: peek-burst 600ms cubic-bezier(0.23, 1, 0.32, 1);
-  }
-  a:focus-visible > .link-peek {
-    transition: none;
+    animation: peek-burst 1200ms cubic-bezier(0.23, 1, 0.32, 1) infinite;
   }
   .glyph-tail,
   .glyph-flap,
@@ -1461,20 +1469,45 @@ a:focus-visible > .link-peek {
   .glyph-flap {
     transform-origin: 12px 7px;
   }
-  :is(a:has(> .link-peek), .contact-social-card, .contact-email-card):hover {
+  :is(
+    a:has(> .link-peek):hover,
+    .contact-social-card:hover,
+    .contact-email-card:hover,
+    .link-peek[data-chase]
+  ) {
     .glyph-tail {
-      animation: glyph-wag 700ms ease-in-out 100ms;
+      animation: glyph-wag 1100ms ease-in-out infinite;
     }
     .glyph-flap {
-      animation: glyph-open 700ms ease-in-out 100ms;
+      animation: glyph-open 1500ms ease-in-out infinite;
     }
     .glyph-dot {
-      animation: glyph-hop 500ms ease-in-out 100ms;
+      animation: glyph-hop 900ms ease-in-out infinite;
     }
     .glyph-draw {
-      animation: glyph-draw 500ms cubic-bezier(0.77, 0, 0.175, 1) 100ms
-        backwards;
+      animation: glyph-draw 2200ms cubic-bezier(0.77, 0, 0.175, 1) infinite;
     }
+  }
+}
+@keyframes rope-flow {
+  to {
+    stroke-dashoffset: -10;
+  }
+}
+@keyframes peek-float {
+  25% {
+    transform: translateY(-2px) rotate(-5deg);
+  }
+  75% {
+    transform: translateY(2px) rotate(5deg);
+  }
+}
+@keyframes peek-dance {
+  25% {
+    transform: rotate(-14deg) scale(1.1);
+  }
+  75% {
+    transform: rotate(14deg) scale(1.1);
   }
 }
 @keyframes peek-hop {
@@ -1531,9 +1564,14 @@ a:focus-visible > .link-peek {
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
   }
-  to {
+  35%,
+  75% {
     stroke-dasharray: 1;
     stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: -1;
   }
 }
 .copyright {

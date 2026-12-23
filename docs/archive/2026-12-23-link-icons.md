@@ -16,12 +16,14 @@ animate their existing icons. No new dependency.
 
 The owner then asked for something fun when a visitor reaches for the icon. With a
 mouse, it dodges twice, then lets itself be caught, spins and can be clicked to
-follow its link. It resets 1.4 seconds after the pointer leaves. Only one
+follow its link. It resets 2.2 seconds after the pointer leaves. Only one
 icon can be out at a time: reaching for another link sends the first one home.
 The text link is unaffected. Reduced motion skips the chase, so the icon is clickable at once.
 Icons beside a label keep running away from it so they do not cover the text.
 
-A line joins a dodging icon to its label so its origin stays clear.
+A striped, springy rope ties a dodging icon to its label so its origin stays clear.
+It bows away from the label text. Icon motion loops while an icon is out, and each
+catch leads into another round. The rope is drawn only during a chase.
 
 ## Design-critic review
 
