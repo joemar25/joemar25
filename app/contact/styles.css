@@ -86,12 +86,20 @@
 .contact-monogram span {
   color: var(--brand);
 }
-.contact-art-star {
+.contact-art-envelope {
   position: absolute;
   top: 19%;
   right: 13%;
-  font-size: 42px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
   color: var(--brand);
+  transform: rotate(-12deg);
+}
+.contact-art-envelope svg {
+  width: 100%;
+  height: 100%;
 }
 .contact-section-heading {
   display: flex;
@@ -234,7 +242,7 @@
 @media (prefers-reduced-motion: no-preference) {
   .contact-social-card,
   .contact-icon,
-  .contact-art-star,
+  .contact-art-envelope,
   .contact-monogram {
     transition:
       transform 220ms ease,
@@ -249,8 +257,8 @@
     .contact-email-card:hover .contact-icon {
       transform: rotate(-8deg);
     }
-    .contact-art:hover .contact-art-star {
-      transform: rotate(90deg);
+    .contact-art:hover .contact-art-envelope {
+      transform: translateY(-4px) rotate(-6deg);
     }
     .contact-art:hover .contact-monogram {
       transform: rotate(0deg) scale(1.04);
@@ -285,10 +293,11 @@
   .contact-monogram {
     font-size: 112px;
   }
-  .contact-art-star {
+  .contact-art-envelope {
     top: 22%;
     right: 22%;
-    font-size: 32px;
+    width: 32px;
+    height: 32px;
   }
   .contact-orbit {
     width: 50%;

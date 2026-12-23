@@ -8,7 +8,7 @@ import {
   resumeDownloadEnabled,
 } from "@/lib/resume-server";
 import { notFound } from "next/navigation";
-import { profile } from "@/lib/profile";
+import { profile } from "@/lib/profile.mjs";
 export const metadata: Metadata = { title: "Download my resume" };
 export const dynamic = "force-dynamic";
 export default async function Resume() {

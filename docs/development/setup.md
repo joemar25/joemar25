@@ -27,7 +27,7 @@ With the production server running, `node tests/smoke.mjs` checks public routes,
 - `app/`: homepage, about, projects and project detail pages, engineering notes and article pages, contact, metadata, and 404.
 - `components/`: shared presentation components.
 - `content/projects/` and `content/articles/`: Markdown with frontmatter. Only `published: true` files are included in public routes.
-- `lib/`: public profile data, shared tools, and build-time content loading. Edit contact/positioning in `lib/profile.ts`; edit tools/featured skills in `lib/toolbox.mjs`, then run `npm run profile:sync`.
+- `lib/`: public profile data, shared tools, and build-time content loading. Edit your name, role, statement, location, contact details and links only in `lib/profile.mjs`; the designed pages and Plain view both read it, and a test rejects hardcoded copies; edit tools/featured skills in `lib/toolbox.mjs`, then run `npm run profile:sync`.
 - `public/`: public assets only. Never put confidential evidence here.
 - `tests/`: publication and content validation checks.
 - `.github/workflows/ci.yml`: lint, content tests, production build, and type checking.

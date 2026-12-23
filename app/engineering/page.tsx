@@ -5,16 +5,15 @@ import { ArticleCard } from "@/components/article-card";
 import { ResourceLink } from "@/components/resource-link";
 import { readCollection } from "@/lib/content.mjs";
 import { topicId } from "@/lib/engineering.mjs";
-import { profile } from "@/lib/profile";
+import { profile } from "@/lib/profile.mjs";
 import "./styles.css";
 
 export const metadata: Metadata = {
   title: "Writing",
-  description:
-    "Personal reflections by Joemar Jane Cardiño on thoughtful software, professional responsibility and the details that make a product easier to use.",
+  description: `Personal reflections by ${profile.name} on thoughtful software, professional responsibility and the details that make a product easier to use.`,
   authors: [{ name: profile.name, url: profile.linkedin }],
   openGraph: {
-    title: "Writing by Joemar Jane Cardiño",
+    title: `Writing by ${profile.name}`,
     description:
       "The thinking behind the work: personal reflections on building useful software and caring for the people who use it.",
     type: "website",
@@ -57,7 +56,19 @@ export default async function Engineering({
         </div>
         <div className="engineering-principles">
           <div className="principles-heading">
-            <span aria-hidden="true">✳</span>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="var(--brand)"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 15 12-12 4 4L9 19l-6 2 2-6ZM14 6l4 4M5 15l4 4" />
+            </svg>
             <span>WHAT I CARE ABOUT</span>
           </div>
           <ol>

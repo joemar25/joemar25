@@ -59,8 +59,21 @@ export function PageMotion({ children }: { children: React.ReactNode }) {
     };
 
     reset();
+    // Finish rather than remove the CSS entry animation: removing it on focus
+    // makes the browser replay it, blinking the page, when focus leaves.
+    function finishEntry() {
+      for (const animation of content!.getAnimations({ subtree: true })) {
+        if (
+          animation instanceof CSSAnimation &&
+          animation.animationName === "page-arrive"
+        )
+          animation.finish();
+      }
+    }
+    if (content.contains(document.activeElement)) finishEntry();
     function showFocused(event: FocusEvent) {
       if (!(event.target instanceof Node)) return;
+      finishEntry();
       for (const animation of animations) {
         const target = (animation.effect as KeyframeEffect | null)?.target;
         if (target instanceof Element && target.contains(event.target))

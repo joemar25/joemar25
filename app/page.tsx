@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { LinkPeek } from "@/components/link-peek";
 import { readCollection } from "@/lib/content.mjs";
-import { profile } from "@/lib/profile";
+import { profile } from "@/lib/profile.mjs";
 import { ProjectCard } from "@/components/project-card";
 import { SkillList } from "@/components/skill-list";
 import { ConnectedSystems } from "@/components/connected-systems";
@@ -17,7 +17,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">
-            <span className="status-dot" /> FULL-STACK SOFTWARE ENGINEER
+            <span className="status-dot" /> {profile.role.toUpperCase()}
           </p>
           <h1>
             Software for
@@ -29,13 +29,12 @@ export default function Home() {
           </p>
           <p className="professional-focus hero-focus">
             <span className="visually-hidden">
-              Enterprise applications, desktop and mobile tools, and reliable
-              data synchronization.
+              {profile.highlights.join(", ")}.
             </span>
             <span className="hero-focus-phrases" aria-hidden="true">
-              <span>Enterprise applications.</span>
-              <span>Desktop &amp; mobile tools.</span>
-              <span>Reliable data synchronization.</span>
+              {profile.highlights.map((highlight) => (
+                <span key={highlight}>{highlight}.</span>
+              ))}
             </span>
           </p>
           <div className="actions">
@@ -52,8 +51,8 @@ export default function Home() {
             </Link>
           </div>
           <p className="location">
-            <span aria-hidden="true">◉</span> Based in the Philippines ·
-            Aspiring to work internationally.
+            <span aria-hidden="true">◉</span> Based in {profile.location} ·{" "}
+            {profile.ambition}.
           </p>
         </div>
         <ConnectedSystems skills={profile.skills} />

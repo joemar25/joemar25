@@ -13,7 +13,7 @@ export function ArticleCard({
 }) {
   const mark =
     article.category === "User experience"
-      ? "✳"
+      ? "Aa"
       : article.category === "Professional practice"
         ? "◌"
         : "↳";

@@ -92,7 +92,11 @@ function setup(reducedMotion = true) {
     },
     window,
     getComputedStyle(node) {
-      return { overflowY: node.overflowY, overflowX: "visible" };
+      return {
+        overflowY: node.overflowY,
+        overflowX: "visible",
+        userSelect: node.userSelect ?? "none",
+      };
     },
   });
   exports.DragScroll();
@@ -230,4 +234,42 @@ test("other pointers and keyboard activation do not interfere with mouse gesture
   assert.equal(s.emit("click", { detail: 0 }).prevented, false);
   s.cleanup();
   assert.equal(s.root.dataset.dragScrolling, undefined);
+});
+
+test("grabbing a link scrolls the page without following it, and buttons stay native", () => {
+  const s = setup();
+  const tag = (name) => {
+    const element = new s.Element(false, s.body);
+    element.closest = (selector) =>
+      selector.split(", ").includes(name) ? element : null;
+    return element;
+  };
+  const link = tag("a");
+  s.emit("pointerdown", { target: link });
+  s.emit("pointermove", { target: link, clientY: 300 });
+  assert.deepEqual(s.scrolls, [100]);
+  s.emit("pointerup", { target: link });
+  assert.equal(s.emit("click", { target: link }).prevented, true);
+  s.emit("pointerdown", { target: link });
+  assert.equal(s.emit("click", { target: link }).prevented, false);
+
+  s.emit("pointerdown", { target: tag("button") });
+  s.emit("pointermove", { clientY: 200 });
+  assert.deepEqual(s.scrolls, [100]);
+});
+
+test("on copyable text, sideways drags select while vertical drags still scroll", () => {
+  const s = setup();
+  const text = new s.Element(false, s.body);
+  text.userSelect = "text";
+  s.emit("pointerdown", { target: text });
+  s.emit("pointermove", { target: text, clientX: 120, clientY: 398 });
+  s.emit("pointermove", { target: text, clientX: 160, clientY: 300 });
+  assert.deepEqual(s.scrolls, []);
+  assert.equal(s.cleared(), 0);
+  s.emit("pointerup", { target: text });
+
+  s.emit("pointerdown", { target: text });
+  s.emit("pointermove", { target: text, clientX: 102, clientY: 300 });
+  assert.deepEqual(s.scrolls, [100]);
 });

@@ -1,0 +1,61 @@
+/* Plain view follows the visitor's system colors, not the site theme. */
+html[data-theme]:has(.plain) {
+  --paper: Canvas;
+  --ink: CanvasText;
+  --focus: LinkText;
+  color-scheme: light dark;
+}
+.plain {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+  font:
+    17px/1.6 system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.plain h1,
+.plain h2 {
+  letter-spacing: normal;
+}
+.plain h1 {
+  margin: 24px 0 8px;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.plain h2 {
+  margin: 36px 0 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.plain p {
+  margin: 0 0 14px;
+}
+.plain ul {
+  margin: 0 0 14px;
+  padding-left: 22px;
+  list-style: disc;
+}
+.plain li {
+  margin-bottom: 6px;
+}
+.plain-projects li {
+  margin-bottom: 14px;
+}
+.plain a {
+  color: LinkText;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.plain-switch a {
+  display: inline-block;
+  padding: 10px 0;
+}
+@media print {
+  .plain-switch {
+    display: none;
+  }
+}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ResourceLink } from "@/components/resource-link";
 import { CopyButton } from "@/components/copy-button";
 import { ContactIcon } from "@/components/contact-icon";
-import { profile } from "@/lib/profile";
+import { profile } from "@/lib/profile.mjs";
 import { resumeDownloadEnabled } from "@/lib/resume-server";
 import "./styles.css";
 
@@ -25,8 +25,8 @@ export default function Contact() {
             about what we can build.
           </p>
           <span className="contact-location">
-            <span aria-hidden="true">◉</span> From the Philippines. One message
-            away.
+            <span aria-hidden="true">◉</span> From {profile.location}. One
+            message away.
           </span>
         </div>
         <div className="contact-art" aria-hidden="true">
@@ -39,7 +39,9 @@ export default function Contact() {
             j<span>.</span>
           </div>
           <span className="contact-art-note">Let’s connect the dots.</span>
-          <span className="contact-art-star">✳</span>
+          <span className="contact-art-envelope">
+            <ContactIcon kind="mail" />
+          </span>
         </div>
       </section>
       <section

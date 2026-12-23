@@ -7,7 +7,7 @@ import Link from "next/link";
 import { LinkPeek } from "@/components/link-peek";
 import { ArticleCard } from "@/components/article-card";
 import { readingMinutes } from "@/lib/engineering.mjs";
-import { profile } from "@/lib/profile";
+import { profile } from "@/lib/profile.mjs";
 import "../styles.css";
 export const dynamicParams = false;
 export function generateStaticParams() {

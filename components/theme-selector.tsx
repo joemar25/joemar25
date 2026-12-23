@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import {
   useEffect,
   useId,
@@ -13,6 +14,9 @@ import {
   themeChangeEvent,
   themeStorageKey,
 } from "@/lib/theme.mjs";
+
+// Menu order, with the letter that jumps to each item.
+const shortcuts = ["s", "v", "p"];
 
 function subscribe(listener: () => void) {
   function storage(event: StorageEvent) {
@@ -45,7 +49,7 @@ export function ThemeSelector() {
   const [focusedIndex, setFocusedIndex] = useState(0);
   const root = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
-  const options = useRef<(HTMLButtonElement | null)[]>([]);
+  const options = useRef<(HTMLElement | null)[]>([]);
   const menuId = useId();
   const theme = useSyncExternalStore(
     subscribe,
@@ -74,7 +78,11 @@ export function ThemeSelector() {
       event.preventDefault();
       const direction = event.key === "ArrowDown" ? 1 : -1;
       setFocusedIndex(
-        open ? (focusedIndex + direction + 2) % 2 : direction === 1 ? 0 : 1,
+        open
+          ? (focusedIndex + direction + shortcuts.length) % shortcuts.length
+          : direction === 1
+            ? 0
+            : shortcuts.length - 1,
       );
       setOpen(true);
     } else if (open && event.key === "Escape") {
@@ -83,10 +91,10 @@ export function ThemeSelector() {
       close();
     } else if (open && (event.key === "Home" || event.key === "End")) {
       event.preventDefault();
-      setFocusedIndex(event.key === "Home" ? 0 : 1);
-    } else if (open && ["s", "v"].includes(event.key.toLowerCase())) {
+      setFocusedIndex(event.key === "Home" ? 0 : shortcuts.length - 1);
+    } else if (open && shortcuts.includes(event.key.toLowerCase())) {
       event.preventDefault();
-      setFocusedIndex(event.key.toLowerCase() === "s" ? 0 : 1);
+      setFocusedIndex(shortcuts.indexOf(event.key.toLowerCase()));
     }
   }
 
@@ -183,6 +191,26 @@ export function ThemeSelector() {
             </span>
           </button>
         ))}
+        <Link
+          className="theme-option theme-option-plain"
+          href="/plain"
+          ref={(element) => {
+            options.current[2] = element;
+          }}
+          role="menuitem"
+          tabIndex={-1}
+          onClick={() => setOpen(false)}
+        >
+          <span
+            className="theme-preview"
+            data-preview="plain"
+            aria-hidden="true"
+          />
+          <span className="theme-option-copy">
+            <strong>Plain view</strong>
+            <span>One page, just the facts</span>
+          </span>
+        </Link>
       </div>
     </div>
   );

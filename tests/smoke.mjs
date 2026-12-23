@@ -14,6 +14,12 @@ const cases = [
   ["/projects/entropy-airquant", 200, "Entropy AirQuant"],
   ["/projects/microservices", 200, "Microservices"],
   ["/engineering", 200, "Articles."],
+  ["/play", 200, "Pick a game."],
+  ["/play/snake", 200, "Avoid the walls"],
+  ["/play/2048", 200, "Slide matching tiles"],
+  ["/play/neon-drift", 200, "Steer through the gaps"],
+  ["/play/tic-tac-toe", 200, "Tic-tac-toe board"],
+  ["/play/nonexistent", 404, "Page not found"],
   ["/contact", 200, "Pick your starting point."],
   [
     "/resume",
@@ -361,3 +367,20 @@ assert.equal(
 console.log(
   `PASS ${notes.length} engineering notes, authorship/sharing metadata and topic filters`,
 );
+
+const plainResponse = await fetch(new URL("/plain", origin));
+assert.equal(plainResponse.status, 200);
+const plainPage = await plainResponse.text();
+const plainBody = plainPage.slice(0, plainPage.indexOf("</main>"));
+for (const expected of [
+  "<h1>Joemar Jane Cardiño</h1>",
+  'href="mailto:joemar.cardino00@gmail.com"',
+  'href="https://github.com/joemar25"',
+  'href="https://www.linkedin.com/in/joemar25"',
+  'href="/projects"',
+])
+  assert.ok(plainBody.includes(expected), `/plain: missing ${expected}`);
+for (const chrome of ["<header", "<nav", "<img", "neon-cursor", "page-content"])
+  assert.ok(!plainBody.includes(chrome), `/plain: unexpected ${chrome}`);
+assert.equal(plainBody.includes('href="/resume"'), resumeEnabled);
+console.log("PASS plain view: facts and contact links without site chrome");

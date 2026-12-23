@@ -136,7 +136,6 @@ export function NeonCursor() {
     window.addEventListener("blur", hide);
     window.addEventListener(themeChangeEvent, hide);
     window.addEventListener("resize", hide);
-    document.addEventListener("scroll", hide, { passive: true, capture: true });
     media.addEventListener("change", hide);
     return () => {
       hide();
@@ -151,7 +150,6 @@ export function NeonCursor() {
       window.removeEventListener("blur", hide);
       window.removeEventListener(themeChangeEvent, hide);
       window.removeEventListener("resize", hide);
-      document.removeEventListener("scroll", hide, true);
       media.removeEventListener("change", hide);
     };
   }, []);

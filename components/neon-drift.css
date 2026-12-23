@@ -1,0 +1,150 @@
+/* The game stays dark in both themes, so its colors do not use page tokens. */
+.drift-stage {
+  --drift-ink: #faf3fa;
+  --drift-sky: #3a1d4d;
+  --drift-ground: #120d1c;
+  --drift-sun: #f06cce;
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  color: var(--drift-ink);
+  background:
+    radial-gradient(
+      circle at 50% 42%,
+      color-mix(in srgb, var(--drift-sun) 45%, transparent),
+      transparent 34%
+    ),
+    linear-gradient(
+      var(--drift-ground),
+      var(--drift-sky) 42%,
+      var(--drift-ground) 78%
+    );
+}
+html[data-theme="sage"] .drift-stage {
+  --drift-ink: #f7f7f0;
+  --drift-sky: #2f5746;
+  --drift-ground: #10201a;
+  --drift-sun: #c1d89a;
+}
+.drift-stage[data-status="playing"] {
+  touch-action: none;
+}
+.drift-stage:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.drift-stage canvas {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.drift-stage canvas[hidden] {
+  display: none;
+}
+.drift-hud {
+  position: absolute;
+  z-index: 1;
+  inset: 0 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 12px 12px 20px;
+  pointer-events: none;
+}
+.drift-score {
+  font-size: 26px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.drift-pause {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  color: inherit;
+  background: color-mix(in srgb, var(--drift-ground) 70%, transparent);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.drift-overlay {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: color-mix(in srgb, var(--drift-ground) 76%, transparent);
+}
+.drift-overlay h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+.drift-overlay p {
+  margin: 0;
+  max-width: 380px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.drift-start {
+  min-height: 48px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: 8px;
+  color: var(--drift-ground);
+  background: var(--drift-ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.drift-start:hover:not(:disabled) {
+  background: var(--drift-sun);
+}
+.drift-pause:focus-visible,
+.drift-start:focus-visible {
+  outline: 3px solid var(--drift-ink);
+  outline-offset: 3px;
+}
+.drift-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 32px;
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.drift-details p {
+  flex: 1 1 340px;
+  margin: 0;
+}
+.drift-calm {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--ink);
+  cursor: pointer;
+}
+.drift-calm input {
+  width: 20px;
+  height: 20px;
+}
+@media (max-width: 600px) {
+  .drift-stage {
+    aspect-ratio: 4 / 5;
+  }
+}

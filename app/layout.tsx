@@ -3,14 +3,13 @@ import { LinkPeek } from "@/components/link-peek";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Link from "next/link";
-import { profile } from "@/lib/profile";
+import { profile } from "@/lib/profile.mjs";
 import "./globals.css";
-import { NeonCursor } from "@/components/neon-cursor";
 import { ThemeSelector } from "@/components/theme-selector";
 import { HeaderContact, SiteNavigation } from "@/components/site-navigation";
 import { themeBootstrap } from "@/lib/theme.mjs";
 import { Wordmark } from "@/components/wordmark";
-import { PageMotion } from "@/components/page-motion";
+import { SiteFrame } from "@/components/site-frame";
 import { DragScroll } from "@/components/drag-scroll";
 import { ContentGuard } from "@/components/content-guard";
 import { resumeDownloadEnabled } from "@/lib/resume-server";
@@ -53,52 +52,55 @@ export default async function RootLayout({
       <body>
         <ContentGuard />
         <DragScroll />
-        <NeonCursor />
         <ResourceLink className="skip-link" href="#main">
           Skip to content
         </ResourceLink>
-        <div className="site-shell">
-          <header className="site-header">
-            <Wordmark />
-            <SiteNavigation />
-            <div className="header-actions">
-              <HeaderContact />
-              <ThemeSelector />
-            </div>
-          </header>
-          <main id="main">
-            <PageMotion>{children}</PageMotion>
-          </main>
-          <footer className="site-footer">
-            <div>
+        <SiteFrame
+          header={
+            <header className="site-header">
               <Wordmark />
-              <p>Thoughtful software. Real-world purpose.</p>
-            </div>
-            <div className="footer-links">
-              <ResourceLink href={profile.github}>
-                <LinkPeek kind="github" />
-                GitHub ↗
-              </ResourceLink>
-              <ResourceLink href={profile.linkedin}>
-                <LinkPeek kind="linkedin" />
-                LinkedIn ↗
-              </ResourceLink>
-              <Link href="/contact">
-                <LinkPeek kind="mail" />
-                Contact →
-              </Link>
-              {resumeDownloadEnabled() && (
-                <Link href="/resume">
-                  <LinkPeek kind="resume" />
-                  Resume ↓
+              <SiteNavigation />
+              <div className="header-actions">
+                <HeaderContact />
+                <ThemeSelector />
+              </div>
+            </header>
+          }
+          footer={
+            <footer className="site-footer">
+              <div>
+                <Wordmark />
+                <p>Thoughtful software. Real-world purpose.</p>
+              </div>
+              <div className="footer-links">
+                <ResourceLink href={profile.github}>
+                  <LinkPeek kind="github" />
+                  GitHub ↗
+                </ResourceLink>
+                <ResourceLink href={profile.linkedin}>
+                  <LinkPeek kind="linkedin" />
+                  LinkedIn ↗
+                </ResourceLink>
+                <Link href="/plain">Plain view →</Link>
+                <Link href="/contact">
+                  <LinkPeek kind="mail" />
+                  Contact →
                 </Link>
-              )}
-            </div>
-            <p className="copyright">
-              © {new Date().getFullYear()} {profile.name}
-            </p>
-          </footer>
-        </div>
+                {resumeDownloadEnabled() && (
+                  <Link href="/resume">
+                    <LinkPeek kind="resume" />
+                    Resume ↓
+                  </Link>
+                )}
+              </div>
+              <p className="copyright">
+                © {new Date().getFullYear()} {profile.name}
+              </p>
+            </footer>
+          }
+        >
+          {children}
+        </SiteFrame>
       </body>
     </html>
   );

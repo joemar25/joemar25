@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LinkPeek } from "@/components/link-peek";
 import { PageIntro } from "@/components/page-intro";
-import { profile } from "@/lib/profile";
+import { profile } from "@/lib/profile.mjs";
 import { SkillList } from "@/components/skill-list";
 import { Toolbox } from "@/components/toolbox";
 import { EngineeringFocus } from "@/components/engineering-focus";
@@ -14,7 +14,10 @@ export default function About() {
   return (
     <div className="about-layout">
       <div className="about-intro">
-        <PageIntro label="BEHIND THE WORK" title="Hi, I’m Joemar.">
+        <PageIntro
+          label="BEHIND THE WORK"
+          title={`Hi, I’m ${profile.firstName}.`}
+        >
           <p>
             {profile.role} | {profile.specialization}
           </p>
@@ -72,7 +75,7 @@ export default function About() {
           AI output is a starting point for review. Passing automated checks
           does not establish security, production readiness, or business impact.
           The{" "}
-          <ResourceLink href="https://github.com/joemar25/joemar25">
+          <ResourceLink href={profile.repository}>
             portfolio repository
           </ResourceLink>{" "}
           provides the implementation context for this workflow.
@@ -94,6 +97,9 @@ export default function About() {
       </section>
       <aside className="about-play">
         <BreakRoom />
+        <Link className="text-link" href="/play">
+          Play more games →
+        </Link>
       </aside>
     </div>
   );

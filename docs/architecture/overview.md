@@ -22,7 +22,7 @@ The application is a content-driven Next.js App Router portfolio. Keep standard 
 ```mermaid
 flowchart LR
   routes[app routes] --> ui[components]
-  routes --> profile[lib/profile.ts]
+  routes --> profile[lib/profile.mjs]
   routes --> loader[lib/content.mjs]
   loader --> content[content Markdown]
   tools[scripts + isolated tooling] --> graph[docs/generated/graphify]

@@ -2,13 +2,19 @@
 
 import { useEffect } from "react";
 
-// Keep native gestures inside controls, editable regions and nested scrollers.
+// Links scroll when grabbed; other controls, editable regions and nested scrollers keep native gestures.
 const controls =
-  'a, button, input, textarea, select, label, summary, iframe, video, audio, [role], [tabindex], [contenteditable]:not([contenteditable="false"]), [draggable="true"], [data-no-drag-scroll]';
+  'button, input, textarea, select, label, summary, iframe, video, audio, [role], [tabindex], [contenteditable]:not([contenteditable="false"]), [draggable="true"], [data-no-drag-scroll]';
 
 export function DragScroll() {
   useEffect(() => {
-    let gesture: { id: number; y: number; active: boolean } | null = null;
+    let gesture: {
+      id: number;
+      x: number;
+      y: number;
+      active: boolean;
+      selectable: boolean;
+    } | null = null;
     let suppressClick = false;
     const root = document.documentElement;
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -71,7 +77,13 @@ export function DragScroll() {
         const style = getComputedStyle(node);
         if (/(auto|scroll)/.test(style.overflowY + style.overflowX)) return;
       }
-      gesture = { id: event.pointerId, y: event.clientY, active: false };
+      gesture = {
+        id: event.pointerId,
+        x: event.clientX,
+        y: event.clientY,
+        active: false,
+        selectable: getComputedStyle(event.target).userSelect === "text",
+      };
       targetY = window.scrollY;
     }
 
@@ -82,7 +94,15 @@ export function DragScroll() {
         return;
       }
       const delta = gesture.y - event.clientY;
-      if (!gesture.active && Math.abs(delta) < 6) return;
+      if (!gesture.active) {
+        const sideways = Math.abs(event.clientX - gesture.x);
+        // On copyable text, dragging along a line selects it instead.
+        if (gesture.selectable && sideways >= 6 && sideways > Math.abs(delta)) {
+          gesture = null;
+          return;
+        }
+        if (Math.abs(delta) < 6) return;
+      }
       gesture.active = true;
       suppressClick = true;
       root.dataset.dragScrolling = "true";

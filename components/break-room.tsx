@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { gameResult, playRound } from "@/lib/grid-game.mjs";
+import "./break-room.css";
 
 export function BreakRoom() {
   const [board, setBoard] = useState<(string | null)[]>(Array(9).fill(null));
@@ -18,9 +19,21 @@ export function BreakRoom() {
   return (
     <section className="break-room" aria-labelledby="break-room-title">
       <div className="play-label">
-        <span className="play-spark" aria-hidden="true">
-          ✳
-        </span>{" "}
+        <svg
+          className="play-grid-icon"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+          aria-hidden="true"
+        >
+          <path d="M9 3v18M15 3v18M3 9h18M3 15h18" />
+          <path d="m4 4 3 3m0-3L4 7" />
+          <circle cx="12" cy="12" r="1.5" />
+        </svg>
         A LITTLE PLAY, A LITTLE LOGIC <span>01</span>
       </div>
       <h2 id="break-room-title">

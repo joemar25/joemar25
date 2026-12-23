@@ -1,0 +1,209 @@
+.game {
+  width: min(100%, 560px, max(300px, calc(100dvh - 260px)));
+}
+.game-bar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 44px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.game-bar p {
+  margin: 0;
+}
+.game-bar strong {
+  margin-left: 4px;
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.game-pause {
+  min-height: 44px;
+  margin-left: auto;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+.game-pause:hover:not(:disabled) {
+  background: var(--accent);
+}
+.game-pause:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.game-board {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--visual-bg);
+}
+.game-board[data-running="true"] {
+  touch-action: none;
+}
+.game-board:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.game-overlay {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: color-mix(in srgb, var(--paper) 84%, transparent);
+}
+.game-overlay h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 500;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+.game-overlay p {
+  margin: 0;
+  max-width: 340px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.game-action {
+  min-height: 48px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: 8px;
+  color: var(--paper);
+  background: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.game-action:hover {
+  background: var(--button-hover);
+}
+.game-pad {
+  display: none;
+  grid-template: "up up up" 56px "left down right" 56px / repeat(3, 72px);
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.game-pad button {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  background: var(--visual-bg);
+  font: inherit;
+  font-size: 22px;
+  touch-action: manipulation;
+}
+.game-pad [data-direction="up"] {
+  grid-area: up;
+  justify-self: center;
+  width: 72px;
+}
+.game-pad [data-direction="left"] {
+  grid-area: left;
+}
+.game-pad [data-direction="down"] {
+  grid-area: down;
+}
+.game-pad [data-direction="right"] {
+  grid-area: right;
+}
+@media (pointer: coarse) {
+  .game-pad {
+    display: grid;
+  }
+}
+
+/* Snake */
+.snake-field {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.snake-part {
+  fill: var(--brand);
+}
+.snake-head {
+  fill: var(--ink);
+}
+.snake-food {
+  fill: #d8434b;
+}
+html[data-theme="vice"] .snake-food {
+  fill: #ffc857;
+}
+
+/* 2048 */
+.merge-grid {
+  position: absolute;
+  inset: 2%;
+}
+.merge-cell,
+.merge-tile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 25%;
+  height: 25%;
+  padding: 2%;
+}
+.merge-cell::before,
+.merge-tile > span {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+.merge-cell::before {
+  content: "";
+  background: var(--paper);
+  opacity: 0.55;
+}
+.merge-tile > span {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--brand) var(--strength), var(--paper));
+  font-size: clamp(22px, 5vw, 40px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.merge-tile[data-tone="brand"] > span {
+  color: var(--paper);
+  background: var(--focus);
+}
+.merge-tile[data-tone="top"] > span {
+  color: var(--paper);
+  background: var(--ink);
+}
+.merge-tile[data-digits="4"] > span,
+.merge-tile[data-digits="5"] > span,
+.merge-tile[data-digits="6"] > span {
+  font-size: clamp(17px, 3.8vw, 30px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .merge-tile {
+    transition: transform 110ms ease-out;
+  }
+  .merge-tile > span {
+    animation: tile-pop 140ms ease-out backwards;
+  }
+}
+@keyframes tile-pop {
+  from {
+    transform: scale(0.7);
+  }
+}

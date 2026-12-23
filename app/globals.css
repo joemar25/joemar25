@@ -92,10 +92,6 @@ html[data-drag-scrolling="true"] body * {
 .page-intro > :nth-child(3) {
   animation-delay: 130ms;
 }
-.page-content:focus-within,
-.page-intro:focus-within > * {
-  animation: none;
-}
 @keyframes page-arrive {
   from {
     opacity: 0;
@@ -414,6 +410,14 @@ input:focus-visible {
 .theme-preview[data-preview="vice"]::before {
   background: #f6a1d5;
   box-shadow: 0 9px 0 #55dbd5;
+}
+.theme-preview[data-preview="plain"] {
+  background: #ffffff;
+  border-color: #767676;
+}
+.theme-preview[data-preview="plain"]::before {
+  background: #000000;
+  box-shadow: 0 9px 0 #000000;
 }
 .theme-option-copy {
   display: grid;

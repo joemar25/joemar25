@@ -4,7 +4,7 @@ import { PageIntro } from "@/components/page-intro";
 import { ProjectCard } from "@/components/project-card";
 import { readCollection } from "@/lib/content.mjs";
 import { projectAreas, publishedAreas } from "@/lib/project-areas.mjs";
-import { profile } from "@/lib/profile";
+import { profile } from "@/lib/profile.mjs";
 export const metadata: Metadata = { title: "Projects" };
 export default async function Projects({
   searchParams,
