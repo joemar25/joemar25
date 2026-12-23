@@ -296,7 +296,7 @@ test("profile synchronization detects drift, preserves other content and handles
     });
   fs.writeFileSync(
     file,
-    "# Keep this header\r\n<!-- BEGIN:toolbox -->\r\nstale\r\n<!-- END:toolbox -->\r\nKeep this footer\r\n",
+    "# Keep this header\r\n<!-- BEGIN:introduction -->\r\nold\r\n<!-- END:introduction -->\r\nKeep this middle\r\n<!-- BEGIN:toolbox -->\r\nstale\r\n<!-- END:toolbox -->\r\nKeep this footer\r\n",
   );
   assert.notEqual(run("--check").status, 0);
   assert.ok(fs.readFileSync(file, "utf8").includes("stale"));
@@ -305,6 +305,8 @@ test("profile synchronization detects drift, preserves other content and handles
   assert.ok(updated.startsWith("# Keep this header\r\n"));
   assert.ok(updated.endsWith("Keep this footer\r\n"));
   assert.ok(updated.includes("Next.js"));
+  assert.ok(updated.includes("END:introduction -->\r\nKeep this middle\r\n"));
+  assert.ok(updated.includes("Desktop &amp; Mobile"));
   assert.equal(run("--check").status, 0);
   fs.writeFileSync(file, "# Missing markers\n");
   assert.notEqual(run().status, 0);

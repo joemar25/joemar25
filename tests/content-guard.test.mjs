@@ -49,7 +49,11 @@ test("links and content cannot be dragged or copied, while text fields can", () 
 
   const prevented = (name, target) => {
     let result = false;
-    listeners.get(name)({ target, preventDefault: () => (result = true) });
+    listeners.get(name)({
+      type: name,
+      target,
+      preventDefault: () => (result = true),
+    });
     return result;
   };
   for (const name of ["dragstart", "selectstart", "copy", "cut"]) {

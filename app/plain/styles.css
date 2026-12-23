@@ -42,7 +42,7 @@ html[data-theme]:has(.plain) {
 .plain li {
   margin-bottom: 6px;
 }
-.plain-projects li {
+.plain-entries li {
   margin-bottom: 14px;
 }
 .plain a {

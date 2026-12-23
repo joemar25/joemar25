@@ -3,6 +3,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { readCollection } from "../lib/content.mjs";
+import { toolbox } from "../lib/toolbox.mjs";
 import { projectAreas, publishedAreas } from "../lib/project-areas.mjs";
 const origin = process.env.PORTFOLIO_TEST_ORIGIN || "http://127.0.0.1:3000";
 const resumeEnabled = process.env.PORTFOLIO_TEST_RESUME_ENABLED === "true";
@@ -377,10 +378,20 @@ for (const expected of [
   'href="mailto:joemar.cardino00@gmail.com"',
   'href="https://github.com/joemar25"',
   'href="https://www.linkedin.com/in/joemar25"',
-  'href="/projects"',
 ])
   assert.ok(plainBody.includes(expected), `/plain: missing ${expected}`);
 for (const chrome of ["<header", "<nav", "<img", "neon-cursor", "page-content"])
   assert.ok(!plainBody.includes(chrome), `/plain: unexpected ${chrome}`);
+for (const [collection, base] of [
+  ["projects", "/projects"],
+  ["articles", "/engineering"],
+])
+  for (const entry of readCollection(collection))
+    assert.ok(
+      plainBody.includes(`href="${base}/${entry.slug}"`),
+      `/plain: missing ${entry.slug}`,
+    );
+for (const { name } of toolbox.flatMap((group) => group.tools))
+  assert.ok(plainBody.includes(name), `/plain: missing ${name}`);
 assert.equal(plainBody.includes('href="/resume"'), resumeEnabled);
 console.log("PASS plain view: facts and contact links without site chrome");

@@ -208,7 +208,7 @@ export function ThemeSelector() {
           />
           <span className="theme-option-copy">
             <strong>Plain view</strong>
-            <span>One page, just the facts</span>
+            <span>Everything on one page</span>
           </span>
         </Link>
       </div>

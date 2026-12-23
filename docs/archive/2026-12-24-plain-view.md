@@ -12,3 +12,21 @@ The owner asked for a "no design" option: a straightforward one-pager showing on
 - Chrome desktop, production build: menu keyboard order, opening from the menu, returning to the full site with its theme intact, light and dark rendering. At a simulated 340px width nothing overflowed.
 - Fixed afterwards: headings inherited tight letter spacing from the site.
 - Unchecked: real phones, Firefox, Safari and printed output.
+
+## Follow-up: one source for details, copying allowed here
+
+The owner asked for the designed site and Plain view to share data edited in one place, and left the copying decision open.
+
+- `lib/profile.mjs` replaces `lib/profile.ts` and now also holds the location, ambition, highlights, repository link and resume file name, which were typed into pages or `lib/resume.mjs`. `tests/profile.test.mjs` fails when a page, component or library repeats one of these details.
+- Plain view allows selecting and copying text. Sideways drags on its text select; vertical drags scroll; links are still not draggable. Every other page keeps the copy guard.
+- The GitHub profile `README.md` still has its own introduction; only its toolbox is synchronized.
+- `npm test`: 67 passed. Lint, typecheck, build and production smoke passed.
+
+## Follow-up: everything on Plain view, README introduction synced
+
+The owner asked for all data to show on Plain view. This supersedes the shorter selection above.
+
+- It now lists both emails, focus areas, the full toolbox, all 17 published projects (featured first, with role, stack, demo and source links), AI practices and article summaries. Drafts stay hidden through the existing publication filter.
+- Background, focus areas and AI practices moved from the About page into `lib/profile.mjs`, so both versions share them.
+- `npm run profile:sync` now also writes the README introduction; `profile:check` detects drift. The README greeting, project table and contact line remain hand-written.
+- `npm test`: 67 passed. Lint, typecheck, build and production smoke passed. Viewed in desktop Chrome, with no overflow at a simulated 340px width.
