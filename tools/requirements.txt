@@ -3,7 +3,7 @@ networkx==3.7
 numpy==2.5.5
 PyYAML==6.0.4
 RapidFuzz==3.14.7
-tree-sitter==0.25.2
+tree-sitter==0.27.0
 tree-sitter-bash==0.25.1
 tree-sitter-c==0.24.2
 tree-sitter-c-sharp==0.24.0
