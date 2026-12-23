@@ -1,28 +1,121 @@
 import type { Metadata } from "next";
-import { PageIntro } from "@/components/page-intro";
-import { profile } from "@/lib/profile";
 import Link from "next/link";
+import { ResourceLink } from "@/components/resource-link";
+import { CopyButton } from "@/components/copy-button";
+import { ContactIcon } from "@/components/contact-icon";
+import { profile } from "@/lib/profile";
+import { resumeDownloadEnabled } from "@/lib/resume-server";
+import "./styles.css";
+
 export const metadata: Metadata = { title: "Contact" };
+
 export default function Contact() {
   return (
-    <>
-      <PageIntro label="SAY HELLO" title="Let’s talk.">
-        <p>
-          Have an engineering opportunity or a project in mind? I’d like to hear
-          about it.
-        </p>
-      </PageIntro>
-      <section className="prose contact-list">
-        <Link href="/resume">
-          <span>Professional background</span>Download my resume ↗
-        </Link>
-        <a href={profile.linkedin}>
-          <span>Professional network</span>LinkedIn ↗
-        </a>
-        <a href={profile.github}>
-          <span>Code & projects</span>GitHub / joemar25 ↗
-        </a>
+    <div className="contact-page">
+      <section className="contact-hero" aria-labelledby="contact-title">
+        <div>
+          <p className="eyebrow">SAY HELLO / START SOMETHING</p>
+          <h1 id="contact-title">
+            Good things
+            <br />
+            start with <em>hello.</em>
+          </h1>
+          <p className="contact-lead">
+            Have an engineering opportunity or a project in mind? Let’s talk
+            about what we can build.
+          </p>
+          <span className="contact-location">
+            <span aria-hidden="true">↗</span> From the Philippines. One message
+            away.
+          </span>
+        </div>
+        <div className="contact-art" aria-hidden="true">
+          <div className="contact-art-grid" />
+          <span className="contact-art-caption">
+            IDEAS → CONVERSATIONS → POSSIBILITIES
+          </span>
+          <div className="contact-orbit" />
+          <div className="contact-monogram">
+            j<span>.</span>
+          </div>
+          <span className="contact-art-note">Let’s connect the dots.</span>
+          <span className="contact-art-star">✳</span>
+        </div>
       </section>
-    </>
+      <section
+        className="contact-methods"
+        aria-labelledby="contact-methods-title"
+      >
+        <div className="contact-section-heading">
+          <h2 id="contact-methods-title">Pick your starting point.</h2>
+          <span>01 — GET IN TOUCH</span>
+        </div>
+        <div className="contact-emails">
+          {profile.emails.map((email, index) => (
+            <div className="contact-email-card" key={email}>
+              <div className="contact-card-top">
+                <span className="contact-icon">
+                  <ContactIcon kind="mail" />
+                </span>
+                <span>EMAIL / 0{index + 1}</span>
+              </div>
+              <div className="contact-email-action">
+                <ResourceLink href={`mailto:${email}`}>{email}</ResourceLink>
+                <CopyButton value={email} label={email} />
+              </div>
+              <span className="contact-card-hint">
+                Open your email app <span aria-hidden="true">↗</span>
+              </span>
+            </div>
+          ))}
+        </div>
+        <div className="contact-socials">
+          <div className="contact-social-card">
+            <ResourceLink href={profile.linkedin}>
+              <span className="contact-icon">
+                <ContactIcon kind="linkedin" />
+              </span>
+              <span>
+                <small>THE PROFESSIONAL SIDE</small>
+                <strong>
+                  Connect on LinkedIn <span aria-hidden="true">↗</span>
+                </strong>
+              </span>
+            </ResourceLink>
+            <CopyButton value={profile.linkedin} label="LinkedIn URL" />
+          </div>
+          <div className="contact-social-card">
+            <ResourceLink href={profile.github}>
+              <span className="contact-icon">
+                <ContactIcon kind="github" />
+              </span>
+              <span>
+                <small>THE BUILDING SIDE</small>
+                <strong>
+                  Explore my GitHub <span aria-hidden="true">↗</span>
+                </strong>
+              </span>
+            </ResourceLink>
+            <CopyButton value={profile.github} label="GitHub URL" />
+          </div>
+          {resumeDownloadEnabled() && (
+            <Link className="contact-social-card contact-resume" href="/resume">
+              <span className="contact-icon">
+                <ContactIcon kind="resume" />
+              </span>
+              <span>
+                <small>PROFESSIONAL BACKGROUND</small>
+                <strong>
+                  Download my resume <span aria-hidden="true">↓</span>
+                </strong>
+              </span>
+            </Link>
+          )}
+        </div>
+      </section>
+      <p className="contact-closing">
+        An idea, a question, a new challenge.<span>I’d like to hear it.</span>
+      </p>
+    </div>
   );
 }

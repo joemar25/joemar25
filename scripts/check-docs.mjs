@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import matter from "gray-matter";
 
 const projectRoot = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -21,6 +22,28 @@ const excluded = new Set([
 ]);
 let errors = [];
 let count = 0;
+
+function contentRouteExists(route) {
+  const segments = route.split("/").filter(Boolean);
+  if (!segments.every((segment) => /^[a-z0-9-]+$/.test(segment))) return false;
+  if (fs.existsSync(path.join(root, "app", ...segments, "page.tsx")))
+    return true;
+  const [section, slug] = segments;
+  const collection =
+    section === "engineering"
+      ? "articles"
+      : section === "projects"
+        ? "projects"
+        : null;
+  if (!collection || segments.length !== 2) return false;
+  if (!fs.existsSync(path.join(root, "app", section, "[slug]", "page.tsx")))
+    return false;
+  const source = path.join(root, "content", collection, `${slug}.md`);
+  return (
+    fs.existsSync(source) &&
+    matter(fs.readFileSync(source, "utf8")).data.published === true
+  );
+}
 
 function walk(directory) {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
@@ -58,6 +81,13 @@ function check(file) {
     if (/^(?:[a-z][\w+.-]*:|#|\/\/)/i.test(target)) continue;
     const local = decodeURIComponent(target.split(/[?#]/)[0]);
     if (!local) continue;
+    if (relative.startsWith("content/") && local.startsWith("/")) {
+      if (!contentRouteExists(local))
+        errors.push(
+          `${relative}: unknown or unpublished website route ${target}`,
+        );
+      continue;
+    }
     const resolved = path.resolve(path.dirname(file), local);
     if (!resolved.startsWith(root + path.sep) || !fs.existsSync(resolved))
       errors.push(`${relative}: broken or out-of-project link ${target}`);

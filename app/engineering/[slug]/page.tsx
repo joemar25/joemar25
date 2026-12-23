@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Markdown from "react-markdown";
+import { ContentMarkdown } from "@/components/content-markdown";
 import { PageIntro } from "@/components/page-intro";
 import { readCollection } from "@/lib/content.mjs";
+import Link from "next/link";
+import { ArticleCard } from "@/components/article-card";
+import { readingMinutes } from "@/lib/engineering.mjs";
+import { profile } from "@/lib/profile";
+import "../styles.css";
 export const dynamicParams = false;
 export function generateStaticParams() {
   return readCollection("articles").map(({ slug }) => ({ slug }));
@@ -19,6 +24,19 @@ export async function generateMetadata({
   return {
     title: article?.title ?? "Article not found",
     description: article?.summary,
+    authors: [{ name: profile.name, url: profile.linkedin }],
+    openGraph: {
+      type: "article",
+      title: article?.title ?? "Article not found",
+      description: article?.summary,
+      authors: [profile.linkedin],
+      section: article?.category,
+    },
+    twitter: {
+      card: "summary",
+      title: article?.title,
+      description: article?.summary,
+    },
   };
 }
 export default async function Article({
@@ -31,14 +49,46 @@ export default async function Article({
     (article) => article.slug === slug,
   );
   if (!article) notFound();
+  const related = readCollection("articles")
+    .filter((note) => note.slug !== slug)
+    .slice(0, 2);
   return (
-    <>
+    <div className="engineering-article">
+      <Link className="article-back text-link" href="/engineering">
+        ← The notebook
+      </Link>
       <PageIntro label={article.category} title={article.title}>
         <p>{article.summary}</p>
       </PageIntro>
-      <article className="prose">
-        <Markdown>{article.content}</Markdown>
+      <div className="article-byline">
+        <span>By {profile.name}</span>
+        <span>{readingMinutes(article.content)} min read</span>
+        <span>A personal engineering journal</span>
+      </div>
+      <article className="prose article-body">
+        <ContentMarkdown>{article.content}</ContentMarkdown>
       </article>
-    </>
+      {related.length > 0 && (
+        <section className="related-notes" aria-labelledby="related-title">
+          <div className="notes-heading">
+            <h2 id="related-title">Keep thinking.</h2>
+            <Link className="text-link" href="/engineering">
+              All notes →
+            </Link>
+          </div>
+          <div className="notes-grid">
+            {related.map((note, index) => (
+              <ArticleCard key={note.slug} article={note} index={index} />
+            ))}
+          </div>
+        </section>
+      )}
+      <div className="article-contact">
+        <p>Have a similar challenge?</p>
+        <Link className="button" href="/contact">
+          Start a conversation ↗
+        </Link>
+      </div>
+    </div>
   );
 }

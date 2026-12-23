@@ -1,11 +1,18 @@
+import { ResourceLink } from "@/components/resource-link";
 import type { Metadata } from "next";
 import { PageIntro } from "@/components/page-intro";
 import { ResumeForm } from "@/components/resume-form";
-import { resumeConfig, resumePdf } from "@/lib/resume-server";
+import {
+  resumeConfig,
+  resumePdf,
+  resumeDownloadEnabled,
+} from "@/lib/resume-server";
+import { notFound } from "next/navigation";
 import { profile } from "@/lib/profile";
 export const metadata: Metadata = { title: "Download my resume" };
 export const dynamic = "force-dynamic";
 export default async function Resume() {
+  if (!resumeDownloadEnabled()) notFound();
   let siteKey = "";
   try {
     const config = resumeConfig();
@@ -25,7 +32,8 @@ export default async function Resume() {
         ) : (
           <p role="status">
             My resume download isn’t available yet. You can reach me on{" "}
-            <a href={profile.linkedin}>LinkedIn</a> in the meantime.
+            <ResourceLink href={profile.linkedin}>LinkedIn</ResourceLink> in the
+            meantime.
           </p>
         )}
       </section>

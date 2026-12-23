@@ -1,5 +1,7 @@
 "use client";
 
+import { ResourceLink } from "@/components/resource-link";
+
 import { useState } from "react";
 
 export function ProjectEmbed({ src, title }: { src: string; title: string }) {
@@ -23,9 +25,9 @@ export function ProjectEmbed({ src, title }: { src: string; title: string }) {
       <button className="button" type="button" onClick={() => setLoaded(true)}>
         Load {title}
       </button>
-      <a className="text-link" href={src}>
+      <ResourceLink className="text-link" href={src}>
         Open video directly ↗
-      </a>
+      </ResourceLink>
     </div>
   );
 }

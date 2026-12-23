@@ -1,3 +1,4 @@
+import { ResourceLink } from "@/components/resource-link";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import Link from "next/link";
@@ -8,6 +9,8 @@ import { ThemeSelector } from "@/components/theme-selector";
 import { SiteNavigation } from "@/components/site-navigation";
 import { themeBootstrap } from "@/lib/theme.mjs";
 import { PageMotion } from "@/components/page-motion";
+import { ContentGuard } from "@/components/content-guard";
+import { resumeDownloadEnabled } from "@/lib/resume-server";
 
 export const metadata: Metadata = {
   title: {
@@ -45,10 +48,11 @@ export default async function RootLayout({
         />
       </head>
       <body>
+        <ContentGuard />
         <NeonCursor />
-        <a className="skip-link" href="#main">
+        <ResourceLink className="skip-link" href="#main">
           Skip to content
-        </a>
+        </ResourceLink>
         <div className="site-shell">
           <header className="site-header">
             <Link className="wordmark" href="/" aria-label="Joemar home">
@@ -73,10 +77,10 @@ export default async function RootLayout({
               <p>Thoughtful software. Real-world purpose.</p>
             </div>
             <div className="footer-links">
-              <a href={profile.github}>GitHub ↗</a>
-              <a href={profile.linkedin}>LinkedIn ↗</a>
+              <ResourceLink href={profile.github}>GitHub ↗</ResourceLink>
+              <ResourceLink href={profile.linkedin}>LinkedIn ↗</ResourceLink>
               <Link href="/contact">Contact ↗</Link>
-              <Link href="/resume">Resume ↓</Link>
+              {resumeDownloadEnabled() && <Link href="/resume">Resume ↓</Link>}
             </div>
             <p className="copyright">
               © {new Date().getFullYear()} {profile.name}

@@ -58,6 +58,21 @@ test("current content has unique slugs and configured GitHub repository links", 
     assert.match(project.repository, /^https:\/\/github\.com\/joemar25\//);
 });
 
+test("published personal journal entries omit code excerpts and internal configuration", () => {
+  const articles = readCollection("articles");
+  assert.ok(articles.length > 0);
+  for (const article of articles) {
+    assert.ok(
+      !article.content.includes("```"),
+      `${article.slug}: public code block`,
+    );
+    assert.doesNotMatch(
+      article.content,
+      /process\.env|RESUME_DOWNLOAD|\b(?:lib|app)\/[\w/.-]+/,
+    );
+  }
+});
+
 test("demo links reject unsafe URLs and incomplete availability evidence", () => {
   const demo =
     "demo: https://example.com/\ndemoStatus: reachable\nchecked: '2026-12-08'\n";

@@ -1,7 +1,8 @@
+import { ResourceLink } from "@/components/resource-link";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Markdown from "react-markdown";
+import { ContentMarkdown } from "@/components/content-markdown";
 import { readCollection } from "@/lib/content.mjs";
 import { PageIntro } from "@/components/page-intro";
 import { ProjectMedia } from "@/components/project-media";
@@ -84,15 +85,15 @@ export default async function Project({
                 ? "The public page was reachable. Sign-in and end-to-end features have not been tested."
                 : "The last request timed out. The hosted service may need time to start; this does not confirm that the app is offline."}
             </p>
-            <a className="text-link" href={project.demo}>
+            <ResourceLink className="text-link" href={project.demo}>
               {project.demoStatus === "reachable"
                 ? "Visit demo"
                 : "Try original demo"}{" "}
               ↗
-            </a>
+            </ResourceLink>
           </div>
         )}
-        <Markdown>{project.content}</Markdown>
+        <ContentMarkdown>{project.content}</ContentMarkdown>
         {project.metrics.length > 0 && (
           <section aria-label="Verified project results">
             <h2>Verified results</h2>
@@ -103,7 +104,9 @@ export default async function Project({
                   <dd>
                     <strong>{metric.value}</strong>
                     <p>{metric.context}</p>
-                    <a href={metric.source}>Measurement evidence ↗</a>
+                    <ResourceLink href={metric.source}>
+                      Measurement evidence ↗
+                    </ResourceLink>
                   </dd>
                 </div>
               ))}
@@ -112,9 +115,9 @@ export default async function Project({
         )}
         <ProjectMedia items={project.media} />
         {project.repository && (
-          <a className="button" href={project.repository}>
+          <ResourceLink className="button" href={project.repository}>
             View source on GitHub ↗
-          </a>
+          </ResourceLink>
         )}
         <p>
           <Link href="/projects">← All projects</Link>

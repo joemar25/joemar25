@@ -1,3 +1,4 @@
+import { ResourceLink } from "@/components/resource-link";
 import Image from "next/image";
 import type { ProjectMedia as Media } from "@/lib/project-details.mjs";
 import { ProjectEmbed } from "@/components/project-embed";
@@ -5,7 +6,7 @@ import { ProjectEmbed } from "@/components/project-embed";
 function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
   const src = after ? item.after! : item.src;
   return (
-    <a className="media-image-link" href={src}>
+    <ResourceLink className="media-image-link" href={src}>
       <Image
         src={after ? src : (item.thumbnail ?? src)}
         alt={after ? item.afterAlt! : item.alt!}
@@ -19,7 +20,7 @@ function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
         {after ? "after" : item.type === "comparison" ? "before" : "full-size"}{" "}
         image ↗
       </span>
-    </a>
+    </ResourceLink>
   );
 }
 
@@ -54,7 +55,7 @@ export function ProjectMedia({ items }: { items: Media[] }) {
                   default
                 />
               )}
-              <a href={item.src}>Download {item.title}</a>
+              <ResourceLink href={item.src}>Download {item.title}</ResourceLink>
             </video>
           ) : item.type === "embed" ? (
             <ProjectEmbed src={item.src} title={item.title} />

@@ -5,6 +5,7 @@ import fs from "node:fs";
 import { readCollection } from "../lib/content.mjs";
 import { projectAreas } from "../lib/project-areas.mjs";
 const origin = process.env.PORTFOLIO_TEST_ORIGIN || "http://127.0.0.1:3000";
+const resumeEnabled = process.env.PORTFOLIO_TEST_RESUME_ENABLED === "true";
 const cases = [
   ["/", 200, "Software for"],
   ["/about", 200, "Joemar"],
@@ -12,9 +13,13 @@ const cases = [
   ["/projects/github-followers-checker", 200, "View source on GitHub"],
   ["/projects/entropy-airquant", 200, "Entropy AirQuant"],
   ["/projects/microservices", 200, "Microservices"],
-  ["/engineering", 200, "There are no published articles yet"],
-  ["/contact", 200, "Download my resume"],
-  ["/resume", 200, "Download my resume"],
+  ["/engineering", 200, "The notebook."],
+  ["/contact", 200, "Pick your starting point."],
+  [
+    "/resume",
+    resumeEnabled ? 200 : 404,
+    resumeEnabled ? "Download my resume" : "Page not found",
+  ],
   ["/projects/nonexistent", 404, "Page not found"],
   ["/engineering/nonexistent", 404, "Page not found"],
   ["/admin", 404, "Page not found"],
@@ -23,6 +28,11 @@ const cases = [
     `/projects/${project.slug}`,
     200,
     project.demo ?? project.repository ?? project.title,
+  ]),
+  ...readCollection("articles").map((article) => [
+    `/engineering/${article.slug}`,
+    200,
+    article.title,
   ]),
   ...fs
     .readdirSync("content/projects")
@@ -41,6 +51,34 @@ for (const [route, status, expected] of cases) {
   assert.equal(response.status, status, route);
   assert.ok(body.includes(expected), `${route}: expected content missing`);
   if (status === 200) {
+    assert.equal(
+      body.includes('href="/resume"'),
+      resumeEnabled,
+      `${route}: resume link visibility must follow the server switch`,
+    );
+    if (route === "/about") {
+      assert.ok(body.includes('aria-label="Tic-tac-toe board"'));
+      assert.ok(body.includes("New round"));
+    }
+    for (const [anchor] of body.matchAll(/<a\b[^>]*>/g)) {
+      const href = anchor.match(/\bhref="([^"]*)"/)?.[1] ?? "";
+      if (/^(https?:)?\/\//i.test(href)) {
+        assert.ok(
+          anchor.includes('target="_blank"'),
+          `${route}: external link must open a new tab: ${href}`,
+        );
+        const rel = anchor.match(/\brel="([^"]*)"/)?.[1].split(/\s+/) ?? [];
+        assert.ok(
+          rel.includes("noopener") && rel.includes("noreferrer"),
+          `${route}: external link must isolate the new tab: ${href}`,
+        );
+      } else {
+        assert.ok(
+          !anchor.includes('target="_blank"'),
+          `${route}: internal/email link should retain its native behavior: ${href}`,
+        );
+      }
+    }
     const navigation = body.match(
       /<nav\b[^>]*aria-label="Main navigation"[^>]*>([\s\S]*?)<\/nav>/,
     )?.[1];
@@ -61,7 +99,20 @@ for (const [route, status, expected] of cases) {
         currentLinks[0][0].includes(`href="${currentSection}"`),
         `${route}: wrong active navigation section`,
       );
-    assert.ok(!body.includes("mailto:"), `${route}: personal email exposed`);
+    if (route === "/contact") {
+      for (const email of [
+        "joemar.cardino00@gmail.com",
+        "joemar.cardino000@gmail.com",
+      ]) {
+        assert.ok(body.includes(`href="mailto:${email}"`));
+        assert.ok(body.includes(`aria-label="Copy ${email}"`));
+      }
+      for (const label of ["LinkedIn URL", "GitHub URL"]) {
+        assert.ok(body.includes(`aria-label="Copy ${label}"`));
+      }
+    } else {
+      assert.ok(!body.includes("mailto:"), `${route}: unexpected email link`);
+    }
     assert.ok(
       body.includes('name="description"'),
       `${route}: missing description`,
@@ -80,7 +131,7 @@ assert.equal(cursorAsset.status, 200, "Custom cursor asset must be available");
 assert.ok(cursorAsset.headers.get("content-type").includes("image/svg+xml"));
 console.log("PASS 200 /cursors/neon-arrow.svg");
 assert.ok(
-  [403, 503].includes(download.status),
+  (resumeEnabled ? [403, 503] : [404]).includes(download.status),
   "Ungated resume download must fail",
 );
 assert.ok(download.headers.get("cache-control").includes("no-store"));
@@ -92,9 +143,24 @@ const invalidRequest = await fetch(new URL("/api/resume", origin), {
   headers: { "Content-Type": "application/json" },
   body: "null",
 });
-assert.ok([400, 403, 503].includes(invalidRequest.status));
+assert.ok(
+  (resumeEnabled ? [400, 403, 503] : [404]).includes(invalidRequest.status),
+);
 assert.ok(invalidRequest.headers.get("cache-control").includes("no-store"));
 console.log(`PASS ${invalidRequest.status} /api/resume (invalid request)`);
+if (!resumeEnabled) {
+  for (const route of [
+    "/resume?RESUME_DOWNLOAD=true",
+    "/resume-file/download?token=synthetic-token&RESUME_DOWNLOAD=true",
+  ]) {
+    const response = await fetch(new URL(route, origin));
+    assert.equal(
+      response.status,
+      404,
+      `${route}: query must not override server switch`,
+    );
+  }
+}
 
 const icons = fs
   .readdirSync("public/icons")
@@ -232,3 +298,46 @@ for (const route of ["/", "/", "/projects/word-to-pdf", "/nonexistent"]) {
 }
 assert.equal(nonces.size, 4, "Every response needs a fresh nonce");
 console.log("PASS security headers and per-request script nonces");
+
+const notes = readCollection("articles");
+const notesPage = await fetch(new URL("/engineering", origin)).then(
+  (response) => response.text(),
+);
+assert.ok(notes.length > 0, "Engineering needs published notes");
+for (const note of notes) {
+  assert.ok(
+    notesPage.includes(`href="/engineering/${note.slug}"`),
+    `Missing article card: ${note.slug}`,
+  );
+  const html = await fetch(new URL(`/engineering/${note.slug}`, origin)).then(
+    (response) => response.text(),
+  );
+  assert.ok(html.includes('property="og:type" content="article"'));
+  assert.ok(html.includes('name="author" content="Joemar Jane Cardiño"'));
+  assert.ok(html.includes("The notebook"));
+  assert.ok(html.includes("Keep thinking."));
+}
+for (const category of new Set(notes.map((note) => note.category))) {
+  const topic = category.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const html = await fetch(new URL(`/engineering?topic=${topic}`, origin)).then(
+    (response) => response.text(),
+  );
+  for (const note of notes) {
+    assert.equal(
+      html.includes(`href="/engineering/${note.slug}"`),
+      note.category === category,
+      `Article filter: ${topic} / ${note.slug}`,
+    );
+  }
+}
+const unknownTopic = await fetch(
+  new URL("/engineering?topic=unknown", origin),
+).then((response) => response.text());
+assert.equal(
+  (unknownTopic.match(/class="note-card(?: note-card-featured)?"/g) ?? [])
+    .length,
+  notes.length,
+);
+console.log(
+  `PASS ${notes.length} engineering notes, authorship/sharing metadata and topic filters`,
+);

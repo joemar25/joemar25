@@ -6,6 +6,7 @@ import { SkillList } from "@/components/skill-list";
 import { ConnectedSystems } from "@/components/connected-systems";
 import { projectAreas } from "@/lib/project-areas.mjs";
 import { EngineeringFocus } from "@/components/engineering-focus";
+import { resumeDownloadEnabled } from "@/lib/resume-server";
 
 export default function Home() {
   const projects = readCollection("projects").filter(
@@ -31,9 +32,11 @@ export default function Home() {
             <Link className="button" href="/projects">
               Explore my work <span aria-hidden="true">↗</span>
             </Link>
-            <Link className="button button-secondary" href="/resume">
-              Download my resume <span aria-hidden="true">↓</span>
-            </Link>
+            {resumeDownloadEnabled() && (
+              <Link className="button button-secondary" href="/resume">
+                Download my resume <span aria-hidden="true">↓</span>
+              </Link>
+            )}
             <Link className="text-link" href="/about">
               A little about me <span aria-hidden="true">→</span>
             </Link>

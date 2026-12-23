@@ -50,6 +50,45 @@ test("documentation rejects oversized maintained archives and links outside the 
   assert.equal(checkDocumentation(root).errors.length, 2);
 });
 
+test("content links resolve to website routes and reject drafts, missing routes and traversal", (t) => {
+  const root = fixture(t);
+  for (const directory of [
+    "app/about",
+    "app/engineering/[slug]",
+    "content/articles",
+  ]) {
+    fs.mkdirSync(path.join(root, directory), { recursive: true });
+  }
+  fs.writeFileSync(
+    path.join(root, "app/about/page.tsx"),
+    "export default function Page() {}",
+  );
+  fs.writeFileSync(
+    path.join(root, "app/engineering/[slug]/page.tsx"),
+    "export default function Page() {}",
+  );
+  fs.writeFileSync(
+    path.join(root, "content/articles/public.md"),
+    "---\npublished: true\n---\n[About](/about)\n[Note](/engineering/public)\n",
+  );
+  fs.writeFileSync(
+    path.join(root, "content/articles/draft.md"),
+    "---\npublished: false\n---\n",
+  );
+  assert.deepEqual(checkDocumentation(root).errors, []);
+  fs.appendFileSync(
+    path.join(root, "content/articles/public.md"),
+    "[Draft](/engineering/draft)\n[Missing](/engineering/missing)\n[Outside](/../about)\n",
+  );
+  const errors = checkDocumentation(root).errors;
+  assert.equal(errors.length, 3);
+  assert.ok(
+    errors.every((error) =>
+      error.includes("unknown or unpublished website route"),
+    ),
+  );
+});
+
 test("graph fingerprints change with maintained source but ignore generated tools and private environment files", (t) => {
   const root = fixture(t);
   fs.writeFileSync(path.join(root, "page.tsx"), "export default 1");

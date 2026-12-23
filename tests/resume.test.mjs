@@ -4,6 +4,10 @@ import os from "node:os";
 import path from "node:path";
 import { test } from "node:test";
 import {
+  resumeDownloadEnabled,
+  disabledResumeResponse,
+} from "../lib/resume-availability.mjs";
+import {
   downloadToken,
   validDownloadToken,
   resumeConfig,
@@ -15,6 +19,7 @@ import {
 const now = 1796688000000;
 const secret = "synthetic-test-secret-32-characters-only";
 const env = {
+  RESUME_DOWNLOAD: "true",
   NODE_ENV: "production",
   RESUME_SITE_URL: "https://portfolio.example",
   RESUME_FILE_PATH: "private/resume.pdf",
@@ -48,6 +53,20 @@ const verified = {
   hostname: "portfolio.example",
   action: "resume",
 };
+
+test("resume switch requires explicit true, denies configured access when off and disables caching", () => {
+  assert.equal(resumeDownloadEnabled({ resume_download: "true" }), false);
+  for (const value of [undefined, "false", "", "TRUE", "1", true]) {
+    const disabled = { ...env, RESUME_DOWNLOAD: value };
+    assert.equal(resumeDownloadEnabled(disabled), false);
+    assert.throws(() => resumeConfig(disabled), /disabled/);
+  }
+  assert.equal(resumeDownloadEnabled(env), true);
+  const response = disabledResumeResponse();
+  assert.equal(response.status, 404);
+  assert.ok(response.headers.get("cache-control").includes("no-store"));
+  assert.equal(response.headers.get("x-robots-tag"), "noindex, nofollow");
+});
 
 test("configuration fails closed for missing secrets, invalid origins and insecure production", () => {
   for (const key of Object.keys(env).filter((key) => key !== "NODE_ENV")) {

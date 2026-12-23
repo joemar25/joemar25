@@ -1,6 +1,8 @@
 # Resume delivery and confidentiality
 
-The homepage and contact page link to `/resume`. Visitors enter an email address, consent to the requested transactional email, and complete Cloudflare Turnstile. `POST /api/resume` verifies the challenge on the server and asks Resend to send an expiring PDF download link. Only that emailed signed link grants access to `/resume-file/download?token=…`. No download URL is returned to the form.
+Only the exact server environment value `RESUME_DOWNLOAD=true` enables résumé access. False, missing or invalid values hide all résumé links and return 404 for `/resume`, `POST /api/resume` and `/resume-file/download`, including existing emailed links. Query parameters cannot enable access. Restart/redeploy the server after changing host environment configuration. The current local `.env` remains disabled.
+
+When enabled, the homepage, Contact and footer link to `/resume`. Visitors enter an email address, consent to the requested transactional email, and complete Cloudflare Turnstile. `POST /api/resume` verifies the challenge on the server and asks Resend to send an expiring PDF download link. Only that emailed signed link grants access to `/resume-file/download?token=…`. No download URL is returned to the form.
 
 ## Configuration
 
@@ -8,6 +10,7 @@ Copy `.env.example` to ignored `.env` and fill the values privately, or set them
 
 | Variable                 | Purpose                                                                                                                                                                                      |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `RESUME_DOWNLOAD`        | Exact `true` enables the page and delivery routes. Defaults to disabled for every other value. This is separate from PDF/provider readiness.                                                 |
 | `RESUME_SITE_URL`        | Canonical website origin, e.g. `https://your-domain.example`; no path, credentials or query. HTTPS required in production.                                                                   |
 | `RESUME_FILE_PATH`       | Path to the approved PDF, outside `public/`. The example uses ignored `private/resume.pdf`. Maximum 5 MiB.                                                                                   |
 | `RESUME_DOWNLOAD_SECRET` | Random secret of at least 32 characters. Generate with `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` and store privately. Rotation revokes existing links. |
@@ -22,7 +25,7 @@ Mount the approved PDF privately on the production server. Git ignores `private/
 
 ## Privacy and operational boundaries
 
-Secrets are read only by the server boundary in `lib/resume-server.ts`. Do not use `NEXT_PUBLIC_` for credentials or render them into pages; putting a value in `.env` does not keep it secret if the application displays it. The widget site key, public name, skills and professional profile links are intentionally visible. The live contact page no longer renders the personal email address. Existing GitHub README/history, historical sources, prior deployments and external accounts have not been purged or audited by this change.
+Secrets are read only by the server boundary in `lib/resume-server.ts`. Do not use `NEXT_PUBLIC_` for credentials or render them into pages; putting a value in `.env` does not keep it secret if the application displays it. The widget site key, public name, skills, professional profile links and both owner-approved Contact email addresses are intentionally visible. Existing GitHub README/history, historical sources, prior deployments and external accounts have not been purged or audited by this change.
 
 The application does not store or log submitted email addresses. Resend processes recipients and message bodies, and Cloudflare processes the security check; provider-side retention still applies. Review provider retention and your privacy notice before launch. Consent is limited to delivering this resume and does not enroll recipients in marketing.
 

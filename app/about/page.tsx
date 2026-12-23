@@ -1,3 +1,4 @@
+import { ResourceLink } from "@/components/resource-link";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageIntro } from "@/components/page-intro";
@@ -5,16 +6,23 @@ import { profile } from "@/lib/profile";
 import { SkillList } from "@/components/skill-list";
 import { Toolbox } from "@/components/toolbox";
 import { EngineeringFocus } from "@/components/engineering-focus";
+import { BreakRoom } from "@/components/break-room";
+import "./styles.css";
 export const metadata: Metadata = { title: "About" };
 export default function About() {
   return (
-    <>
-      <PageIntro label="BEHIND THE WORK" title="Hi, I’m Joemar.">
-        <p>
-          {profile.role} | {profile.specialization}
-        </p>
-      </PageIntro>
-      <section className="prose">
+    <div className="about-layout">
+      <div className="about-intro">
+        <PageIntro label="BEHIND THE WORK" title="Hi, I’m Joemar.">
+          <p>
+            {profile.role} | {profile.specialization}
+          </p>
+        </PageIntro>
+      </div>
+      <aside className="about-play">
+        <BreakRoom />
+      </aside>
+      <section className="prose about-content">
         <h2>Across applications and systems</h2>
         <p>{profile.statement}</p>
         <p>
@@ -66,9 +74,9 @@ export default function About() {
           AI output is a starting point for review. Passing automated checks
           does not establish security, production readiness, or business impact.
           The{" "}
-          <a href="https://github.com/joemar25/joemar25">
+          <ResourceLink href="https://github.com/joemar25/joemar25">
             portfolio repository
-          </a>{" "}
+          </ResourceLink>{" "}
           provides the implementation context for this workflow.
         </p>
         <h2>Engineering focus</h2>
@@ -83,6 +91,6 @@ export default function About() {
           <Link href="/contact">Get in touch →</Link>
         </p>
       </section>
-    </>
+    </div>
   );
 }

@@ -1,0 +1,394 @@
+.engineering-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 64px;
+  align-items: center;
+  padding: 80px 0 72px;
+}
+.engineering-hero h1 {
+  font-size: clamp(48px, 5.3vw, 76px);
+  font-weight: 500;
+  letter-spacing: -3.5px;
+  line-height: 1.06;
+  margin: 26px 0;
+}
+.engineering-hero h1 em {
+  color: var(--brand);
+  font-style: normal;
+}
+.engineering-hero > div > p:not(.eyebrow) {
+  max-width: 500px;
+  font-size: 17px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 26px;
+}
+.engineering-hero .text-link {
+  display: inline-flex;
+  gap: 20px;
+  min-height: 44px;
+  align-items: center;
+}
+.engineering-principles {
+  background: var(--visual-bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+}
+.principles-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 9px;
+  letter-spacing: 0.5px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.principles-heading > span:first-child {
+  color: var(--brand);
+  letter-spacing: 3px;
+}
+.engineering-principles ol {
+  list-style: none;
+  padding: 16px 0;
+  margin: 0;
+}
+.engineering-principles li {
+  display: flex;
+  gap: 14px;
+  padding: 15px 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.engineering-principles li > span {
+  color: var(--ink);
+  opacity: 0.8;
+}
+.principles-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  font-size: 9px;
+}
+.notes-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.notes-heading h2 {
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  margin: 0;
+}
+.notes-heading > span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+.note-topics {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 24px 0 30px;
+}
+.note-topics a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  padding: 10px 16px;
+  border-radius: 99px;
+  font-size: 12px;
+}
+.note-topics a:hover {
+  border-color: var(--brand);
+}
+.note-topics a[aria-current="page"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.note-card {
+  min-width: 0;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--visual-bg);
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+}
+.note-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 10px;
+  letter-spacing: 0.7px;
+}
+.note-card-mark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  font:
+    72px/1 ui-monospace,
+    monospace;
+  color: var(--brand);
+  min-height: 150px;
+  margin: 20px 0;
+}
+.note-card-mark::before {
+  content: "";
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  position: absolute;
+  border: 1px dashed var(--line);
+}
+.note-card-mark > span {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  font-size: 24px;
+  color: var(--ink);
+}
+.note-category {
+  display: inline-block;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 10px;
+}
+.note-card h3 {
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+  margin: 18px 0 14px;
+}
+.note-card p {
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 24px;
+}
+.note-card-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.note-card-action {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  gap: 24px;
+  font-size: 12px;
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.note-card-action > span {
+  font-size: 20px;
+}
+.note-card-featured {
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  grid-template-rows: auto 1fr;
+  column-gap: 40px;
+  background: var(--accent);
+}
+.note-card-featured .note-card-top {
+  grid-column: 1 / -1;
+  margin-bottom: 24px;
+}
+.note-card-featured .note-card-mark {
+  min-height: 200px;
+  font-size: 100px;
+  color: var(--ink);
+}
+.note-card-featured .note-card-mark::before {
+  width: 180px;
+  height: 180px;
+  border-color: var(--ink);
+  opacity: 0.3;
+}
+.note-card-featured h3 {
+  font-size: clamp(28px, 3vw, 40px);
+}
+.notes-empty {
+  padding: 32px 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.engineering-invitation {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  margin-top: 64px;
+  padding: 48px 0 72px;
+}
+.engineering-invitation > span {
+  font-size: 56px;
+  color: var(--brand);
+}
+.engineering-invitation h2 {
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: -0.7px;
+  margin: 0 0 10px;
+}
+.engineering-invitation p {
+  color: var(--muted);
+  margin: 0;
+}
+.engineering-invitation .button {
+  margin-left: auto;
+}
+.article-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 40px;
+}
+.engineering-article .page-intro {
+  padding-top: 28px;
+  padding-bottom: 16px;
+}
+.article-byline {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  max-width: 850px;
+  border-block: 1px solid var(--line);
+  padding: 16px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.article-body {
+  margin-top: 24px;
+  padding-bottom: 28px;
+}
+.article-body h3 {
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 32px;
+}
+.related-notes {
+  margin-top: 24px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+.related-notes .note-card-mark {
+  min-height: 100px;
+  font-size: 56px;
+}
+.related-notes .note-card-mark::before {
+  height: 80px;
+  width: 80px;
+}
+.article-contact {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  margin-top: 48px;
+  padding: 36px 0 64px;
+}
+.article-contact p {
+  font-size: 22px;
+  letter-spacing: -0.5px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .note-card,
+  .note-card-action > span,
+  .note-card-mark {
+    transition:
+      transform 200ms ease,
+      border-color 200ms ease;
+  }
+  @media (hover: hover) {
+    .note-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand);
+    }
+    .note-card:hover .note-card-mark {
+      transform: rotate(-6deg);
+    }
+    .note-card:hover .note-card-action > span {
+      transform: translate(3px, -3px);
+    }
+  }
+  .note-card:focus-visible .note-card-action > span {
+    transform: translate(3px, -3px);
+  }
+}
+@media (max-width: 1000px) {
+  .engineering-hero {
+    gap: 32px;
+  }
+  .engineering-principles {
+    padding: 20px;
+  }
+  .engineering-principles li {
+    font-size: 11px;
+    gap: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .engineering-hero {
+    grid-template-columns: 1fr;
+    padding: 48px 0;
+    gap: 32px;
+  }
+  .engineering-hero h1 {
+    letter-spacing: -2.5px;
+  }
+  .engineering-principles li {
+    font-size: 13px;
+  }
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+  .note-card {
+    padding: 24px;
+  }
+  .note-card-featured {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .note-card-featured .note-card-top {
+    margin-bottom: 0;
+  }
+  .note-card-featured .note-card-mark {
+    min-height: 140px;
+    font-size: 76px;
+  }
+  .note-card-featured .note-card-mark::before {
+    width: 112px;
+    height: 112px;
+  }
+  .engineering-invitation .button {
+    margin-left: 0;
+  }
+  .engineering-invitation h2 {
+    font-size: 24px;
+  }
+}

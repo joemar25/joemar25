@@ -1,6 +1,12 @@
-import { requestResume, resumeConfig } from "@/lib/resume-server";
+import {
+  requestResume,
+  resumeConfig,
+  resumeDownloadEnabled,
+  disabledResumeResponse,
+} from "@/lib/resume-server";
 export const runtime = "nodejs";
 export async function POST(request: Request) {
+  if (!resumeDownloadEnabled()) return disabledResumeResponse();
   try {
     return await requestResume(request, resumeConfig());
   } catch {
