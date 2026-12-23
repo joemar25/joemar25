@@ -27,7 +27,17 @@ export default function Home() {
           <p className="hero-description">
             I’m {profile.name}. {profile.statement}
           </p>
-          <p className="professional-focus">{profile.specialization}</p>
+          <p className="professional-focus hero-focus">
+            <span className="visually-hidden">
+              Enterprise applications, desktop and mobile tools, and reliable
+              data synchronization.
+            </span>
+            <span className="hero-focus-phrases" aria-hidden="true">
+              <span>Enterprise applications.</span>
+              <span>Desktop &amp; mobile tools.</span>
+              <span>Reliable data synchronization.</span>
+            </span>
+          </p>
           <div className="actions">
             <Link className="button" href="/projects">
               View my projects <span aria-hidden="true">→</span>
@@ -42,7 +52,8 @@ export default function Home() {
             </Link>
           </div>
           <p className="location">
-            <span aria-hidden="true">◉</span> Based in the Philippines
+            <span aria-hidden="true">◉</span> Based in the Philippines ·
+            Aspiring to work internationally.
           </p>
         </div>
         <ConnectedSystems skills={profile.skills} />

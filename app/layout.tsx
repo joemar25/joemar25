@@ -9,6 +9,7 @@ import { NeonCursor } from "@/components/neon-cursor";
 import { ThemeSelector } from "@/components/theme-selector";
 import { HeaderContact, SiteNavigation } from "@/components/site-navigation";
 import { themeBootstrap } from "@/lib/theme.mjs";
+import { Wordmark } from "@/components/wordmark";
 import { PageMotion } from "@/components/page-motion";
 import { DragScroll } from "@/components/drag-scroll";
 import { ContentGuard } from "@/components/content-guard";
@@ -58,9 +59,7 @@ export default async function RootLayout({
         </ResourceLink>
         <div className="site-shell">
           <header className="site-header">
-            <Link className="wordmark" href="/" aria-label="Joemar home">
-              joemar<span>.</span>
-            </Link>
+            <Wordmark />
             <SiteNavigation />
             <div className="header-actions">
               <HeaderContact />
@@ -72,9 +71,7 @@ export default async function RootLayout({
           </main>
           <footer className="site-footer">
             <div>
-              <Link className="wordmark" href="/">
-                joemar<span>.</span>
-              </Link>
+              <Wordmark />
               <p>Thoughtful software. Real-world purpose.</p>
             </div>
             <div className="footer-links">

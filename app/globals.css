@@ -250,7 +250,21 @@ input:focus-visible {
   font-weight: 800;
   letter-spacing: -2px;
 }
-.wordmark span,
+.wordmark {
+  position: relative;
+}
+.wordmark-letter,
+.wordmark-dot,
+.wordmark-dot > span {
+  display: inline-block;
+}
+.wordmark-letter {
+  transform-origin: 50% 80%;
+}
+.wordmark-dot > span {
+  transform-origin: 40% 76%;
+}
+.wordmark-dot,
 .section-heading h2 span {
   color: var(--brand);
 }
@@ -977,6 +991,43 @@ h2 {
   line-height: 1.7;
   color: var(--muted);
   max-width: 440px;
+}
+.hero-focus-phrases {
+  display: grid;
+}
+.hero-focus-phrases > span {
+  grid-area: 1 / 1;
+  opacity: 0;
+}
+.hero-focus-phrases > span:first-child {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-focus-phrases > span {
+    animation: hero-focus-cycle 15s ease-in-out infinite;
+  }
+  .hero-focus-phrases > span:nth-child(2) {
+    animation-delay: 5s;
+  }
+  .hero-focus-phrases > span:nth-child(3) {
+    animation-delay: 10s;
+  }
+}
+@keyframes hero-focus-cycle {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  3%,
+  29% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  33%,
+  100% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
 }
 .engineering-focus {
   display: grid;
