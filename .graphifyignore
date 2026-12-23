@@ -1,5 +1,4 @@
 # Exclude retired sources, local tooling, private files and generated output.
-archive/
 private/
 .tools/
 .venv/

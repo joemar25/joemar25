@@ -18,7 +18,6 @@ The application is a content-driven Next.js App Router portfolio. Keep standard 
 | `docs/`                                  | All maintained engineering documentation           | Single backlog, linked archives, no competing task lists                              |
 | `README.md`                              | GitHub profile presentation                        | Showcase the person and work; development instructions live in docs                   |
 | `AGENTS.md`                              | Agent discovery and framework-generated notices    | Read `docs/agents/workflow.md`; retain Next.js generated blocks                       |
-| `archive/`                               | Preserved retired source                           | No imports into the live site; no publishing as public assets                         |
 
 ```mermaid
 flowchart LR

@@ -44,9 +44,9 @@ Experience, credentials, and the approved résumé PDF await verified owner cont
 
 ## Django retirement and deployment
 
-`archive/django/` preserves the prior source, including pre-existing local edits to settings, requirements, and the environment example. It is not imported or served by Next.js. The existing local `.env`, `.venv`, ignored profile JSON, database files, and media were not migrated or removed. An installed Django deployment or its data has not been changed. Any existing blog data needs an inventory and reviewed content export before decommissioning that deployment; no write/admin routes are carried forward.
+The retired Django source was deleted on 2026-12-23 at the owner's request; it remains only in Git history. An installed Django deployment or its data has not been changed. No write/admin routes are carried forward.
 
-The previous profile README is [archived here](../archive/profile-readme-before-nextjs.md). Never deploy the source archive as public static assets. Import this repository into a Next.js hosting service only after the launch checks in the backlog; publishing is a separate action. A standalone Node server is also supported with `npm start`.
+The previous profile README is [archived here](../archive/profile-readme-before-nextjs.md). Import this repository into a Next.js hosting service only after the launch checks in the backlog; publishing is a separate action. A standalone Node server is also supported with `npm start`.
 
 ## Maintenance tooling
 

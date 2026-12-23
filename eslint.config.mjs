@@ -8,7 +8,6 @@ export default defineConfig([
   globalIgnores([
     ".next/**",
     "out/**",
-    "archive/**",
     ".tools/**",
     "docs/generated/**",
     ".venv/**",
