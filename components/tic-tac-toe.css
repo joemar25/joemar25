@@ -1,0 +1,181 @@
+.ttt {
+  --board: min(100%, 460px, max(280px, calc(100dvh - 450px)));
+  max-width: 560px;
+}
+.ttt-settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+}
+.ttt-choice {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.ttt-choice legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.ttt-choice > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ttt-choice label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.ttt-choice label:hover {
+  border-color: var(--brand);
+}
+.ttt-choice label:has(:checked) {
+  border-color: var(--ink);
+  color: var(--paper);
+  background: var(--ink);
+}
+.ttt-choice label:has(:focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.ttt-note {
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.ttt-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: var(--board);
+  margin: 12px 0;
+}
+.ttt-status {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.ttt-board {
+  display: grid;
+  width: var(--board);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--visual-bg);
+}
+.ttt-cell {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--focus);
+  background: var(--paper);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.ttt-cell:focus-visible {
+  outline-offset: 2px;
+}
+.ttt-cell[aria-disabled="true"] {
+  cursor: default;
+}
+.ttt-cell[data-mark="O"] {
+  color: var(--ink);
+}
+@media (hover: hover) {
+  .ttt-cell:not([aria-disabled="true"]):hover {
+    border-color: var(--brand);
+    background: var(--accent);
+  }
+}
+.ttt-cell[data-winner] {
+  border-color: var(--ink);
+  color: var(--paper);
+  background: var(--ink);
+}
+.ttt-mark {
+  width: 78%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.ttt-tally {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: var(--board);
+  margin: 16px 0 0;
+  text-align: center;
+}
+.ttt-tally dt {
+  font-size: 13px;
+  color: var(--muted);
+}
+.ttt-tally dd {
+  margin: 2px 0 0;
+  font-size: 24px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.ttt-new {
+  flex: none;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: transparent;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ttt-new:hover {
+  background: var(--accent);
+}
+.ttt-new[data-ready] {
+  border-color: var(--ink);
+  color: var(--paper);
+  background: var(--ink);
+}
+.ttt-new[data-ready]:hover {
+  background: var(--button-hover);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ttt-mark {
+    animation: ttt-mark 160ms ease-out;
+  }
+  .ttt-cell:not([aria-disabled="true"]):active {
+    transform: scale(0.96);
+  }
+}
+@keyframes ttt-mark {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+@media (forced-colors: active) {
+  .ttt-choice label:has(:checked),
+  .ttt-cell[data-winner] {
+    outline: 3px solid Highlight;
+    outline-offset: -3px;
+  }
+}

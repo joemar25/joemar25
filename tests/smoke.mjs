@@ -19,7 +19,7 @@ const cases = [
   ["/play/snake", 200, "Avoid the walls"],
   ["/play/2048", 200, "Slide matching tiles"],
   ["/play/neon-drift", 200, "Steer through the gaps"],
-  ["/play/tic-tac-toe", 200, "Tic-tac-toe board"],
+  ["/play/tic-tac-toe", 200, "Play against"],
   ["/play/nonexistent", 404, "Page not found"],
   ["/contact", 200, "Pick your starting point."],
   [

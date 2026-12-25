@@ -142,6 +142,16 @@ input:focus-visible {
   display: none;
   pointer-events: none;
 }
+@property --neon-ring-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@keyframes neon-ring-flow {
+  to {
+    --neon-ring-angle: 360deg;
+  }
+}
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   html[data-theme="vice"][data-neon-cursor="true"] body,
   html[data-theme="vice"][data-neon-cursor="true"]
@@ -175,13 +185,11 @@ input:focus-visible {
     opacity: 1;
   }
   .neon-cursor-ring {
+    --neon-ring-width: 1px;
     display: block;
     position: absolute;
     width: 32px;
     height: 32px;
-    border: 1px solid #e64cab;
-    border-right-color: #53d9e3;
-    border-bottom-color: #53d9e3;
     border-radius: 50%;
     transform: translate(-50%, -50%);
     background: radial-gradient(circle, transparent 55%, #f06cce14);
@@ -194,12 +202,33 @@ input:focus-visible {
       border-radius 180ms ease,
       background 180ms ease;
   }
+  .neon-cursor-ring::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: var(--neon-ring-width);
+    background: conic-gradient(
+      from var(--neon-ring-angle),
+      #e64cab,
+      #53d9e3,
+      #e64cab
+    );
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    animation: neon-ring-flow 3s linear infinite paused;
+  }
+  .neon-cursor[data-visible="true"] .neon-cursor-ring::before {
+    animation-play-state: running;
+  }
   .neon-cursor[data-interactive="true"] .neon-cursor-ring {
+    --neon-ring-width: 2px;
     width: 48px;
     height: 48px;
     border-radius: 12px;
     background: #ee77cf14;
-    border-width: 2px;
   }
   .neon-cursor[data-pressed="true"] .neon-cursor-ring {
     width: 24px;

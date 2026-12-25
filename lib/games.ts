@@ -20,8 +20,8 @@ export const games = [
   {
     slug: "tic-tac-toe",
     name: "Tic-tac-toe",
-    line: "Three in a row against the computer.",
-    help: "",
+    line: "Face the computer or a friend. One rival never loses.",
+    help: "Rebuilt from a game I first made in college. Changing a setting starts a new match.",
   },
 ] as const;
 
