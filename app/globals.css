@@ -28,6 +28,9 @@
   --contact-bg: #e6ecd9;
   --selection-ink: #203a32;
   --error: #a8322a;
+  --water-edge: var(--brand);
+  --water-body: var(--accent);
+  --water-glint: var(--paper);
   color-scheme: light;
   accent-color: var(--brand);
 }
@@ -60,6 +63,9 @@
   --contact-bg: #2d203e;
   --selection-ink: #faf3fa;
   --error: #ffb4ab;
+  --water-edge: var(--brand);
+  --water-body: var(--focus);
+  --water-glint: var(--ink);
   color-scheme: dark;
 }
 * {
@@ -1412,7 +1418,7 @@ a:has(> .link-peek) {
   position: absolute;
   inset: 0 0 -12px;
 }
-/* Striped rope from the label to its icon, shown during a chase. */
+/* A small water stream from the label to its icon, shown during a chase. */
 .link-peek-rope {
   position: absolute;
   inset: 0;
@@ -1425,24 +1431,30 @@ a:has(> .link-peek) {
 .link-peek[data-chase] .link-peek-rope {
   opacity: 1;
 }
-.rope-edge {
-  stroke: var(--ink);
-  stroke-width: 9px;
+.water-edge {
+  stroke: var(--water-edge);
+  stroke-width: 8px;
+  stroke-opacity: 0.8;
 }
-.rope-body {
-  stroke: var(--brand);
-  stroke-width: 6px;
+.water-body {
+  stroke: var(--water-body);
+  stroke-width: 5px;
 }
-.rope-twist {
-  stroke: var(--paper);
-  stroke-width: 6px;
-  stroke-linecap: butt;
-  stroke-dasharray: 3 7;
+.water-glint {
+  stroke: var(--water-glint);
+  stroke-width: 1.8px;
+  stroke-dasharray: 2 12 14 22;
+  stroke-opacity: 0.9;
 }
-.rope-knot {
-  fill: var(--brand);
-  stroke: var(--ink);
-  stroke-width: 1.5px;
+.water-source,
+.water-droplet {
+  fill: var(--water-glint);
+  stroke: var(--water-edge);
+  stroke-width: 1px;
+}
+.water-ripple {
+  stroke: var(--water-edge);
+  stroke-width: 1.2px;
 }
 .link-peek-tile {
   position: relative;
@@ -1524,8 +1536,8 @@ a:focus-visible > .link-peek {
   .link-peek-rope {
     transition: opacity 150ms ease;
   }
-  .link-peek[data-chase] .rope-twist {
-    animation: rope-flow 500ms linear infinite;
+  .link-peek[data-chase] .water-glint {
+    animation: water-flow 1400ms linear infinite;
   }
   a:hover > .link-peek:not([data-chase]) .link-peek-tile,
   .link-peek[data-chase="waiting"] .link-peek-tile {
@@ -1573,9 +1585,9 @@ a:focus-visible > .link-peek {
     }
   }
 }
-@keyframes rope-flow {
+@keyframes water-flow {
   to {
-    stroke-dashoffset: -10;
+    stroke-dashoffset: -50;
   }
 }
 @keyframes peek-float {
