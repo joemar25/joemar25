@@ -43,3 +43,10 @@
     position: static;
   }
 }
+.about-content .about-habits {
+  list-style: disc;
+  padding-left: 20px;
+}
+.about-habits li {
+  margin-block: 8px;
+}

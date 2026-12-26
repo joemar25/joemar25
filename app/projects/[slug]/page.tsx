@@ -156,6 +156,12 @@ export default async function Project({
         <p>
           <Link href="/projects">← All projects</Link>
         </p>
+        <p>
+          <Link href="/contact">
+            <LinkPeek kind="mail" />
+            Get in touch →
+          </Link>
+        </p>
       </article>
     </>
   );

@@ -6,9 +6,8 @@ export function Toolbox() {
     <section className="toolbox" aria-label="Full technology toolbox">
       <h2>Tools across the stack</h2>
       <p>
-        The homepage highlights a selection; this is the full toolbox shared
-        with my GitHub profile. Project pages show the technologies supported by
-        their source review.
+        The full set of tools I have worked with. Each project page lists what
+        that project uses.
       </p>
       {toolbox.map((group) => (
         <div key={group.title}>

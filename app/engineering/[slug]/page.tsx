@@ -28,13 +28,14 @@ export async function generateMetadata({
     authors: [{ name: profile.name, url: profile.linkedin }],
     openGraph: {
       type: "article",
+      images: "/opengraph-image.png",
       title: article?.title ?? "Article not found",
       description: article?.summary,
       authors: [profile.linkedin],
       section: article?.category,
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: article?.title,
       description: article?.summary,
     },

@@ -13,7 +13,7 @@
   --visual-bg: #e9eddf;
   --visual-border: #d8dfce;
   --visual-dot: #bcc8b6;
-  --visual-label: #68745e;
+  --visual-label: #59654f;
   --orbit: #b5c2aa;
   --node-bg: #f9faf3;
   --node-border: #bac8af;
@@ -650,6 +650,8 @@ em {
   cursor: default;
 }
 .text-link {
+  display: inline-block;
+  padding-block: 5px;
   font-size: 13px;
   font-weight: 600;
 }
@@ -716,7 +718,7 @@ em {
   right: 24px;
   display: flex;
   justify-content: space-between;
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 1px;
   color: var(--visual-label);
 }
@@ -735,7 +737,7 @@ em {
   position: absolute;
   top: 22px;
   right: 24px;
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 1px;
   color: var(--visual-label);
 }
@@ -811,8 +813,8 @@ em {
 }
 .system-node small {
   font-family: Arial, sans-serif;
-  font-size: 9px;
-  letter-spacing: 2px;
+  font-size: 11px;
+  letter-spacing: 0.5px;
   margin-top: 14px;
 }
 .node-web {
@@ -942,7 +944,7 @@ em {
   position: absolute;
   bottom: 18px;
   left: 24px;
-  font-size: 10px;
+  font-size: 11px;
 }
 .expertise-strip {
   display: flex;
@@ -951,7 +953,7 @@ em {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   padding: 8px 0;
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 1.5px;
   font-weight: 600;
   text-transform: uppercase;
@@ -1214,7 +1216,11 @@ h2 {
   text-align: left;
   white-space: normal;
 }
+.toolbox h3 {
+  margin: 28px 0 12px;
+}
 .toolbox-list {
+  margin: 0;
   list-style: none;
   display: flex;
   flex-wrap: wrap;
@@ -1283,7 +1289,7 @@ h2 {
   padding: 20px 0;
 }
 .card-copy .eyebrow {
-  font-size: 9px;
+  font-size: 11px;
   margin-bottom: 8px;
 }
 .card-copy h3 {
@@ -1361,7 +1367,7 @@ h2 {
 .skill-list img {
   object-fit: contain;
 }
-:root[data-theme="vice"] .skill-list img {
+:root[data-theme="vice"] :is(.skill-list, .toolbox-list) img {
   background: #f9faf3;
   padding: 2px;
   border-radius: 4px;
@@ -1402,7 +1408,12 @@ h2 {
   display: flex;
   gap: 24px;
   margin-left: auto;
-  font-size: 12px;
+  font-size: 13px;
+}
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 a:has(> .link-peek) {
   position: relative;
@@ -1703,6 +1714,10 @@ a:focus-visible > .link-peek {
   line-height: 1.9;
   color: var(--muted);
 }
+/* The facts follow the pictures directly, without a page-end gap. */
+.prose:has(+ .prose) {
+  padding-bottom: 0;
+}
 .prose h2 {
   font-size: 27px;
   color: var(--ink);
@@ -1893,13 +1908,18 @@ a:focus-visible > .link-peek {
   .location {
     margin-top: 24px;
   }
+  .visual-top,
+  .visual-counter {
+    letter-spacing: 0.2px;
+  }
   .expertise-strip {
     flex-wrap: wrap;
     gap: 16px;
-    font-size: 9px;
+    letter-spacing: 0.4px;
   }
   .expertise-strip a {
     width: 45%;
+    white-space: nowrap;
   }
   .section {
     padding: 50px 0;

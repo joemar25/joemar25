@@ -11,7 +11,7 @@ capabilities:
   - Algorithm implementation
   - Input generation
   - Experimental comparison
-role: Co-author of a three-person academic project; credited in the project README.
+role: Co-author in a three-person academic team.
 repository: "https://github.com/joemar25/CS111-Sorting-Algorithms-Mid-Term"
 published: true
 brief:

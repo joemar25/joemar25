@@ -1,0 +1,18 @@
+# Site critique
+
+Design review, December 26, 2026. Scope: homepage, projects, project pages, about, contact, writing, play and plain view.
+
+| Finding | Fix |
+| --- | --- |
+| Labels as small as 8px | No visible page text under 11px |
+| Some links were only 15 to 20px tall | Footer links are 44px tall and text links at least 24px |
+| Dark logos disappeared on the dark theme's About page | They now have the light backing already used on the homepage |
+| About repeated its tools heading and pointed to small projects | One tools section, and links to the four main systems |
+| The AI habits list had no bullets | Bullets and spacing added |
+| A shared link had no preview picture | Added `app/opengraph-image.png` |
+| Missing pages used the homepage's tab title | They now say "Page not found" |
+| `/projects` skipped a heading level | Added a heading for screen readers |
+| Large gap before project facts, and no contact link at the end | Gap removed and a contact link added |
+| Three contribution lines described the source file instead of the work | Rewritten in plain words |
+
+An automated audit in Chrome at 390 and 1280 pixels, one theme per width, found no remaining low contrast, text under 11px or links under 24px on the nine pages checked. Text inside pictures was not measured. Real phones, Firefox, Safari and a screen reader were not checked.

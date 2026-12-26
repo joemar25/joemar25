@@ -303,6 +303,8 @@ const diagram = await fetch(
 );
 assert.equal(diagram.status, 200);
 assert.match(diagram.headers.get("content-type"), /image\/svg\+xml/);
+for (const page of [homepage, evidencePage])
+  assert.match(page, /property="og:image" content="[^"]*opengraph-image/);
 const simplePage = await fetch(
   new URL("/projects/cpu-scheduling", origin),
 ).then((response) => response.text());
@@ -354,6 +356,7 @@ for (const note of notes) {
     (response) => response.text(),
   );
   assert.ok(html.includes('property="og:type" content="article"'));
+  assert.match(html, /property="og:image" content="[^"]*opengraph-image/);
   assert.ok(html.includes('name="author" content="Joemar Jane Cardiño"'));
   assert.ok(html.includes("← All writing"));
   assert.ok(html.includes("Keep thinking."));

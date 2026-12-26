@@ -5,7 +5,7 @@ category: Algorithms
 classification: Academic
 stack:
   - C++
-role: Co-author of a three-person academic project; credited in the source header.
+role: Co-author in a three-person academic team.
 capabilities:
   - State-space modeling
   - Heuristic search

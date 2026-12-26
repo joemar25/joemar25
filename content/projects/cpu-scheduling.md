@@ -5,7 +5,7 @@ category: Operating systems
 classification: Academic
 stack:
   - C
-role: Implementation author named in the public source header.
+role: Author of the C program.
 capabilities:
   - Process and queue modeling
   - Scheduling trade-offs

@@ -40,7 +40,7 @@
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.5px;
   padding-bottom: 20px;
   border-bottom: 1px solid var(--line);
@@ -71,7 +71,7 @@
   gap: 12px;
   border-top: 1px solid var(--line);
   padding-top: 20px;
-  font-size: 9px;
+  font-size: 11px;
 }
 .notes-heading {
   display: flex;
@@ -88,7 +88,7 @@
   margin: 0;
 }
 .notes-heading > span {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1px;
   color: var(--muted);
 }
@@ -134,7 +134,7 @@
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.7px;
 }
 .note-card-mark {
@@ -168,7 +168,7 @@
   border: 1px solid var(--line);
   border-radius: 4px;
   padding: 4px 8px;
-  font-size: 10px;
+  font-size: 11px;
 }
 .note-card h3 {
   font-size: 27px;

@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     description:
       "The thinking behind the work: personal reflections on building useful software and caring for the people who use it.",
     type: "website",
+    images: "/opengraph-image.png",
   },
 };
 

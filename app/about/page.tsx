@@ -4,7 +4,6 @@ import Link from "next/link";
 import { LinkPeek } from "@/components/link-peek";
 import { PageIntro } from "@/components/page-intro";
 import { profile } from "@/lib/profile.mjs";
-import { SkillList } from "@/components/skill-list";
 import { Toolbox } from "@/components/toolbox";
 import { EngineeringFocus } from "@/components/engineering-focus";
 import { BreakRoom } from "@/components/break-room";
@@ -27,23 +26,18 @@ export default function About() {
         <h2>Across applications and systems</h2>
         <p>{profile.statement}</p>
         <p>{profile.background}</p>
-        <h2>Engineering evidence</h2>
+        <h2>What I have built</h2>
         <p>
-          <Link href="/projects/github-followers-checker">
-            GitHub account integration
-          </Link>
-          ,{" "}
-          <Link href="/projects/entropy-airquant">
-            sensor-data visualization
-          </Link>
-          , and <Link href="/projects/file-organizer">file automation</Link>{" "}
-          show different parts of my development work. Each overview separates
-          implemented behavior from work that still needs validation.
+          My main work is four connected systems for courier operations: a{" "}
+          <Link href="/projects/courier-operations">web platform</Link>, a{" "}
+          <Link href="/projects/courier-mobile">mobile app</Link>, a{" "}
+          <Link href="/projects/branch-desktop">branch desktop app</Link> and{" "}
+          <Link href="/projects/hub-data-sync">data sync</Link>.
         </p>
         <p>{profile.projectVisibility}</p>
         <h2>AI-assisted engineering</h2>
         <p>{profile.aiPractice.introduction}</p>
-        <ul>
+        <ul className="about-habits">
           {profile.aiPractice.habits.map((habit) => (
             <li key={habit}>{habit}</li>
           ))}
@@ -57,8 +51,6 @@ export default function About() {
         </p>
         <h2>Engineering focus</h2>
         <EngineeringFocus />
-        <h2>Tools across the stack</h2>
-        <SkillList skills={profile.skills} />
         <Toolbox />
         <p>
           <Link href="/projects">View my projects →</Link>

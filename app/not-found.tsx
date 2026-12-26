@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { LinkPeek } from "@/components/link-peek";
+export const metadata: Metadata = { title: "Page not found" };
+
 export default function NotFound() {
   return (
     <section className="page-intro">

@@ -55,7 +55,7 @@
   left: 24px;
   right: 24px;
   color: var(--ink);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1px;
 }
 .contact-art-caption {
@@ -116,7 +116,7 @@
   letter-spacing: -0.7px;
 }
 .contact-section-heading > span {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 1px;
   color: var(--muted);
 }
@@ -144,7 +144,7 @@
   margin-bottom: 32px;
 }
 .contact-card-top > span:last-child {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 1px;
 }
 .contact-icon {
@@ -210,7 +210,7 @@
 .contact-social-card small {
   display: block;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.8px;
   margin-bottom: 8px;
 }
@@ -274,7 +274,7 @@
     letter-spacing: -2.5px;
   }
   .contact-art-caption {
-    font-size: 8px;
+    font-size: 11px;
     letter-spacing: 0;
   }
   .contact-emails,

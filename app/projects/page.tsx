@@ -61,6 +61,7 @@ export default async function Projects({
           </Link>
         </p>
       )}
+      <h2 className="visually-hidden">Project list</h2>
       <div className="project-grid section">
         {visibleProjects.map((project, index) => (
           <ProjectCard key={project.slug} project={project} index={index} />
