@@ -261,11 +261,16 @@ test("professional publication and numerical results require explicit evidence",
 
 test("featured work and shared tools have inspectable source and local icons", () => {
   const projects = readCollection("projects");
-  assert.equal(projects.filter((project) => project.featured).length, 3);
+  assert.equal(projects.filter((project) => project.featured).length, 4);
   assert.ok(
     projects
       .filter((project) => project.featured)
-      .every((project) => project.repository && project.stack.length > 0),
+      // The loader already rejects published professional work without approval.
+      .every(
+        (project) =>
+          project.stack.length > 0 &&
+          (project.repository || project.classification === "Professional"),
+      ),
   );
   const tools = toolbox.flatMap((group) => group.tools);
   assert.equal(new Set(tools.map((tool) => tool.name)).size, tools.length);

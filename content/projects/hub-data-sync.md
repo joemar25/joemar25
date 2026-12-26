@@ -1,0 +1,58 @@
+---
+title: "Hub Data Sync"
+summary: "A desktop app that keeps a branch database in step with the cloud. Inspired by AWS Database Migration Service."
+category: Data synchronization
+classification: Professional
+disclosureApproved: true
+published: true
+featured: true
+role: "Sole developer."
+stack:
+  - "Rust"
+  - "Tauri"
+  - "React"
+  - "TypeScript"
+  - "MySQL"
+capabilities:
+  - "Two-way synchronization"
+  - "Conflict detection"
+  - "Resumable processing"
+brief:
+  purpose: "Let a branch keep working on its own copy of the data when its connection is poor."
+  approach: "It copies only approved tables, remembers where it stopped, and can sync one way or both ways."
+  outcome: "If both sides change the same record, the newer change wins. If it cannot tell which is newer, a person decides."
+cover: &cover
+  type: diagram
+  approved: true
+  title: "Two databases, kept in step"
+  description: "Approved data moves between cloud and branch."
+  src: /projects/company-work/hub-data-sync.svg
+  alt: "Cloud and branch databases joined by a sync app with arrows both ways. When both sides change, the newer one wins and a tie goes to a person."
+  width: 1600
+  height: 1000
+  caption: "Simplified illustration. Company, client and system details are left out."
+media:
+  - *cover
+  - type: diagram
+    approved: true
+    title: "How the four systems fit together"
+    description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
+    src: /projects/company-work/company-systems.svg
+    alt: "Mobile app linked to the web system. The web system and the desktop app exchange branch work through the data sync app."
+    width: 1600
+    height: 1000
+    caption: "Simplified illustration of four systems built for the same company."
+---
+
+## About this case study
+
+Built for a logistics company and shared in general terms. Names, client information and technical details that could identify the company or its systems are left out.
+
+## Engineering highlights
+
+- Tables sync only after a person approves each one and its direction.
+- Copies in small batches and continues from a saved checkpoint.
+- Writing back to the cloud is off by default.
+- Unresolved ties are logged every cycle until someone chooses a side.
+- Text is copied exactly; a value that cannot be stored is reported, not altered.
+- Limits on how often it checks the cloud keep running costs down.

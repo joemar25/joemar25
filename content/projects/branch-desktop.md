@@ -1,0 +1,58 @@
+---
+title: "Branch Operations Desktop"
+summary: "A Windows app for branch staff to assign couriers, upload image batches and check records without internet."
+category: Desktop application
+classification: Professional
+disclosureApproved: true
+published: true
+featured: true
+role: "Sole developer."
+stack:
+  - "C#"
+  - ".NET"
+  - "WPF"
+  - "MySQL"
+capabilities:
+  - "Offline courier assignment"
+  - "Batch image uploading"
+  - "Image validation"
+  - "Durable queues"
+brief:
+  purpose: "Keep branch work moving when the internet is down."
+  approach: "Courier assignments, image batches and checks are saved at the branch first. Work is sent on when a connection is available."
+  outcome: "Three daily jobs in one app: courier assignment, batch uploading and validation."
+cover: &cover
+  type: diagram
+  approved: true
+  title: "Three jobs, no internet needed"
+  description: "Assign, upload and validate at the branch."
+  src: /projects/company-work/branch-desktop.svg
+  alt: "Assign, upload and validate all save at the branch. The work goes to the main system when connected."
+  width: 1600
+  height: 1000
+  caption: "Simplified illustration. Company, client and system details are left out."
+media:
+  - *cover
+  - type: diagram
+    approved: true
+    title: "How the four systems fit together"
+    description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
+    src: /projects/company-work/company-systems.svg
+    alt: "Mobile app linked to the web system. The web system and the desktop app exchange branch work through the data sync app."
+    width: 1600
+    height: 1000
+    caption: "Simplified illustration of four systems built for the same company."
+---
+
+## About this case study
+
+Built for a logistics company and shared in general terms. Names, client information and technical details that could identify the company or its systems are left out.
+
+## Engineering highlights
+
+- Courier assignment: scan or search accounts, with the rate and operator recorded at save.
+- Batch uploading: images are saved on the computer, sent with automatic retry, then compared with the original.
+- Validation: staff check images against records and flag problems for review.
+- Interrupted uploads continue after a restart.
+- It uses a database on the branch's own network, so sign-in works without internet too.
+- Each user sees only the tools their role allows.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+<title id="title">Cloud and branch databases kept in step, with newer changes kept and ties held for a person</title>
+<rect width="800" height="500" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<path d="M48 120v150c0 40 180 40 180 0V120" fill="#332345" stroke="#65e0df" stroke-width="3"/><ellipse cx="138" cy="120" rx="90" ry="28" fill="#1c444c" stroke="#65e0df" stroke-width="3"/>
+<text x="138" y="202" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Cloud</text>
+<text x="138" y="234" font-size="19" fill="#c7bbd1" text-anchor="middle">main records</text>
+<path d="M572 120v150c0 40 180 40 180 0V120" fill="#332345" stroke="#65e0df" stroke-width="3"/><ellipse cx="662" cy="120" rx="90" ry="28" fill="#1c444c" stroke="#65e0df" stroke-width="3"/>
+<text x="662" y="202" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Branch</text>
+<text x="662" y="234" font-size="19" fill="#c7bbd1" text-anchor="middle">works on its own</text>
+<path d="M244 164H304m-12-9 12 9-12 9" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M496 164H556m-12-9 12 9-12 9" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556 236H496m12-9-12 9 12 9" fill="none" stroke="#f6a1d5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M304 236H244m12-9-12 9 12 9" fill="none" stroke="#f6a1d5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="314" y="122" width="172" height="156" rx="12" fill="#332345" stroke="#65e0df" stroke-width="3" />
+<text x="400" y="194" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Sync app</text>
+<text x="400" y="224" font-size="19" fill="#c7bbd1" text-anchor="middle">approved tables</text>
+<path d="M400 290v52m-9-12 9 12 9-12" fill="none" stroke="#c7bbd1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="220" y="354" width="360" height="92" rx="12" fill="#332345" stroke="#f6a1d5" stroke-width="3" />
+<text x="400" y="394" font-size="24" fill="#faf3fa" text-anchor="middle" font-weight="bold">Both sides changed?</text>
+<text x="400" y="424" font-size="20" fill="#c7bbd1" text-anchor="middle">Newer wins; a tie goes to a person</text>
+</g>
+</svg>

@@ -20,7 +20,6 @@ capabilities:
   - Failure-path testing
   - AI-assisted implementation
 repository: "https://github.com/joemar25/joemar25"
-featured: true
 published: true
 media:
   - type: diagram

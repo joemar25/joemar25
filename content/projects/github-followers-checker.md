@@ -18,7 +18,6 @@ capabilities:
   - OAuth account integration
   - Paginated API retrieval
   - Retry handling
-featured: true
 cover: &cover
   type: image
   approved: true

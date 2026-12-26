@@ -1015,6 +1015,16 @@ h2 {
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
+/* Four cards sit two by two, so none is left alone on a row. */
+@media (min-width: 701px) {
+  .project-grid:has(> :nth-child(4):last-child) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .project-grid:has(> :nth-child(4):last-child) .project-art {
+    height: auto;
+    aspect-ratio: 8 / 5;
+  }
+}
 .project-card {
   display: block;
   min-width: 0;

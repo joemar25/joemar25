@@ -216,7 +216,7 @@ assert.ok(
   homepage.includes('aria-haspopup="menu"'),
   "Custom theme menu missing",
 );
-assert.equal((homepage.match(/class="project-card"/g) || []).length, 3);
+assert.equal((homepage.match(/class="project-card"/g) || []).length, 4);
 const projectCount = readCollection("projects").length;
 for (const area of projectAreas) {
   const href = `/projects?area=${area.id}`;
@@ -278,7 +278,7 @@ assert.ok(
   "cards without a cover keep a two-digit number",
 );
 console.log(
-  `PASS 3 featured cards, ${projectCount} catalog cards, two-digit numbering`,
+  `PASS 4 featured cards, ${projectCount} catalog cards, two-digit numbering`,
 );
 
 const evidencePage = await fetch(

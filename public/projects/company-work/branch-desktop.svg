@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+<title id="title">One desktop app for assigning couriers, uploading batches and checking images at a branch without internet</title>
+<rect width="800" height="500" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<rect x="48" y="48" width="216" height="112" rx="12" fill="#332345" stroke="#8c668c" stroke-width="3" />
+<text x="156" y="98" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Assign</text>
+<text x="156" y="128" font-size="19" fill="#c7bbd1" text-anchor="middle">scan, pick a courier</text>
+<rect x="292" y="48" width="216" height="112" rx="12" fill="#332345" stroke="#8c668c" stroke-width="3" />
+<text x="400" y="98" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Upload</text>
+<text x="400" y="128" font-size="19" fill="#c7bbd1" text-anchor="middle">batches of images</text>
+<rect x="536" y="48" width="216" height="112" rx="12" fill="#332345" stroke="#8c668c" stroke-width="3" />
+<text x="644" y="98" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Validate</text>
+<text x="644" y="128" font-size="19" fill="#c7bbd1" text-anchor="middle">check and flag</text>
+<path d="M156 170v42m-9-12 9 12 9-12" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M400 170v42m-9-12 9 12 9-12" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M644 170v42m-9-12 9 12 9-12" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="48" y="224" width="704" height="104" rx="12" fill="#1c444c" stroke="#65e0df" stroke-width="3" />
+<text x="400" y="270" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Saved at the branch</text>
+<text x="400" y="300" font-size="19" fill="#c7bbd1" text-anchor="middle">work continues without internet</text>
+<path d="M400 338v42m-9-12 9 12 9-12" fill="none" stroke="#f6a1d5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="420" y="367" font-size="19" fill="#f6a1d5" text-anchor="start">when connected</text>
+<rect x="250" y="392" width="300" height="84" rx="12" fill="#332345" stroke="#8c668c" stroke-width="3" />
+<text x="400" y="428" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Main system</text>
+<text x="400" y="458" font-size="19" fill="#c7bbd1" text-anchor="middle">receives the work</text>
+</g>
+</svg>

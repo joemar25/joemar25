@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+<title id="title">Delivery proof saved on the phone first, then sent when there is signal</title>
+<rect width="800" height="500" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<rect x="56" y="52" width="232" height="396" rx="30" fill="#15111f" stroke="#65e0df" stroke-width="3" />
+<text x="172" y="98" font-size="24" fill="#faf3fa" text-anchor="middle" font-weight="bold">Delivery</text>
+<rect x="80" y="128" width="184" height="54" rx="12" fill="#332345" stroke="#8c668c" stroke-width="3" />
+<text x="172" y="163" font-size="21" fill="#faf3fa" text-anchor="middle">Scan package</text>
+<rect x="80" y="198" width="184" height="54" rx="12" fill="#332345" stroke="#8c668c" stroke-width="3" />
+<text x="172" y="233" font-size="21" fill="#faf3fa" text-anchor="middle">Take photo</text>
+<rect x="80" y="268" width="184" height="54" rx="12" fill="#332345" stroke="#8c668c" stroke-width="3" />
+<text x="172" y="303" font-size="21" fill="#faf3fa" text-anchor="middle">Get signature</text>
+<rect x="80" y="362" width="184" height="56" rx="12" fill="#1c444c" stroke="#65e0df" stroke-width="3" />
+<text x="172" y="398" font-size="23" fill="#faf3fa" text-anchor="middle" font-weight="bold">Delivered</text>
+<path d="M302 250H346m-12-9 12 9-12 9" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="356" y="186" width="200" height="128" rx="12" fill="#1c444c" stroke="#65e0df" stroke-width="3" />
+<text x="456" y="244" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Save on phone</text>
+<text x="456" y="274" font-size="19" fill="#c7bbd1" text-anchor="middle">no signal needed</text>
+<path d="M566 250h52m-12-9 12 9-12 9" fill="none" stroke="#f6a1d5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0"/>
+<text x="592" y="222" font-size="19" fill="#f6a1d5" text-anchor="middle">signal</text>
+<rect x="630" y="186" width="130" height="128" rx="12" fill="#332345" stroke="#8c668c" stroke-width="3" />
+<text x="695" y="244" font-size="25" fill="#faf3fa" text-anchor="middle" font-weight="bold">Send</text>
+<text x="695" y="274" font-size="19" fill="#c7bbd1" text-anchor="middle">when online</text>
+<text x="560" y="376" font-size="21" fill="#c7bbd1" text-anchor="middle">With signal: dispatches,</text>
+<text x="560" y="406" font-size="21" fill="#c7bbd1" text-anchor="middle">earnings and pay requests</text>
+</g>
+</svg>

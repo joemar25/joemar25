@@ -17,7 +17,6 @@ capabilities:
   - Sensor-data visualization
   - Device-oriented interfaces
   - Dashboard composition
-featured: true
 cover: &cover
   type: image
   approved: true

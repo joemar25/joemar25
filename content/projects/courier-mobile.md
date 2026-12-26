@@ -1,0 +1,57 @@
+---
+title: "Courier Mobile App"
+summary: "A phone app couriers use to accept dispatches, record deliveries and check their earnings. Delivery updates work without signal."
+category: Mobile application
+classification: Professional
+disclosureApproved: true
+published: true
+featured: true
+role: "Sole developer."
+stack:
+  - "Flutter"
+  - "Dart"
+  - "SQLite"
+  - "Riverpod"
+  - "Firebase"
+capabilities:
+  - "Offline-first storage"
+  - "Background sync"
+  - "Mobile user experience"
+brief:
+  purpose: "Let couriers finish deliveries in places with weak or no signal."
+  approach: "Scans, photos and signatures are saved on the phone first, then sent when it is back online."
+  outcome: "One app covers the courier's day, from accepting a dispatch to requesting pay."
+cover: &cover
+  type: diagram
+  approved: true
+  title: "Works without signal"
+  description: "Proof of delivery is saved on the phone, then sent."
+  src: /projects/company-work/courier-mobile.svg
+  alt: "Phone screen with scan, photo and signature steps leading to a save on the phone, then a send when there is signal."
+  width: 1600
+  height: 1000
+  caption: "Simplified illustration. Company, client and system details are left out."
+media:
+  - *cover
+  - type: diagram
+    approved: true
+    title: "How the four systems fit together"
+    description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
+    src: /projects/company-work/company-systems.svg
+    alt: "Mobile app linked to the web system. The web system and the desktop app exchange branch work through the data sync app."
+    width: 1600
+    height: 1000
+    caption: "Simplified illustration of four systems built for the same company."
+---
+
+## About this case study
+
+Built for a logistics company and shared in general terms. Names, client information and technical details that could identify the company or its systems are left out.
+
+## Engineering highlights
+
+- Local database with a queue for updates that have not been sent.
+- Waiting updates send again when the phone reconnects.
+- Barcode scanning, compressed photos, signatures and delivery location.
+- Earnings and payout requests, available when online.
+- Sign-in details kept in the phone's secure storage.
