@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1856" viewBox="0 0 360 928" role="img" aria-labelledby="title">
+<title id="title">Three jobs, step by step</title>
+<rect width="360" height="928" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="14" y="31" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">Courier assignment</text>
+<rect x="14" y="44" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="71" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Check access</text>
+<text x="94" y="93" font-size="14" fill="#c7bbd1" text-anchor="middle">role is read</text>
+<text x="94" y="111" font-size="14" fill="#c7bbd1" text-anchor="middle">again</text>
+<rect x="186" y="44" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="71" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Scan accounts</text>
+<text x="266" y="93" font-size="14" fill="#c7bbd1" text-anchor="middle">pick courier</text>
+<text x="266" y="111" font-size="14" fill="#c7bbd1" text-anchor="middle">and area</text>
+<rect x="14" y="138" width="160" height="82" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="94" y="165" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Save together</text>
+<text x="94" y="187" font-size="14" fill="#c7bbd1" text-anchor="middle">accounts, rates</text>
+<text x="94" y="205" font-size="14" fill="#c7bbd1" text-anchor="middle">and operator</text>
+<rect x="186" y="138" width="160" height="82" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="266" y="165" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">4. Get receipt</text>
+<text x="266" y="187" font-size="14" fill="#c7bbd1" text-anchor="middle">main system accepts</text>
+<text x="266" y="205" font-size="14" fill="#c7bbd1" text-anchor="middle">or asks for review</text>
+<text x="14" y="259" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">Batch uploading</text>
+<rect x="14" y="272" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="299" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Copy locally</text>
+<text x="94" y="321" font-size="14" fill="#c7bbd1" text-anchor="middle">fingerprint of</text>
+<text x="94" y="339" font-size="14" fill="#c7bbd1" text-anchor="middle">each image</text>
+<rect x="186" y="272" width="160" height="82" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="266" y="299" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Write journal</text>
+<text x="266" y="321" font-size="14" fill="#c7bbd1" text-anchor="middle">survives a</text>
+<text x="266" y="339" font-size="14" fill="#c7bbd1" text-anchor="middle">restart</text>
+<rect x="14" y="366" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="393" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Send</text>
+<text x="94" y="415" font-size="14" fill="#c7bbd1" text-anchor="middle">retry waits up</text>
+<text x="94" y="433" font-size="14" fill="#c7bbd1" text-anchor="middle">to 5 minutes</text>
+<rect x="186" y="366" width="160" height="82" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="266" y="393" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">4. Compare</text>
+<text x="266" y="415" font-size="14" fill="#c7bbd1" text-anchor="middle">delivered file</text>
+<text x="266" y="433" font-size="14" fill="#c7bbd1" text-anchor="middle">must match</text>
+<text x="14" y="487" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">Validation</text>
+<rect x="14" y="500" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="527" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Hold a folder</text>
+<text x="94" y="549" font-size="14" fill="#c7bbd1" text-anchor="middle">one person</text>
+<text x="94" y="567" font-size="14" fill="#c7bbd1" text-anchor="middle">at a time</text>
+<rect x="186" y="500" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="527" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Match record</text>
+<text x="266" y="549" font-size="14" fill="#c7bbd1" text-anchor="middle">image against</text>
+<text x="266" y="567" font-size="14" fill="#c7bbd1" text-anchor="middle">account</text>
+<rect x="14" y="594" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="621" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Save or flag</text>
+<text x="94" y="643" font-size="14" fill="#c7bbd1" text-anchor="middle">progress is</text>
+<text x="94" y="661" font-size="14" fill="#c7bbd1" text-anchor="middle">kept</text>
+<rect x="186" y="594" width="160" height="82" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="266" y="621" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">4. Admin review</text>
+<text x="266" y="643" font-size="14" fill="#c7bbd1" text-anchor="middle">flags are</text>
+<text x="266" y="661" font-size="14" fill="#c7bbd1" text-anchor="middle">settled</text>
+<text x="14" y="715" font-size="16" fill="#f6a1d5" text-anchor="start" font-weight="bold">Shared protection</text>
+<rect x="14" y="728" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="755" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">No internet</text>
+<text x="94" y="777" font-size="14" fill="#c7bbd1" text-anchor="middle">runs on the</text>
+<text x="94" y="795" font-size="14" fill="#c7bbd1" text-anchor="middle">branch network</text>
+<rect x="186" y="728" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="755" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Two operators</text>
+<text x="266" y="777" font-size="14" fill="#c7bbd1" text-anchor="middle">saves are</text>
+<text x="266" y="795" font-size="14" fill="#c7bbd1" text-anchor="middle">queued in order</text>
+<rect x="14" y="822" width="332" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="180" y="849" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Account change</text>
+<text x="180" y="871" font-size="14" fill="#c7bbd1" text-anchor="middle">work never mixes</text>
+<text x="180" y="889" font-size="14" fill="#c7bbd1" text-anchor="middle">between users</text>
+</g>
+</svg>

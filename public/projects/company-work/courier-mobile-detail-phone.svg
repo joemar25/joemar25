@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1856" viewBox="0 0 360 928" role="img" aria-labelledby="title">
+<title id="title">How an update survives a lost signal</title>
+<rect width="360" height="928" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="14" y="31" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">1. Capture, with or without signal</text>
+<rect x="14" y="44" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="71" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Collect proof</text>
+<text x="94" y="93" font-size="14" fill="#c7bbd1" text-anchor="middle">scan, photos,</text>
+<text x="94" y="111" font-size="14" fill="#c7bbd1" text-anchor="middle">signature, location</text>
+<rect x="186" y="44" width="160" height="82" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="266" y="71" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Save on phone</text>
+<text x="266" y="93" font-size="14" fill="#c7bbd1" text-anchor="middle">delivery and a</text>
+<text x="266" y="111" font-size="14" fill="#c7bbd1" text-anchor="middle">waiting action</text>
+<rect x="14" y="138" width="332" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="180" y="165" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Show at once</text>
+<text x="180" y="187" font-size="14" fill="#c7bbd1" text-anchor="middle">the list updates</text>
+<text x="180" y="205" font-size="14" fill="#c7bbd1" text-anchor="middle">from the phone</text>
+<text x="14" y="259" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">2. Send when the server responds</text>
+<rect x="14" y="272" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="299" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Take the next</text>
+<text x="94" y="321" font-size="14" fill="#c7bbd1" text-anchor="middle">one update</text>
+<text x="94" y="339" font-size="14" fill="#c7bbd1" text-anchor="middle">at a time</text>
+<rect x="186" y="272" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="299" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Upload photos</text>
+<text x="266" y="321" font-size="14" fill="#c7bbd1" text-anchor="middle">finished uploads</text>
+<text x="266" y="339" font-size="14" fill="#c7bbd1" text-anchor="middle">are remembered</text>
+<rect x="14" y="366" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="393" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Send update</text>
+<text x="94" y="415" font-size="14" fill="#c7bbd1" text-anchor="middle">same request ID</text>
+<text x="94" y="433" font-size="14" fill="#c7bbd1" text-anchor="middle">on every retry</text>
+<rect x="186" y="366" width="160" height="82" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="266" y="393" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">4. Match receipt</text>
+<text x="266" y="415" font-size="14" fill="#c7bbd1" text-anchor="middle">server must</text>
+<text x="266" y="433" font-size="14" fill="#c7bbd1" text-anchor="middle">confirm it</text>
+<text x="14" y="487" font-size="16" fill="#f6a1d5" text-anchor="start" font-weight="bold">3. When something goes wrong</text>
+<rect x="14" y="500" width="160" height="82" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="94" y="527" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Photo fails</text>
+<text x="94" y="549" font-size="14" fill="#c7bbd1" text-anchor="middle">update stays open</text>
+<text x="94" y="567" font-size="14" fill="#c7bbd1" text-anchor="middle">and can retry</text>
+<rect x="186" y="500" width="160" height="82" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="266" y="527" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Signal drops</text>
+<text x="266" y="549" font-size="14" fill="#c7bbd1" text-anchor="middle">queue waits on</text>
+<text x="266" y="567" font-size="14" fill="#c7bbd1" text-anchor="middle">the phone</text>
+<rect x="14" y="594" width="160" height="82" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="94" y="621" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Sent twice</text>
+<text x="94" y="643" font-size="14" fill="#c7bbd1" text-anchor="middle">the server spots</text>
+<text x="94" y="661" font-size="14" fill="#c7bbd1" text-anchor="middle">the same ID</text>
+<rect x="186" y="594" width="160" height="82" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="266" y="621" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Server differs</text>
+<text x="266" y="643" font-size="14" fill="#c7bbd1" text-anchor="middle">phone checks and</text>
+<text x="266" y="661" font-size="14" fill="#c7bbd1" text-anchor="middle">corrects its list</text>
+<text x="14" y="715" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">Sync starts by itself</text>
+<rect x="14" y="728" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="755" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Sign-in</text>
+<text x="94" y="777" font-size="14" fill="#c7bbd1" text-anchor="middle">clears waiting</text>
+<text x="94" y="795" font-size="14" fill="#c7bbd1" text-anchor="middle">work first</text>
+<rect x="186" y="728" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="755" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Reconnect</text>
+<text x="266" y="777" font-size="14" fill="#c7bbd1" text-anchor="middle">no waiting</text>
+<text x="266" y="795" font-size="14" fill="#c7bbd1" text-anchor="middle">period</text>
+<rect x="14" y="822" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="849" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">App reopened</text>
+<text x="94" y="871" font-size="14" fill="#c7bbd1" text-anchor="middle">checks for</text>
+<text x="94" y="889" font-size="14" fill="#c7bbd1" text-anchor="middle">changes</text>
+<rect x="186" y="822" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="849" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Every 3 minutes</text>
+<text x="266" y="871" font-size="14" fill="#c7bbd1" text-anchor="middle">while the app</text>
+<text x="266" y="889" font-size="14" fill="#c7bbd1" text-anchor="middle">is open</text>
+</g>
+</svg>

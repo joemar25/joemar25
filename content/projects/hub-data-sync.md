@@ -6,6 +6,7 @@ classification: Professional
 disclosureApproved: true
 published: true
 featured: true
+order: 4
 role: "Sole developer."
 stack:
   - "Rust"
@@ -38,6 +39,10 @@ media:
     title: "Under the hood: what happens in one sync"
     description: "Every table is approved, compared, copied and checkpointed."
     src: /projects/company-work/hub-data-sync-detail.svg
+    narrow:
+      src: /projects/company-work/hub-data-sync-detail-phone.svg
+      width: 720
+      height: 1856
     alt: "Four rows: approving a table, copying it from a checkpoint, deciding which change wins, and recovering from problems."
     width: 1600
     height: 1100

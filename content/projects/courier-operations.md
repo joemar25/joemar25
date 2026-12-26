@@ -6,6 +6,7 @@ classification: Professional
 disclosureApproved: true
 published: true
 featured: true
+order: 1
 role: "Main developer of the web system."
 stack:
   - "PHP"
@@ -40,6 +41,10 @@ media:
     title: "Under the hood: many teams, one set of rules"
     description: "Access checks, record locks and approvals protect every number."
     src: /projects/company-work/courier-operations-detail.svg
+    narrow:
+      src: /projects/company-work/courier-operations-detail-phone.svg
+      width: 720
+      height: 1856
     alt: "Four layers: the people using the system, the main modules, the rules that protect the data, and the work done in the background."
     width: 1600
     height: 1100

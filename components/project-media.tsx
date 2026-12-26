@@ -1,20 +1,36 @@
 import { ResourceLink } from "@/components/resource-link";
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import type { ProjectMedia as Media } from "@/lib/project-details.mjs";
 import { ProjectEmbed } from "@/components/project-embed";
 
 function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
   const src = after ? item.after! : item.src;
+  const image = {
+    src: after ? src : (item.thumbnail ?? src),
+    alt: after ? item.afterAlt! : item.alt!,
+    width: item.width!,
+    height: item.height!,
+    sizes: "(max-width: 850px) 88vw, 750px",
+    unoptimized: item.type === "gif",
+  };
+  const narrow =
+    item.narrow && getImageProps({ ...image, ...item.narrow }).props;
   return (
     <ResourceLink className="media-image-link" href={src}>
-      <Image
-        src={after ? src : (item.thumbnail ?? src)}
-        alt={after ? item.afterAlt! : item.alt!}
-        width={item.width!}
-        height={item.height!}
-        sizes="(max-width: 850px) 88vw, 750px"
-        unoptimized={item.type === "gif"}
-      />
+      {narrow ? (
+        <picture>
+          <source
+            media="(max-width: 600px)"
+            srcSet={narrow.srcSet ?? narrow.src}
+            sizes={narrow.sizes}
+            width={narrow.width}
+            height={narrow.height}
+          />
+          <Image {...image} alt={image.alt} />
+        </picture>
+      ) : (
+        <Image {...image} alt={image.alt} />
+      )}
       <span className="text-link">
         Open{" "}
         {after ? "after" : item.type === "comparison" ? "before" : "full-size"}{" "}
@@ -27,8 +43,8 @@ function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
 export function ProjectMedia({ items }: { items: Media[] }) {
   if (!items.length) return null;
   return (
-    <section className="project-media" aria-label="Project demonstrations">
-      <h2>Project demonstrations</h2>
+    <section className="project-media" aria-label="A closer look">
+      <h2>A closer look</h2>
       {items.map((item, index) => (
         <figure key={`${item.src}-${index}`}>
           <h3>{item.title}</h3>

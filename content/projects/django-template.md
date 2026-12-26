@@ -17,7 +17,7 @@ capabilities:
   - Application structure
 repository: "https://github.com/joemar25/MarCustomDjangoTemplate"
 published: true
-cover: &cover
+cover:
   type: image
   approved: true
   title: "Display settings panel"
@@ -26,9 +26,18 @@ cover: &cover
   alt: "Django template page with its settings panel open, showing font type, contrast, font size and theme controls."
   width: 1600
   height: 1000
-  caption: "Captured on December 26, 2026 from a local run of the public repository. The hosted copy was returning an error."
+  caption: "Captured on December 26, 2026 from a local run of the public repository."
+  thumbnail: /projects/django-template/settings-card.webp
 media:
-  - *cover
+  - type: image
+    approved: true
+    title: "Display settings panel"
+    description: "Font, contrast, text size and theme controls included in the template."
+    src: /projects/django-template/settings.webp
+    alt: "Django template page with its settings panel open, showing font type, contrast, font size and theme controls."
+    width: 1600
+    height: 1000
+    caption: "Captured on December 26, 2026 from a local run of the public repository."
 brief:
   purpose: "Skip the repeated setup when starting a new Django website."
   approach: "Shared page layouts come with a settings panel for font, contrast, text size and theme."

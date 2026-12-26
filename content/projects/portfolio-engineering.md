@@ -21,7 +21,18 @@ capabilities:
   - AI-assisted implementation
 repository: "https://github.com/joemar25/joemar25"
 published: true
+cover: &cover
+  type: image
+  approved: true
+  title: "Homepage"
+  description: "The first thing a visitor sees."
+  src: /projects/portfolio/home.webp
+  alt: "Portfolio homepage with the headline Software for the real world beside an animated picture of connected technologies."
+  width: 1600
+  height: 1000
+  caption: "Captured on December 26, 2026 from the live website."
 media:
+  - *cover
   - type: diagram
     approved: true
     title: Content and resume architecture

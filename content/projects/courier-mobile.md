@@ -6,6 +6,7 @@ classification: Professional
 disclosureApproved: true
 published: true
 featured: true
+order: 2
 role: "Sole developer."
 stack:
   - "Flutter"
@@ -38,6 +39,10 @@ media:
     title: "Under the hood: how an update survives a lost signal"
     description: "Saved first, sent once, and closed only with proof from the server."
     src: /projects/company-work/courier-mobile-detail.svg
+    narrow:
+      src: /projects/company-work/courier-mobile-detail-phone.svg
+      width: 720
+      height: 1856
     alt: "Three rows: capturing a delivery offline, sending it safely, and what happens when something goes wrong."
     width: 1600
     height: 1100

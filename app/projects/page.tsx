@@ -23,9 +23,8 @@ export default async function Projects({
     <>
       <PageIntro label="SELECTED WORK" title="Projects.">
         <p>
-          Web applications, automation tools, and academic engineering projects.
-          Explore implementation decisions, actual technologies, and
-          verification scope alongside demos and available source code.
+          Company systems, web apps, automation tools and academic work. Open
+          any project to see what it is for, how it works and what it achieved.
         </p>
         <p>{profile.projectVisibility}</p>
       </PageIntro>

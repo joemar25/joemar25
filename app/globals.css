@@ -1020,10 +1020,6 @@ h2 {
   .project-grid:has(> :nth-child(4):last-child) {
     grid-template-columns: repeat(2, 1fr);
   }
-  .project-grid:has(> :nth-child(4):last-child) .project-art {
-    height: auto;
-    aspect-ratio: 8 / 5;
-  }
 }
 .project-card {
   display: block;
@@ -1243,7 +1239,7 @@ h2 {
   overflow-wrap: anywhere;
 }
 .project-art {
-  height: 225px;
+  aspect-ratio: 8 / 5;
   background: var(--art-bg);
   position: relative;
   border-radius: 6px;
@@ -1830,9 +1826,6 @@ a:focus-visible > .link-peek {
   .project-grid {
     gap: 16px;
   }
-  .project-art {
-    height: 180px;
-  }
   .about-band h2 {
     font-size: 36px;
   }
@@ -1926,9 +1919,6 @@ a:focus-visible > .link-peek {
   .project-grid {
     grid-template-columns: 1fr;
     gap: 20px;
-  }
-  .project-art {
-    height: 240px;
   }
   .about-band {
     grid-template-columns: 1fr;

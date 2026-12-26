@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1856" viewBox="0 0 360 928" role="img" aria-labelledby="title">
+<title id="title">Many teams, one set of rules</title>
+<rect width="360" height="928" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="14" y="31" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">Who uses it</text>
+<rect x="14" y="44" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="71" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Branch staff</text>
+<text x="94" y="93" font-size="14" fill="#c7bbd1" text-anchor="middle">scan and assign</text>
+<rect x="186" y="44" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="71" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Couriers</text>
+<text x="266" y="93" font-size="14" fill="#c7bbd1" text-anchor="middle">through a mobile API</text>
+<rect x="14" y="138" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="165" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Finance and HR</text>
+<text x="94" y="187" font-size="14" fill="#c7bbd1" text-anchor="middle">review and approve</text>
+<rect x="186" y="138" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="165" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Client systems</text>
+<text x="266" y="187" font-size="14" fill="#c7bbd1" text-anchor="middle">receive status by API</text>
+<text x="14" y="259" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">43 modules behind permission checks</text>
+<rect x="14" y="272" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="299" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Pickup</text>
+<text x="94" y="321" font-size="14" fill="#c7bbd1" text-anchor="middle">upload, find</text>
+<text x="94" y="339" font-size="14" fill="#c7bbd1" text-anchor="middle">duplicates</text>
+<rect x="186" y="272" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="299" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Assignment</text>
+<text x="266" y="321" font-size="14" fill="#c7bbd1" text-anchor="middle">rules checked</text>
+<text x="266" y="339" font-size="14" fill="#c7bbd1" text-anchor="middle">on each scan</text>
+<rect x="14" y="366" width="160" height="82" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="94" y="393" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Dispatch</text>
+<text x="94" y="415" font-size="14" fill="#c7bbd1" text-anchor="middle">code created,</text>
+<text x="94" y="433" font-size="14" fill="#c7bbd1" text-anchor="middle">rate copied</text>
+<rect x="186" y="366" width="160" height="82" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="266" y="393" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">4. Payout</text>
+<text x="266" y="415" font-size="14" fill="#c7bbd1" text-anchor="middle">operations, then</text>
+<text x="266" y="433" font-size="14" fill="#c7bbd1" text-anchor="middle">HR approval</text>
+<text x="14" y="487" font-size="16" fill="#f6a1d5" text-anchor="start" font-weight="bold">What protects the data</text>
+<rect x="14" y="500" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="527" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Record locks</text>
+<text x="94" y="549" font-size="14" fill="#c7bbd1" text-anchor="middle">two people cannot</text>
+<text x="94" y="567" font-size="14" fill="#c7bbd1" text-anchor="middle">take one package</text>
+<rect x="186" y="500" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="527" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Rate snapshots</text>
+<text x="266" y="549" font-size="14" fill="#c7bbd1" text-anchor="middle">new rates do not</text>
+<text x="266" y="567" font-size="14" fill="#c7bbd1" text-anchor="middle">change old work</text>
+<rect x="14" y="594" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="621" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Safe replay</text>
+<text x="94" y="643" font-size="14" fill="#c7bbd1" text-anchor="middle">offline scans are</text>
+<text x="94" y="661" font-size="14" fill="#c7bbd1" text-anchor="middle">checked again</text>
+<rect x="186" y="594" width="160" height="82" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="266" y="621" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Conflicts</text>
+<text x="266" y="643" font-size="14" fill="#c7bbd1" text-anchor="middle">shown to staff,</text>
+<text x="266" y="661" font-size="14" fill="#c7bbd1" text-anchor="middle">never hidden</text>
+<text x="14" y="715" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">Working in the background</text>
+<rect x="14" y="728" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="755" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Queued jobs</text>
+<text x="94" y="777" font-size="14" fill="#c7bbd1" text-anchor="middle">exports and</text>
+<text x="94" y="795" font-size="14" fill="#c7bbd1" text-anchor="middle">long tasks</text>
+<rect x="186" y="728" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="755" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Live updates</text>
+<text x="266" y="777" font-size="14" fill="#c7bbd1" text-anchor="middle">screens refresh</text>
+<text x="266" y="795" font-size="14" fill="#c7bbd1" text-anchor="middle">on events</text>
+<rect x="14" y="822" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="849" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Scheduled work</text>
+<text x="94" y="871" font-size="14" fill="#c7bbd1" text-anchor="middle">routine checks</text>
+<text x="94" y="889" font-size="14" fill="#c7bbd1" text-anchor="middle">and clean-up</text>
+<rect x="186" y="822" width="160" height="82" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="849" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">History</text>
+<text x="266" y="871" font-size="14" fill="#c7bbd1" text-anchor="middle">who did what,</text>
+<text x="266" y="889" font-size="14" fill="#c7bbd1" text-anchor="middle">and when</text>
+</g>
+</svg>

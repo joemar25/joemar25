@@ -6,6 +6,7 @@ classification: Professional
 disclosureApproved: true
 published: true
 featured: true
+order: 3
 role: "Sole developer."
 stack:
   - "C#"
@@ -38,6 +39,10 @@ media:
     title: "Under the hood: three jobs, step by step"
     description: "Each job saves safely first, then proves the result."
     src: /projects/company-work/branch-desktop-detail.svg
+    narrow:
+      src: /projects/company-work/branch-desktop-detail-phone.svg
+      width: 720
+      height: 1856
     alt: "Three rows showing the steps of courier assignment, batch uploading and validation, then the protections they share."
     width: 1600
     height: 1100

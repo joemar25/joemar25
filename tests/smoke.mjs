@@ -273,18 +273,30 @@ assert.equal(
   (catalog.match(/class="project-card"/g) || []).length,
   projectCount,
 );
+const cards = catalog.split('class="project-card"').slice(1);
 assert.ok(
-  /<span>\d{2}<\/span>/.test(catalog),
-  "cards without a cover keep a two-digit number",
+  cards.every((card) => card.includes("<img")),
+  "every published project card shows a picture",
+);
+assert.deepEqual(
+  [
+    ...catalog.matchAll(
+      /href="\/projects\/([a-z0-9-]+)" class="project-card"|class="project-card" href="\/projects\/([a-z0-9-]+)"/g,
+    ),
+  ]
+    .slice(0, 4)
+    .map((match) => match[1] ?? match[2]),
+  ["courier-operations", "courier-mobile", "branch-desktop", "hub-data-sync"],
+  "company case studies lead, main system first",
 );
 console.log(
-  `PASS 4 featured cards, ${projectCount} catalog cards, two-digit numbering`,
+  `PASS 4 featured cards, ${projectCount} catalog cards, all with pictures`,
 );
 
 const evidencePage = await fetch(
   new URL("/projects/portfolio-engineering", origin),
 ).then((response) => response.text());
-assert.ok(evidencePage.includes("Project demonstrations"));
+assert.ok(evidencePage.includes("A closer look"));
 assert.ok(evidencePage.includes("/projects/portfolio/content-and-resume.svg"));
 const diagram = await fetch(
   new URL("/projects/portfolio/content-and-resume.svg", origin),
@@ -294,7 +306,7 @@ assert.match(diagram.headers.get("content-type"), /image\/svg\+xml/);
 const simplePage = await fetch(
   new URL("/projects/cpu-scheduling", origin),
 ).then((response) => response.text());
-assert.ok(!simplePage.includes('aria-label="Project demonstrations"'));
+assert.ok(!simplePage.includes('aria-label="A closer look"'));
 assert.ok(simplePage.includes("See it work") && simplePage.includes("7.5 ms"));
 assert.ok(!simplePage.includes('aria-label="Verified project results"'));
 assert.ok(!homepage.includes("Enterprise Logistics Management Platform"));
