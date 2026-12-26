@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 400 250" role="img" aria-labelledby="title">
+<title id="title">Walking a field boundary records its shape and area, then the form, signatures and files are sent as one package</title>
+<rect width="400" height="250" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<path d="M39.2 155.0L27.4 78.6L86.2 37.4L166.6 51.1L192.1 117.8L139.2 180.5L76.4 188.3Z" fill="#1c444c"/><path d="M39.2 155.0L27.4 78.6L86.2 37.4L166.6 51.1L192.1 117.8L139.2 180.5L76.4 188.3" fill="none" stroke="#65e0df" stroke-width="3" stroke-linejoin="round"/><path d="M76.4 188.3L39.2 155.0" stroke="#f6a1d5" stroke-width="3" stroke-dasharray="6 5"/><circle cx="39.2" cy="155.0" r="7" fill="#f6a1d5"/><circle cx="27.4" cy="78.6" r="4" fill="#65e0df"/><circle cx="86.2" cy="37.4" r="4" fill="#65e0df"/><circle cx="166.6" cy="51.1" r="4" fill="#65e0df"/><circle cx="192.1" cy="117.8" r="4" fill="#65e0df"/><circle cx="139.2" cy="180.5" r="4" fill="#65e0df"/><circle cx="76.4" cy="188.3" r="4" fill="#65e0df"/><text x="109.75999999999999" y="111.88" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Field area</text><text x="109.75999999999999" y="131.88" font-size="13.5" fill="#c7bbd1" text-anchor="middle">from the walk</text>
+<text x="104" y="220" font-size="14" fill="#c7bbd1" text-anchor="middle">Walk the edge</text>
+<path d="M204 110L222 110M216.6 114.5L222 110L216.6 105.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="228" y="16" width="162" height="60" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="309" y="42" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Measure</text><text x="309" y="61" font-size="13.5" fill="#c7bbd1" text-anchor="middle">area, distance</text>
+<path d="M309 80L309 92M304.5 86.6L309 92L313.5 86.6" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="228" y="96" width="162" height="60" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="309" y="122" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Fill the form</text><text x="309" y="141" font-size="13.5" fill="#c7bbd1" text-anchor="middle">two signatures</text>
+<path d="M309 160L309 172M304.5 166.6L309 172L313.5 166.6" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="228" y="176" width="162" height="60" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="309" y="202" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Send</text><text x="309" y="221" font-size="13.5" fill="#c7bbd1" text-anchor="middle">one package</text>
+</g>
+</svg>

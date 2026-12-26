@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+<title id="title">Walking a field boundary records its shape and area, then the form, signatures and files are sent as one package</title>
+<rect width="800" height="500" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<path d="M78.0 325.0L57.6 192.4L159.6 121.0L299.0 144.8L343.2 260.4L251.4 369.2L142.6 382.8Z" fill="#1c444c"/><path d="M78.0 325.0L57.6 192.4L159.6 121.0L299.0 144.8L343.2 260.4L251.4 369.2L142.6 382.8" fill="none" stroke="#65e0df" stroke-width="3" stroke-linejoin="round"/><path d="M142.6 382.8L78.0 325.0" stroke="#f6a1d5" stroke-width="3" stroke-dasharray="6 5"/><circle cx="78.0" cy="325.0" r="7" fill="#f6a1d5"/><circle cx="57.6" cy="192.4" r="4" fill="#65e0df"/><circle cx="159.6" cy="121.0" r="4" fill="#65e0df"/><circle cx="299.0" cy="144.8" r="4" fill="#65e0df"/><circle cx="343.2" cy="260.4" r="4" fill="#65e0df"/><circle cx="251.4" cy="369.2" r="4" fill="#65e0df"/><circle cx="142.6" cy="382.8" r="4" fill="#65e0df"/><text x="200.4" y="250.2" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Field area</text><text x="200.4" y="270.2" font-size="13.5" fill="#c7bbd1" text-anchor="middle">from the walk</text>
+<text x="200" y="440" font-size="15" fill="#c7bbd1" text-anchor="middle">Walk the edge. The app closes the shape.</text>
+<path d="M352 250L400 250M394.6 254.5L400 250L394.6 245.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="90" width="350" height="84" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="585" y="128" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Measure</text><text x="585" y="147" font-size="13.5" fill="#c7bbd1" text-anchor="middle">area in hectares and distance walked</text>
+<path d="M585 178L585 204M580.5 198.6L585 204L589.5 198.6" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="208" width="350" height="84" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="585" y="246" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Complete the form</text><text x="585" y="265" font-size="13.5" fill="#c7bbd1" text-anchor="middle">crop details and two signatures</text>
+<path d="M585 296L585 322M580.5 316.6L585 322L589.5 316.6" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="326" width="350" height="84" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="585" y="364" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Send one package</text><text x="585" y="383" font-size="13.5" fill="#c7bbd1" text-anchor="middle">form, map track and attachments</text>
+</g>
+</svg>

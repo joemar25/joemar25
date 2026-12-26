@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="924" viewBox="0 0 800 462" role="img" aria-labelledby="title">
+<title id="title">Three rows: getting assignments, measuring the field from a walk, then checking, packing and sending the result</title>
+<rect width="800" height="462" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="40" font-size="18" fill="#65e0df" font-weight="bold">1. Get the work</text>
+<rect x="32" y="54" width="228" height="92" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="146" y="86" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Check for files</text>
+<text x="146" y="109" font-size="15" fill="#c7bbd1" text-anchor="middle">three tries, with</text>
+<text x="146" y="128" font-size="15" fill="#c7bbd1" text-anchor="middle">longer waits</text>
+<path d="M264 100L282 100M276.6 104.5L282 100L276.6 95.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="286" y="54" width="228" height="92" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="400" y="86" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Skip old files</text>
+<text x="400" y="109" font-size="15" fill="#c7bbd1" text-anchor="middle">each list is</text>
+<text x="400" y="128" font-size="15" fill="#c7bbd1" text-anchor="middle">read once</text>
+<path d="M518 100L536 100M530.6 104.5L536 100L530.6 95.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="54" width="228" height="92" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="654" y="86" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Create tasks</text>
+<text x="654" y="109" font-size="15" fill="#c7bbd1" text-anchor="middle">one for each</text>
+<text x="654" y="128" font-size="15" fill="#c7bbd1" text-anchor="middle">assignment</text>
+<text x="32" y="184" font-size="18" fill="#65e0df" font-weight="bold">2. Measure the field</text>
+<rect x="32" y="198" width="228" height="92" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="146" y="230" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Record the walk</text>
+<text x="146" y="253" font-size="15" fill="#c7bbd1" text-anchor="middle">location points</text>
+<text x="146" y="272" font-size="15" fill="#c7bbd1" text-anchor="middle">along the edge</text>
+<path d="M264 244L282 244M276.6 248.5L282 244L276.6 239.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="286" y="198" width="228" height="92" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="400" y="230" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Close the shape</text>
+<text x="400" y="253" font-size="15" fill="#c7bbd1" text-anchor="middle">joined when ends are</text>
+<text x="400" y="272" font-size="15" fill="#c7bbd1" text-anchor="middle">over 10 m apart</text>
+<path d="M518 244L536 244M530.6 248.5L536 244L530.6 239.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="198" width="228" height="92" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="654" y="230" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Work out area</text>
+<text x="654" y="253" font-size="15" fill="#c7bbd1" text-anchor="middle">allows for the</text>
+<text x="654" y="272" font-size="15" fill="#c7bbd1" text-anchor="middle">Earth's curve</text>
+<text x="32" y="328" font-size="18" fill="#65e0df" font-weight="bold">3. Finish and send</text>
+<rect x="32" y="342" width="228" height="92" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="146" y="374" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Check the form</text>
+<text x="146" y="397" font-size="15" fill="#c7bbd1" text-anchor="middle">both signatures</text>
+<text x="146" y="416" font-size="15" fill="#c7bbd1" text-anchor="middle">are required</text>
+<path d="M264 388L282 388M276.6 392.5L282 388L276.6 383.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="286" y="342" width="228" height="92" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="400" y="374" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Build the files</text>
+<text x="400" y="397" font-size="15" fill="#c7bbd1" text-anchor="middle">form data and</text>
+<text x="400" y="416" font-size="15" fill="#c7bbd1" text-anchor="middle">map track</text>
+<path d="M518 388L536 388M530.6 392.5L536 388L530.6 383.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="342" width="228" height="92" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="654" y="374" font-size="18" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Pack and send</text>
+<text x="654" y="397" font-size="15" fill="#c7bbd1" text-anchor="middle">one file to storage</text>
+<text x="654" y="416" font-size="15" fill="#c7bbd1" text-anchor="middle">and the office</text>
+</g>
+</svg>
