@@ -28,6 +28,10 @@ cover: &cover
   title: "Two databases, kept in step"
   description: "Approved data moves between cloud and branch."
   src: /projects/company-work/hub-data-sync.svg
+  narrow:
+    src: /projects/company-work/hub-data-sync-phone.svg
+    width: 800
+    height: 500
   alt: "Cloud and branch databases joined by a sync app with arrows both ways. When both sides change, the newer one wins and a tie goes to a person."
   width: 1600
   height: 1000
@@ -52,6 +56,10 @@ media:
     title: "How the four systems fit together"
     description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
+    narrow:
+      src: /projects/company-work/company-systems-phone.svg
+      width: 800
+      height: 500
     alt: "Mobile app linked to the web system. The web system and the desktop app exchange branch work through the data sync app."
     width: 1600
     height: 1000

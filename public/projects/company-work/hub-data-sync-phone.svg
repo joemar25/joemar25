@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 400 250" role="img" aria-labelledby="title">
+<title id="title">Cloud and branch databases kept in step, with newer changes kept and ties held for a person</title>
+<rect width="400" height="250" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<rect x="10" y="24" width="100" height="76" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="60" y="58" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Cloud</text><text x="60" y="77" font-size="13.5" fill="#c7bbd1" text-anchor="middle">main records</text>
+<path d="M114 50L134 50M128.6 54.5L134 50L128.6 45.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134 76L114 76M119.4 71.5L114 76L119.4 80.5" fill="none" stroke="#f6a1d5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="138" y="24" width="124" height="76" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="200" y="58" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Sync app</text><text x="200" y="77" font-size="13.5" fill="#c7bbd1" text-anchor="middle">approved tables</text>
+<path d="M266 50L286 50M280.6 54.5L286 50L280.6 45.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286 76L266 76M271.4 71.5L266 76L271.4 80.5" fill="none" stroke="#f6a1d5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="290" y="24" width="100" height="76" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="340" y="58" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Branch</text><text x="340" y="77" font-size="13.5" fill="#c7bbd1" text-anchor="middle">runs alone</text>
+<path d="M200 104L200 138M195.5 132.6L200 138L204.5 132.6" fill="none" stroke="#c7bbd1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="142" width="300" height="76" rx="8" fill="#332345" stroke="#f6a1d5" stroke-width="2"/><text x="200" y="176" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Both sides changed?</text><text x="200" y="195" font-size="13.5" fill="#c7bbd1" text-anchor="middle">newer wins; a tie goes to a person</text>
+</g>
+</svg>

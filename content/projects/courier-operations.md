@@ -30,6 +30,10 @@ cover: &cover
   title: "Six steps in one system"
   description: "From client pickup to courier pay."
   src: /projects/company-work/courier-operations.svg
+  narrow:
+    src: /projects/company-work/courier-operations-phone.svg
+    width: 800
+    height: 500
   alt: "Six steps in order: pickup, check, assign, dispatch with the rate locked, deliver, and pay after two approvals."
   width: 1600
   height: 1000
@@ -54,6 +58,10 @@ media:
     title: "How the four systems fit together"
     description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
+    narrow:
+      src: /projects/company-work/company-systems-phone.svg
+      width: 800
+      height: 500
     alt: "Mobile app linked to the web system. The web system and the desktop app exchange branch work through the data sync app."
     width: 1600
     height: 1000

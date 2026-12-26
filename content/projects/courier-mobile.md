@@ -28,6 +28,10 @@ cover: &cover
   title: "Works without signal"
   description: "Proof of delivery is saved on the phone, then sent."
   src: /projects/company-work/courier-mobile.svg
+  narrow:
+    src: /projects/company-work/courier-mobile-phone.svg
+    width: 800
+    height: 500
   alt: "Phone screen with scan, photo and signature steps leading to a save on the phone, then a send when there is signal."
   width: 1600
   height: 1000
@@ -52,6 +56,10 @@ media:
     title: "How the four systems fit together"
     description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
+    narrow:
+      src: /projects/company-work/company-systems-phone.svg
+      width: 800
+      height: 500
     alt: "Mobile app linked to the web system. The web system and the desktop app exchange branch work through the data sync app."
     width: 1600
     height: 1000

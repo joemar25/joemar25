@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 400 250" role="img" aria-labelledby="title">
+<title id="title">Four connected systems: mobile and web, joined to the branch desktop app by data sync</title>
+<rect width="400" height="250" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<rect x="10" y="28" width="158" height="76" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="89" y="62" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Mobile app</text><text x="89" y="81" font-size="13.5" fill="#c7bbd1" text-anchor="middle">couriers on the road</text>
+<path d="M174 66L226 66M220.6 70.5L226 66L220.6 61.5M179.4 61.5L174 66L179.4 70.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="232" y="28" width="158" height="76" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="311" y="62" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Web system</text><text x="311" y="81" font-size="13.5" fill="#c7bbd1" text-anchor="middle">runs the operation</text>
+<path d="M311 110L311 140M306.5 134.6L311 140L315.5 134.6M315.5 115.4L311 110L306.5 115.4" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="10" y="146" width="158" height="76" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="89" y="180" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Desktop app</text><text x="89" y="199" font-size="13.5" fill="#c7bbd1" text-anchor="middle">branch work offline</text>
+<path d="M174 184L226 184M220.6 188.5L226 184L220.6 179.5M179.4 179.5L174 184L179.4 188.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="232" y="146" width="158" height="76" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="311" y="180" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Data sync</text><text x="311" y="199" font-size="13.5" fill="#c7bbd1" text-anchor="middle">branches in step</text>
+</g>
+</svg>

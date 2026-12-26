@@ -16,3 +16,5 @@ Design review, December 26, 2026. Scope: homepage, projects, project pages, abou
 | Three contribution lines described the source file instead of the work | Rewritten in plain words |
 
 An automated audit in Chrome at 390 and 1280 pixels, one theme per width, found no remaining low contrast, text under 11px or links under 24px on the nine pages checked. Text inside pictures was not measured. Real phones, Firefox, Safari and a screen reader were not checked.
+
+Follow-up the same day: the five simple case-study pictures also have phone versions with larger text, on cards and project pages. Checked in Chrome at 390 and 1280 pixels; each width loads its own version.

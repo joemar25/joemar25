@@ -1,5 +1,6 @@
 import { ResourceLink } from "@/components/resource-link";
-import Image, { getImageProps } from "next/image";
+import Image from "next/image";
+import { NarrowSource } from "@/components/narrow-source";
 import type { ProjectMedia as Media } from "@/lib/project-details.mjs";
 import { ProjectEmbed } from "@/components/project-embed";
 
@@ -13,24 +14,12 @@ function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
     sizes: "(max-width: 850px) 88vw, 750px",
     unoptimized: item.type === "gif",
   };
-  const narrow =
-    item.narrow && getImageProps({ ...image, ...item.narrow }).props;
   return (
     <ResourceLink className="media-image-link" href={src}>
-      {narrow ? (
-        <picture>
-          <source
-            media="(max-width: 600px)"
-            srcSet={narrow.srcSet ?? narrow.src}
-            sizes={narrow.sizes}
-            width={narrow.width}
-            height={narrow.height}
-          />
-          <Image {...image} alt={image.alt} />
-        </picture>
-      ) : (
+      <picture>
+        <NarrowSource narrow={item.narrow} sizes={image.sizes} />
         <Image {...image} alt={image.alt} />
-      )}
+      </picture>
       <span className="text-link">
         Open{" "}
         {after ? "after" : item.type === "comparison" ? "before" : "full-size"}{" "}

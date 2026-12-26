@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 400 250" role="img" aria-labelledby="title">
+<title id="title">Six connected steps from pickup to courier pay</title>
+<rect width="400" height="250" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<rect x="10" y="22" width="112" height="74" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="66" y="55" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Pickup</text><text x="66" y="74" font-size="13.5" fill="#c7bbd1" text-anchor="middle">load the list</text>
+<path d="M125 59L141 59M135.6 63.5L141 59L135.6 54.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="144" y="22" width="112" height="74" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="200" y="55" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Check</text><text x="200" y="74" font-size="13.5" fill="#c7bbd1" text-anchor="middle">scan to verify</text>
+<path d="M259 59L275 59M269.6 63.5L275 59L269.6 54.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="278" y="22" width="112" height="74" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="334" y="55" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Assign</text><text x="334" y="74" font-size="13.5" fill="#c7bbd1" text-anchor="middle">match a courier</text>
+<path d="M334 100L334 124M329.5 118.6L334 124L338.5 118.6" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="278" y="128" width="112" height="74" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="334" y="161" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Dispatch</text><text x="334" y="180" font-size="13.5" fill="#c7bbd1" text-anchor="middle">rate locked</text>
+<path d="M275 165L259 165M264.4 160.5L259 165L264.4 169.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="144" y="128" width="112" height="74" rx="8" fill="#332345" stroke="#8c668c" stroke-width="2"/><text x="200" y="161" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Deliver</text><text x="200" y="180" font-size="13.5" fill="#c7bbd1" text-anchor="middle">status, photo</text>
+<path d="M141 165L125 165M130.4 160.5L125 165L130.4 169.5" fill="none" stroke="#65e0df" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="10" y="128" width="112" height="74" rx="8" fill="#1c444c" stroke="#65e0df" stroke-width="2"/><text x="66" y="161" font-size="16" fill="#faf3fa" text-anchor="middle" font-weight="bold">Pay</text><text x="66" y="180" font-size="13.5" fill="#c7bbd1" text-anchor="middle">two approvals</text>
+<text x="200" y="230" font-size="14" fill="#c7bbd1" text-anchor="middle">Every step recorded: who, what and when</text>
+</g>
+</svg>

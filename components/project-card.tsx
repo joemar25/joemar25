@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { NarrowSource } from "@/components/narrow-source";
 import type { ContentEntry } from "@/lib/content.mjs";
 import { demoStatusLabel } from "@/lib/demo-status";
 
@@ -14,13 +15,16 @@ export function ProjectCard({
     <Link href={`/projects/${project.slug}`} className="project-card">
       <div className="project-art" aria-hidden="true">
         {project.cover ? (
-          <Image
-            src={project.cover.thumbnail ?? project.cover.src}
-            alt=""
-            fill
-            sizes="(max-width: 600px) 88vw, 30vw"
-            unoptimized={project.cover.type === "gif"}
-          />
+          <picture>
+            <NarrowSource narrow={project.cover.narrow} sizes="88vw" />
+            <Image
+              src={project.cover.thumbnail ?? project.cover.src}
+              alt=""
+              fill
+              sizes="(max-width: 600px) 88vw, 30vw"
+              unoptimized={project.cover.type === "gif"}
+            />
+          </picture>
         ) : (
           <>
             <span>{String(index + 1).padStart(2, "0")}</span>

@@ -1027,7 +1027,7 @@ h2 {
   display: block;
   min-width: 0;
 }
-.project-art > img {
+.project-art img {
   object-fit: cover;
 }
 .card-copy > p {
