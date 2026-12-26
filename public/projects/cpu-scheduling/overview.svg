@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+<title id="title">Four CPU schedules for the same four jobs</title>
+<rect x="0" y="0" width="800" height="500" fill="#241b35" />
+<g font-family="Arial, sans-serif">
+<text x="48" y="102" font-size="26" fill="#faf3fa" >First come</text>
+<rect x="270" y="62" width="141.6153846153846" height="62" fill="#3987e5" rx="6"/>,<text x="341.3076923076923" y="103" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">1</text>
+<rect x="414.61538461538464" y="62" width="69.3076923076923" height="62" fill="#d95926" rx="6"/>,<text x="449.7692307692308" y="103" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">2</text>
+<rect x="486.9230769230769" y="62" width="159.69230769230768" height="62" fill="#199e70" rx="6"/>,<text x="567.2692307692307" y="103" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="649.6153846153845" y="62" width="87.38461538461539" height="62" fill="#c98500" rx="6"/>,<text x="693.8076923076924" y="103" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">4</text>
+<text x="48" y="202" font-size="26" fill="#faf3fa" >Shortest first</text>
+<rect x="270" y="162" width="69.3076923076923" height="62" fill="#d95926" rx="6"/>,<text x="305.15384615384613" y="203" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">2</text>
+<rect x="342.3076923076923" y="162" width="87.38461538461539" height="62" fill="#c98500" rx="6"/>,<text x="386.5" y="203" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">4</text>
+<rect x="432.6923076923077" y="162" width="141.6153846153846" height="62" fill="#3987e5" rx="6"/>,<text x="504" y="203" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">1</text>
+<rect x="577.3076923076924" y="162" width="159.69230769230768" height="62" fill="#199e70" rx="6"/>,<text x="657.6538461538462" y="203" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">3</text>
+<text x="48" y="302" font-size="26" fill="#faf3fa" >Priority</text>
+<rect x="270" y="262" width="159.69230769230768" height="62" fill="#199e70" rx="6"/>,<text x="350.3461538461538" y="303" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="432.6923076923077" y="262" width="141.6153846153846" height="62" fill="#3987e5" rx="6"/>,<text x="504" y="303" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">1</text>
+<rect x="577.3076923076924" y="262" width="87.38461538461539" height="62" fill="#c98500" rx="6"/>,<text x="621.5" y="303" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">4</text>
+<rect x="667.6923076923076" y="262" width="69.3076923076923" height="62" fill="#d95926" rx="6"/>,<text x="702.8461538461538" y="303" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">2</text>
+<text x="48" y="402" font-size="26" fill="#faf3fa" >Round Robin</text>
+<rect x="270" y="362" width="51.230769230769226" height="62" fill="#3987e5" rx="6"/>,<text x="296.11538461538464" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">1</text>
+<rect x="324.2307692307692" y="362" width="51.230769230769226" height="62" fill="#d95926" rx="6"/>,<text x="350.3461538461538" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">2</text>
+<rect x="378.46153846153845" y="362" width="51.230769230769226" height="62" fill="#199e70" rx="6"/>,<text x="404.5769230769231" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="432.6923076923077" y="362" width="51.230769230769226" height="62" fill="#c98500" rx="6"/>,<text x="458.80769230769226" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">4</text>
+<rect x="486.9230769230769" y="362" width="51.230769230769226" height="62" fill="#3987e5" rx="6"/>,<text x="513.0384615384615" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">1</text>
+<rect x="541.1538461538462" y="362" width="15.076923076923077" height="62" fill="#d95926" rx="6"/>,<text x="549.1923076923076" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">2</text>
+<rect x="559.2307692307693" y="362" width="51.230769230769226" height="62" fill="#199e70" rx="6"/>,<text x="585.3461538461538" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="613.4615384615385" y="362" width="33.15384615384615" height="62" fill="#c98500" rx="6"/>,<text x="630.5384615384615" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">4</text>
+<rect x="649.6153846153845" y="362" width="33.15384615384615" height="62" fill="#3987e5" rx="6"/>,<text x="666.6923076923076" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">1</text>
+<rect x="685.7692307692307" y="362" width="51.230769230769226" height="62" fill="#199e70" rx="6"/>,<text x="711.8846153846154" y="403" font-size="28" fill="#10131a" text-anchor="middle" font-weight="bold">3</text>
+</g>
+</svg>

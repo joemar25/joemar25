@@ -31,6 +31,10 @@ cover: &cover
   caption: "Captured from the public demo on December 26, 2026. No account was connected."
 media:
   - *cover
+brief:
+  purpose: "See who does not follow you back on GitHub."
+  approach: "Sign in with GitHub and it reads both of your lists page by page, then compares them."
+  outcome: "A live web app, open source, with retries when GitHub is slow to answer."
 ---
 
 ## Problem and implementation

@@ -32,6 +32,10 @@ media:
     width: 1120
     height: 680
     caption: Source-based architecture illustration. Live provider configuration and production delivery remain separate acceptance steps.
+brief:
+  purpose: "Show real work clearly while keeping private details private."
+  approach: "Pages are built from reviewed text files. Checks stop drafts, unsafe links and missing images from being published."
+  outcome: "This website, with a private resume request flow and automated checks on every change."
 ---
 
 ## Problem and my contribution

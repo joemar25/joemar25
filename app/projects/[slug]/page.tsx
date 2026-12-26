@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { ContentMarkdown } from "@/components/content-markdown";
 import { readCollection } from "@/lib/content.mjs";
 import { PageIntro } from "@/components/page-intro";
+import { ProjectLab } from "@/components/project-lab";
 import { ProjectMedia } from "@/components/project-media";
 import { demoStatusLabel } from "@/lib/demo-status";
 export const dynamicParams = false;
@@ -80,6 +81,28 @@ export default async function Project({
           )}
         </div>
       )}
+      {project.brief && (
+        <dl className="brief">
+          <div>
+            <dt>Purpose</dt>
+            <dd>{project.brief.purpose}</dd>
+          </div>
+          <div>
+            <dt>How it works</dt>
+            <dd>{project.brief.approach}</dd>
+          </div>
+          <div>
+            <dt>What it achieved</dt>
+            <dd>{project.brief.outcome}</dd>
+          </div>
+        </dl>
+      )}
+      <ProjectLab slug={project.slug} />
+      {project.media.length > 0 && (
+        <div className="prose">
+          <ProjectMedia items={project.media} />
+        </div>
+      )}
       <article className="prose">
         {(project.role || project.stack.length > 0) && (
           <dl className="project-facts">
@@ -97,17 +120,20 @@ export default async function Project({
             )}
           </dl>
         )}
-        {project.capabilities.length > 0 && (
-          <section aria-label="Engineering capabilities">
-            <h2>Engineering focus</h2>
-            <ul>
-              {project.capabilities.map((capability) => (
-                <li key={capability}>{capability}</li>
-              ))}
-            </ul>
-          </section>
-        )}
-        <ContentMarkdown>{project.content}</ContentMarkdown>
+        <details className="project-notes">
+          <summary>Technical notes</summary>
+          {project.capabilities.length > 0 && (
+            <section aria-label="Engineering capabilities">
+              <h2>Engineering focus</h2>
+              <ul>
+                {project.capabilities.map((capability) => (
+                  <li key={capability}>{capability}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+          <ContentMarkdown>{project.content}</ContentMarkdown>
+        </details>
         {project.metrics.length > 0 && (
           <section aria-label="Verified project results">
             <h2>Verified results</h2>
@@ -127,7 +153,6 @@ export default async function Project({
             </dl>
           </section>
         )}
-        <ProjectMedia items={project.media} />
         <p>
           <Link href="/projects">← All projects</Link>
         </p>

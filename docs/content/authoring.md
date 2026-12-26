@@ -37,7 +37,7 @@ These neutral authoring files are `published: false`. Unpublished files are stil
 
 Each structure prompts for overview/context, business problem, individual role, implemented solution/features, actual stack/architecture, challenges, decisions/trade-offs, AI assistance/human review, security, performance/reliability, tests, deployment, verified impact, lessons, media, and availability. Omit irrelevant, unverified, or confidential sections. Never present proposals as shipped software. Use Markdown; raw HTML/MDX is disabled.
 
-Frontmatter `role`, `stack`, and `capabilities` provide compact facts. `featured: true` selects homepage work; maintain three current source-backed features. Optional media/results sections render only when populated and approved/verified. Rebuild after changes.
+Frontmatter `role`, `stack`, and `capabilities` provide compact facts. `featured: true` selects homepage work; maintain three current source-backed features. `brief` holds one short sentence each for `purpose`, `approach` and `outcome`. Optional media/results sections render only when populated and approved/verified. Rebuild after changes.
 
 ## Master checklist coverage
 

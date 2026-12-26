@@ -13,6 +13,19 @@ capabilities:
 repository: >-
   https://github.com/joemar25/Operating-System-CPU-Scheduling-Implementation-in-C
 published: true
+brief:
+  purpose: "Show how an operating system decides which program gets the processor next."
+  approach: "The same jobs run through four classic rules, then each job's wait and finish time is worked out."
+  outcome: "A from-scratch C program that compares all four rules side by side."
+cover:
+  type: diagram
+  approved: true
+  title: "Four schedules compared"
+  description: "The same four jobs under four scheduling rules."
+  src: /projects/cpu-scheduling/overview.svg
+  alt: "Timeline of four numbered jobs under first come, shortest first, priority and Round Robin scheduling."
+  width: 1600
+  height: 1000
 ---
 
 ## Problem and implementation

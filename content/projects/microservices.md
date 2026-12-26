@@ -15,6 +15,22 @@ capabilities:
   - Service decomposition exploration
   - Message-pattern handlers
 featured: false
+brief:
+  purpose: "Learn how one app can be split into small services."
+  approach: "A gateway and a course service live side by side, with a shared contract describing their messages."
+  outcome: "The structure and contract are in place. The two services are not connected yet."
+cover: &cover
+  type: diagram
+  approved: true
+  title: "What is built so far"
+  description: "Two separate services and the contract they are meant to share."
+  src: /projects/microservices/overview.svg
+  alt: "API gateway and course service boxes with a dotted gap marked not connected yet, above a shared course contract."
+  width: 1600
+  height: 1000
+  caption: "Illustration drawn from the source code."
+media:
+  - *cover
 ---
 
 ## Scope

@@ -27,3 +27,13 @@ Twelve repositories were cloned beside this one, joining the three already there
 - Chrome against the production build: Projects and Alis Go at 1280px and 390px; Home, Plain view and Django at 1280px. No missing images, failed requests or sideways overflow.
 - Design-critic pass: covers crop cleanly and the drawn cards still sit well beside them. No blocking findings. Small text inside covers is unreadable at card size; each project page links the full image.
 - Unchecked: the second color theme, real phones, Firefox and Safari.
+
+## Follow-up: purpose, method and result
+
+The owner asked for visuals that show what each project achieved, then asked to keep it light because visitors can read the repository.
+
+- Every project has a three-part `brief`. Images come first; long notes sit in a closed "Technical notes" section.
+- CPU scheduling, sorting and the 8-puzzle have step-through visuals. The other three projects without a screen have drawn covers. `node scripts/draw-project-covers.mjs` redraws all six covers.
+- The schedule and puzzle numbers match the compiled originals. The C scheduler crashed as published because it writes past its process array; it was run from a scratch copy with spare memory. The published source is unchanged.
+- Sorting times are the team's own averages from the project README, not a new benchmark.
+- 79 tests, lint, build, types and production smoke passed. Rendered in Chrome: both themes at 1280px, and 390px views without sideways overflow. Chart colors passed the color-blind separation check on both themes.

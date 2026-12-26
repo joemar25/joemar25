@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+<title id="title">API gateway and course service, not yet connected</title>
+<rect x="0" y="0" width="800" height="500" fill="#241b35" />
+<g font-family="Arial, sans-serif">
+<rect x="48" y="76" width="280" height="118" fill="#332345" rx="12" stroke="#65e0df" stroke-width="3"/>
+<text x="188" y="126" font-size="27" fill="#faf3fa" text-anchor="middle" font-weight="bold">API gateway</text>
+<text x="188" y="162" font-size="21" fill="#c7bbd1" text-anchor="middle">runs on its own</text>
+<rect x="472" y="76" width="280" height="118" fill="#332345" rx="12" stroke="#65e0df" stroke-width="3"/>
+<text x="612" y="126" font-size="27" fill="#faf3fa" text-anchor="middle" font-weight="bold">Course service</text>
+<text x="612" y="162" font-size="21" fill="#c7bbd1" text-anchor="middle">sample replies</text>
+<path d="M340 135h120" stroke="#c7bbd1" stroke-width="5" stroke-dasharray="6 14" stroke-linecap="round"/>
+<text x="400" y="236" font-size="23" fill="#c7bbd1" text-anchor="middle">not connected yet</text>
+<rect x="210" y="296" width="380" height="118" fill="#332345" rx="12" stroke="#8c668c" stroke-width="3"/>
+<text x="400" y="346" font-size="27" fill="#faf3fa" text-anchor="middle" font-weight="bold">Course contract</text>
+<text x="400" y="382" font-size="21" fill="#c7bbd1" text-anchor="middle">shared message format</text>
+<text x="400" y="456" font-size="23" fill="#c7bbd1" text-anchor="middle">create · list · find · update · remove</text>
+</g>
+</svg>

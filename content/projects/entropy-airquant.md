@@ -39,6 +39,10 @@ media:
     width: 1600
     height: 1000
     caption: "Captured from the public demo on December 26, 2026."
+brief:
+  purpose: "Make air-quality sensor readings easy to understand."
+  approach: "Enter a device code to open charts for temperature, humidity, particles and gases."
+  outcome: "A dashboard with device charts and a searchable guide to each pollutant."
 ---
 
 ## Problem and implementation

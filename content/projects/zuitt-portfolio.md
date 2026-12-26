@@ -23,6 +23,10 @@ cover: &cover
   caption: "Captured from the public demo on December 26, 2026. Shown for history."
 media:
   - *cover
+brief:
+  purpose: "Practice building and publishing a first web page."
+  approach: "One hand-written HTML and CSS page, hosted on GitHub Pages."
+  outcome: "An early published portfolio, kept to show where I started."
 ---
 
 ## Overview

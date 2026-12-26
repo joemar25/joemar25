@@ -274,7 +274,8 @@ assert.equal(
   projectCount,
 );
 assert.ok(
-  catalog.includes(`<span>${String(projectCount).padStart(2, "0")}</span>`),
+  /<span>\d{2}<\/span>/.test(catalog),
+  "cards without a cover keep a two-digit number",
 );
 console.log(
   `PASS 3 featured cards, ${projectCount} catalog cards, two-digit numbering`,
@@ -290,10 +291,11 @@ const diagram = await fetch(
 );
 assert.equal(diagram.status, 200);
 assert.match(diagram.headers.get("content-type"), /image\/svg\+xml/);
-const simplePage = await fetch(new URL("/projects/word-to-pdf", origin)).then(
-  (response) => response.text(),
-);
+const simplePage = await fetch(
+  new URL("/projects/cpu-scheduling", origin),
+).then((response) => response.text());
 assert.ok(!simplePage.includes('aria-label="Project demonstrations"'));
+assert.ok(simplePage.includes("See it work") && simplePage.includes("7.5 ms"));
 assert.ok(!simplePage.includes('aria-label="Verified project results"'));
 assert.ok(!homepage.includes("Enterprise Logistics Management Platform"));
 const about = await fetch(new URL("/about", origin)).then((response) =>

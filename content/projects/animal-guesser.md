@@ -21,6 +21,10 @@ cover: &cover
   caption: "Captured from the public demo on December 26, 2026."
 media:
   - *cover
+brief:
+  purpose: "Make spelling and animal facts fun in short rounds."
+  approach: "Each round scrambles an animal's name and gives a picture, a hint and a countdown."
+  outcome: "A playable browser game with scores, a best score and skips."
 ---
 
 ## Overview

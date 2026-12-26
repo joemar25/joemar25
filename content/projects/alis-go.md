@@ -32,6 +32,10 @@ media:
     width: 1600
     height: 1000
     caption: "Captured from the public demo on December 26, 2026. Bids are practice only; nothing is for sale."
+brief:
+  purpose: "Show how a travel site could let visitors collect souvenirs using a crypto wallet."
+  approach: "A Next.js site connects a Phantom wallet on a test network. Listings, timers and bids are sample data."
+  outcome: "A working demo with browsing by region, practice bids and wallet connection."
 ---
 
 ## Overview

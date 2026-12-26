@@ -19,6 +19,10 @@ cover: &cover
   caption: "Captured from the public demo on December 26, 2026. No tracking number was submitted."
 media:
   - *cover
+brief:
+  purpose: "Let customers check a shipment without calling anyone."
+  approach: "Enter a tracking number on a single, simple page."
+  outcome: "A public tracking page that is live today."
 ---
 
 ## Overview

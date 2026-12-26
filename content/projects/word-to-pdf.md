@@ -13,6 +13,22 @@ capabilities:
   - Desktop automation dependencies
 repository: "https://github.com/joemar25/Word-to-PDF-Automation-Using-Python-docx2pdf-"
 published: true
+brief:
+  purpose: "Turn folders full of Word files into PDFs without opening each one."
+  approach: "It walks through every subfolder, recreates it in the output, and asks Microsoft Word to convert each file."
+  outcome: "One script handles the whole folder and keeps its structure."
+cover: &cover
+  type: diagram
+  approved: true
+  title: "Same folders, new format"
+  description: "Every Word file becomes a PDF in a matching folder."
+  src: /projects/word-to-pdf/overview.svg
+  alt: "A folder of Word files on the left and the same folder layout with PDF files on the right."
+  width: 1600
+  height: 1000
+  caption: "Illustration drawn from the source code, with example file names."
+media:
+  - *cover
 ---
 
 ## Problem and implementation

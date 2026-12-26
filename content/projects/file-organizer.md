@@ -14,6 +14,22 @@ capabilities:
   - Automation trade-offs
 repository: "https://github.com/joemar25/File-Organizer"
 published: true
+brief:
+  purpose: "Tidy a messy folder without sorting files by hand."
+  approach: "It looks through every subfolder, groups files by the day they last changed, then moves each group."
+  outcome: "One run turns a mixed folder into folders named by date."
+cover: &cover
+  type: diagram
+  approved: true
+  title: "Before and after"
+  description: "Files from one mixed folder move into folders named by date."
+  src: /projects/file-organizer/overview.svg
+  alt: "Mixed files on the left, with an arrow to two folders named 2023-12-13 and 2023-12-14."
+  width: 1600
+  height: 1000
+  caption: "Illustration drawn from the source code, with example file names."
+media:
+  - *cover
 ---
 
 ## Problem and implementation

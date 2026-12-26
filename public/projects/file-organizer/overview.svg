@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+<title id="title">Mixed files moved into folders named by date</title>
+<rect x="0" y="0" width="800" height="500" fill="#241b35" />
+<g font-family="Arial, sans-serif">
+<rect x="52" y="84" width="196" height="46" fill="#332345" rx="8" stroke="#8c668c" stroke-width="2"/>
+<text x="70" y="115" font-size="22" fill="#faf3fa" >photo.jpg</text>
+<rect x="82" y="178" width="196" height="46" fill="#332345" rx="8" stroke="#8c668c" stroke-width="2"/>
+<text x="100" y="209" font-size="22" fill="#faf3fa" >notes.txt</text>
+<rect x="52" y="272" width="196" height="46" fill="#332345" rx="8" stroke="#8c668c" stroke-width="2"/>
+<text x="70" y="303" font-size="22" fill="#faf3fa" >report.docx</text>
+<rect x="82" y="366" width="196" height="46" fill="#332345" rx="8" stroke="#8c668c" stroke-width="2"/>
+<text x="100" y="397" font-size="22" fill="#faf3fa" >song.mp3</text>
+<path d="M312 250H410m-16-12 16 12-16 12" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="361" y="218" font-size="24" fill="#c7bbd1" text-anchor="middle">by date</text>
+<path d="M444 60q0-12 12-12h70l16 18h194q12 0 12 12v160q0 12-12 12h-280q-12 0-12-12z" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="462" y="98" font-size="24" fill="#cdf8f5" font-weight="bold">2023-12-13</text>
+<rect x="464" y="112" width="196" height="46" fill="#332345" rx="8" stroke="#8c668c" stroke-width="2"/>
+<text x="482" y="143" font-size="22" fill="#faf3fa" >photo.jpg</text>
+<rect x="464" y="170" width="196" height="46" fill="#332345" rx="8" stroke="#8c668c" stroke-width="2"/>
+<text x="482" y="201" font-size="22" fill="#faf3fa" >report.docx</text>
+<path d="M444 274q0-12 12-12h70l16 18h194q12 0 12 12v160q0 12-12 12h-280q-12 0-12-12z" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="462" y="312" font-size="24" fill="#cdf8f5" font-weight="bold">2023-12-14</text>
+<rect x="464" y="326" width="196" height="46" fill="#332345" rx="8" stroke="#8c668c" stroke-width="2"/>
+<text x="482" y="357" font-size="22" fill="#faf3fa" >notes.txt</text>
+<rect x="464" y="384" width="196" height="46" fill="#332345" rx="8" stroke="#8c668c" stroke-width="2"/>
+<text x="482" y="415" font-size="22" fill="#faf3fa" >song.mp3</text>
+</g>
+</svg>

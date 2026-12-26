@@ -19,6 +19,10 @@ cover: &cover
   caption: "Captured from the public demo on December 26, 2026. Cropped to the post list."
 media:
   - *cover
+brief:
+  purpose: "Keep a daily record of two students' on-the-job training."
+  approach: "Each author has a page of dated entries with photos."
+  outcome: "A published journal of the training, built together with a classmate."
 ---
 
 ## Overview

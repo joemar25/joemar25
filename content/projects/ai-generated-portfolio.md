@@ -21,6 +21,10 @@ cover: &cover
   caption: "Captured from the public demo on December 26, 2026. Some of its externally hosted images no longer load."
 media:
   - *cover
+brief:
+  purpose: "See how far an AI website builder could take a personal portfolio."
+  approach: "CodeDesign.ai generated the page layout and sample content."
+  outcome: "A published prototype that helped shape what this portfolio should do differently."
 ---
 
 ## Overview

@@ -30,6 +30,10 @@ media:
     width: 1600
     height: 1000
     caption: "Captured from the public demo on December 26, 2026."
+brief:
+  purpose: "Build a game where the computer can truly play back."
+  approach: "Two friends can share a board, or one player can face a computer opponent."
+  outcome: "A finished browser game, later rebuilt for this website."
 ---
 
 ## Overview

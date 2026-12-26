@@ -12,6 +12,19 @@ capabilities:
   - Path reconstruction
 repository: "https://github.com/joemar25/8-Puzzle"
 published: true
+brief:
+  purpose: "Find out how much a good hint helps a computer solve a sliding puzzle."
+  approach: "A* tries the most promising board first. Iterative deepening tries every path, a little deeper each round."
+  outcome: "Both find the same 12-move answer on the hard board. A* explores 22 boards; the other explores 9,638."
+cover:
+  type: diagram
+  approved: true
+  title: "Hard board, solved"
+  description: "The hard starting board and its solution."
+  src: /projects/eight-puzzle/overview.svg
+  alt: "Two sliding-puzzle boards joined by an arrow labeled 12 moves, A* search."
+  width: 1600
+  height: 1000
 ---
 
 ## Problem and implementation

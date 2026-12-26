@@ -29,6 +29,10 @@ cover: &cover
   caption: "Captured on December 26, 2026 from a local run of the public repository. The hosted copy was returning an error."
 media:
   - *cover
+brief:
+  purpose: "Skip the repeated setup when starting a new Django website."
+  approach: "Shared page layouts come with a settings panel for font, contrast, text size and theme."
+  outcome: "A reusable starter with display settings already built in."
 ---
 
 ## Scope and implementation

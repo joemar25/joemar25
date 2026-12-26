@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+<title id="title">Merge sort turning mixed bars into sorted bars</title>
+<rect x="0" y="0" width="800" height="500" fill="#241b35" />
+<g font-family="Arial, sans-serif">
+<rect x="48" y="201" width="16" height="189" fill="#c7bbd1" rx="3"/>
+<rect x="68" y="309" width="16" height="81" fill="#c7bbd1" rx="3"/>
+<rect x="88" y="147" width="16" height="243" fill="#c7bbd1" rx="3"/>
+<rect x="108" y="363" width="16" height="27" fill="#c7bbd1" rx="3"/>
+<rect x="128" y="228" width="16" height="162" fill="#c7bbd1" rx="3"/>
+<rect x="148" y="120" width="16" height="270" fill="#c7bbd1" rx="3"/>
+<rect x="168" y="336" width="16" height="54" fill="#c7bbd1" rx="3"/>
+<rect x="188" y="174" width="16" height="216" fill="#c7bbd1" rx="3"/>
+<rect x="208" y="282" width="16" height="108" fill="#c7bbd1" rx="3"/>
+<rect x="228" y="255" width="16" height="135" fill="#c7bbd1" rx="3"/>
+<text x="146" y="436" font-size="24" fill="#faf3fa" text-anchor="middle">Mixed</text>
+<path d="M256 250H288m-16-12 16 12-16 12" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="363" width="16" height="27" fill="#c7bbd1" rx="3"/>
+<rect x="320" y="336" width="16" height="54" fill="#c7bbd1" rx="3"/>
+<rect x="340" y="309" width="16" height="81" fill="#c7bbd1" rx="3"/>
+<rect x="360" y="282" width="16" height="108" fill="#c7bbd1" rx="3"/>
+<rect x="380" y="255" width="16" height="135" fill="#c7bbd1" rx="3"/>
+<rect x="400" y="228" width="16" height="162" fill="#8c668c" rx="3"/>
+<rect x="420" y="201" width="16" height="189" fill="#8c668c" rx="3"/>
+<rect x="440" y="174" width="16" height="216" fill="#8c668c" rx="3"/>
+<rect x="460" y="147" width="16" height="243" fill="#8c668c" rx="3"/>
+<rect x="480" y="120" width="16" height="270" fill="#8c668c" rx="3"/>
+<text x="398" y="436" font-size="24" fill="#faf3fa" text-anchor="middle">Two sorted halves</text>
+<path d="M508 250H540m-16-12 16 12-16 12" fill="none" stroke="#65e0df" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="363" width="16" height="27" fill="#65e0df" rx="3"/>
+<rect x="572" y="336" width="16" height="54" fill="#65e0df" rx="3"/>
+<rect x="592" y="309" width="16" height="81" fill="#65e0df" rx="3"/>
+<rect x="612" y="282" width="16" height="108" fill="#65e0df" rx="3"/>
+<rect x="632" y="255" width="16" height="135" fill="#65e0df" rx="3"/>
+<rect x="652" y="228" width="16" height="162" fill="#65e0df" rx="3"/>
+<rect x="672" y="201" width="16" height="189" fill="#65e0df" rx="3"/>
+<rect x="692" y="174" width="16" height="216" fill="#65e0df" rx="3"/>
+<rect x="712" y="147" width="16" height="243" fill="#65e0df" rx="3"/>
+<rect x="732" y="120" width="16" height="270" fill="#65e0df" rx="3"/>
+<text x="650" y="436" font-size="24" fill="#faf3fa" text-anchor="middle">Sorted</text>
+</g>
+</svg>
