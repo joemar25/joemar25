@@ -15,7 +15,6 @@
 | Project | Focus | Explore |
 | --- | --- | --- |
 | **GitHub Followers Checker** | A Next.js application for exploring GitHub follower relationships. | [Demo](https://github-followers-checker.vercel.app/) · [Source](https://github.com/joemar25/github-followers-checker) |
-| **Track and Trace** | A public shipment-tracking entry point for a logistics service. | [Demo](https://fsi-track-and-trace.vercel.app/) |
 | **Entropy AirQuant** | An exploration of IoT sensor data and air-quality visualization. | [Demo](https://entropy-airquant.vercel.app/) · [Source](https://github.com/joemar25/Entropy) |
 | **AI-Generated Portfolio** | An earlier portfolio layout experiment created with CodeDesign.ai. | [Demo](https://joemar-j-cardio-portfoliovnyr8ov9ho.codedesign.app/) |
 | **OJT Blog Website** | A collaborative blog project from my on-the-job training. | [Demo](https://adrian-joemar-ojt-blogs.onrender.com/) |

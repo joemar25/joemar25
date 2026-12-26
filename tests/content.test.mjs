@@ -107,12 +107,12 @@ test("demo links reject unsafe URLs and incomplete availability evidence", () =>
   );
 });
 
-test("README and portfolio preserve the same nine demo destinations", () => {
+test("README and portfolio preserve the same eight demo destinations", () => {
   const readme = fs.readFileSync("README.md", "utf8");
   const demos = [...readme.matchAll(/\[Demo\]\((https:\/\/[^)]+)\)/g)].map(
     (match) => match[1],
   );
-  assert.equal(demos.length, 9);
+  assert.equal(demos.length, 8);
   assert.deepEqual(
     readCollection("projects")
       .filter((p) => p.demo)

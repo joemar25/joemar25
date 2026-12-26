@@ -10,15 +10,15 @@ Inspected dirty working tree and recent commits (latest local `eda667b`), preser
 - Published project cards show their actual technology stacks to improve scanning. No invented ratings, impact metrics, screenshots, employers, credentials or dates.
 - Capability grids use existing theme tokens, semantic lists/headings, bounded columns and a one-column mobile layout. Card content handles long words and keyboard focus.
 - Removed global text-selection blocking so visitors can select project/career text. Added touch manipulation behavior for links/buttons; retained pinch zoom.
-- Syncker and the C# desktop app have separately expanded source-reviewed drafts. The mobile draft records reviewed scope and an unresolved naming discrepancy. All remain unpublished pending disclosure/contribution acceptance.
+- The sync app and the C# desktop app have separately expanded source-reviewed drafts. The mobile draft records reviewed scope and an unresolved naming discrepancy. All remain unpublished pending disclosure/contribution acceptance.
 
 ## Repository evidence and limits
 
 Read-only GitHub CLI requests verified the two explicitly linked desktop repositories and the specific mobile repository already linked in project source material. No repositories cloned, files exported, account settings changed, messages sent or external applications modified. Kept private source excerpts, revision identifiers, schema/connection details and operational values out of public assets and documentation.
 
-Selected desktop review established Rust/Tauri and MySQL synchronization, conflict detection/review, directional progress and deferred retries; C#/.NET/WPF, persistent upload queue, hash/size verification and interrupted-upload recovery. These are source observations, not passing runtime/integration-test or production claims. Syncker reconciles both directions within a cycle; do not imply atomic cross-database writes or real-time latency from the owner's “simultaneous” description. Loop-prevention guarantees remain unverified.
+Selected desktop review established Rust/Tauri and MySQL synchronization, conflict detection/review, directional progress and deferred retries; C#/.NET/WPF, persistent upload queue, hash/size verification and interrupted-upload recovery. These are source observations, not passing runtime/integration-test or production claims. The sync app reconciles both directions within a cycle; do not imply atomic cross-database writes or real-time latency from the owner's “simultaneous” description. Loop-prevention guarantees remain unverified.
 
-Selected mobile manifest/coordination code establishes Flutter/Dart, SQLite dependencies, queued delivery sync state and connectivity/lifecycle triggers. The owner-provided GDTMS title differs from source package branding; confirmation remains necessary. Public visibility alone does not authorize professional publication.
+Selected mobile manifest/coordination code establishes Flutter/Dart, SQLite dependencies, queued delivery sync state and connectivity/lifecycle triggers. The owner-provided title differs from source package branding; confirmation remains necessary. Public visibility alone does not authorize professional publication.
 
 Account-wide repository enumeration was rejected by automatic approval review because it could expose unrelated private repository metadata. No enumeration or workaround performed. Continued with individually identified repositories only; requested exact links or explicit lookup approval for remaining source review. Separately requested confirmation that company names/high-level descriptions are cleared for publication. No answer received at the time of this record; do not interpret elapsed time as approval.
 

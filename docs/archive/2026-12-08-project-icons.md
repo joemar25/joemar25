@@ -9,7 +9,7 @@ User scope: scan README projects, repair broken presentation/icons, and apply th
 - Added validated HTTPS demo URLs, dated availability evidence, and demo links on detail pages. Unknown/unverified availability cannot silently become a working-demo claim. Source links appear only when supplied and publicly confirmed; no source repository was guessed for projects with ambiguous provenance.
 - Removed 12 failing icon-generator URLs, duplicate Django, incorrect alt labels, the misspelled Phantom name, and unsupported AI-feature claims. Replaced technology/design marks with 30 checked-in Devicon SVGs and the upstream license; REST, Prettier, and FlutterFlow use text. Shared website skill icons use the same local assets.
 - Retained GitHub Analytics with the working Stats and Contribution Streak cards, linked to the owner's GitHub profile/repositories. Both image endpoints returned 200 with SVG content in the URL audit; the owner supplied a screenshot showing both cards. Restored these two after owner feedback corrected the initial over-broad removal. Removed the failing Top Languages, trophy, and activity-graph images; kept native GitHub activity links and the working SQL introduction. The old CodeDesign portfolio remains a design prototype, with its template content explicitly distinguished from career evidence.
-- Track and Trace includes only the already-public landing interface. No company source, private architecture, customer data, individual contribution claim, or operational result was added. PORT-001 remains open.
+- The shipment tracking page includes only the already-public landing interface. No company source, private architecture, customer data, individual contribution claim, or operational result was added. PORT-001 remains open.
 
 ## Public URL observations — 2026-12-08
 
@@ -18,7 +18,7 @@ Used `node C:/Windows/Temp/portfolio-audit.cjs`, a temporary read-only fetch aud
 | Demo | HTTP observation | Scope |
 | --- | --- | --- |
 | [GitHub Followers Checker](https://github-followers-checker.vercel.app/) | 200, Followers Checker | Sign-in entry page; no OAuth exercised |
-| [Track and Trace](https://fsi-track-and-trace.vercel.app/) | 200, FSI Track & Trace | Tracking form; no tracking number submitted |
+| Shipment tracking page | 200 | Tracking form; no tracking number submitted |
 | [Entropy](https://entropy-airquant.vercel.app/) | 200, NAC - Entropy | Entry page; no sensor/dashboard verification |
 | [AI-generated portfolio](https://joemar-j-cardio-portfoliovnyr8ov9ho.codedesign.app/) | 200, portfolio page | Template claims observed and excluded |
 | [OJT Blog](https://adrian-joemar-ojt-blogs.onrender.com/) | Initial 30-second timeout; retry 200, AJ-Joemar Blog | Page availability only |

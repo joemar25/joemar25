@@ -46,14 +46,7 @@ I found the following relevant repositories on the first page of your repository
 
 | Repository                 | Language   | Visibility | Portfolio priority |
 | -------------------------- | ---------- | ---------- | ------------------ |
-| `gdtms-v2-web`             | PHP        | Private    | Very high          |
-| `gdtms-v2-app`             | Dart       | Public     | Very high          |
-| `itms-desktop-app`         | C#         | Private    | High               |
-| `itms-dms`                 | Rust       | Private    | High               |
-| `itms-hub-assign`          | TypeScript | Private    | High               |
-| `fsi-track-and-trace`      | TypeScript | Private    | High               |
 | `Q-MICROSERVICES`          | TypeScript | Public     | High               |
-| `fsi-syncker`              | C#         | Private    | High               |
 | `entropy-fullstack`        | TypeScript | Public     | High               |
 | `github-followers-checker` | TypeScript | Public     | Medium             |
 | `duchess-ecommerce`        | TypeScript | Private    | Medium             |
@@ -74,7 +67,7 @@ I would divide your portfolio into professional case studies, public demonstrati
 
 **A. Professional engineering case studies**
 
-Enterprise Logistics Management System — GDTMS v2
+Enterprise Logistics Management System
 
 Offline-First Courier Mobile Application
 
@@ -465,7 +458,6 @@ GitHub lets you feature up to six repositories. I would eventually use these slo
 | 1    | `portfolio`                                                                                             | Main professional website                            |
 | 2    | `engineering-labs`                                                                                      | Practical engineering demonstrations                 |
 | 3    | [Q-MICROSERVICES](https://github.com/joemar25/Q-MICROSERVICES?utm_source=chatgpt.com)                   | Architecture and TypeScript                          |
-| 4    | [gdtms-v2-app](https://github.com/joemar25/gdtms-v2-app?utm_source=chatgpt.com)                         | Mobile application, subject to company authorization |
 | 5    | [entropy-fullstack](https://github.com/joemar25/entropy-fullstack?utm_source=chatgpt.com)               | Full-stack development                               |
 | 6    | [github-followers-checker](https://github.com/joemar25/github-followers-checker?utm_source=chatgpt.com) | Personal product development                         |
 

@@ -10,7 +10,7 @@ On 2026-12-26 the owner asked to show four company applications as aliased case 
 
 `lib/toolbox.mjs` is the authoritative technology catalog. The homepage/illustration use nine featured skills; About uses all groups. `npm run profile:sync` updates the marked README section; `npm run profile:check` detects drift locally and in CI. Tool presence is not a proficiency rating. A project's `stack` must reflect inspected source or confirmed implementation.
 
-Classify personal, professional, academic, research, open-source, and proof-of-concept projects accurately. Public visibility and a non-fork flag do not prove sole authorship. Attribute team work; omit individual responsibilities until established. Professional case studies require `classification: Professional` and `disclosureApproved: true` after actual disclosure review. This editorial flag records review; it cannot grant employer permission. The existing Track and Trace overview remains limited to the already-public interface, without contribution or internal implementation claims.
+Classify personal, professional, academic, research, open-source, and proof-of-concept projects accurately. Public visibility and a non-fork flag do not prove sole authorship. Attribute team work; omit individual responsibilities until established. Professional case studies require `classification: Professional` and `disclosureApproved: true` after actual disclosure review. This editorial flag records review; it cannot grant employer permission. Do not add projects whose links or screenshots show the company name.
 
 ## Case-study structures
 
@@ -19,7 +19,7 @@ These neutral authoring files are `published: false`. Unpublished files are stil
 | Requested study                                  | Authoring structure                                         | Acceptance owner                        |
 | ------------------------------------------------ | ----------------------------------------------------------- | --------------------------------------- |
 | Hybrid Cloud and Database Synchronization        | [Draft](../../content/projects/hybrid-cloud-sync.md)        | PORT-007; PORT-001                      |
-| Hub assignment tool                              | [Draft](../../content/projects/itms-hub-assign.md)          | PORT-011; PORT-001                      |
+| Hub assignment tool                              | [Draft](../../content/projects/hub-assignment.md)           | PORT-011; PORT-001                      |
 | AI-Powered Proof of Delivery Annotation          | [Draft](../../content/projects/pod-annotation.md)           | PORT-011; PORT-001                      |
 | Financial Transaction and Payment Management     | [Draft](../../content/projects/financial-workflows.md)      | PORT-011; PORT-001                      |
 | Shipment Tracking and External API Integration   | [Draft](../../content/projects/shipment-api-integration.md) | PORT-011; PORT-001                      |
@@ -39,21 +39,19 @@ Frontmatter `role`, `stack`, and `capabilities` provide compact facts. `featured
 
 All 17 requested projects map below. Public overviews are not complete case studies; preserve existing review evidence instead of resetting it to an unsupported `0/17` counter. The scopes below are owner descriptions to verify, except where published overviews already cite inspected source.
 
-| Requested project                       | Existing content and scope to verify                                                                                                | Task         |
-| --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| Hub assignment tool                     | `itms-hub-assign`: assignment management and operational workflows                                                                  | PORT-011     |
-| Track and Trace                         | `track-and-trace` public interface; `shipment-api-integration` draft; internal integration and contribution unverified              | PORT-008/011 |
-| Hotel and Resort Booking System         | `hotel-resort-booking`: reservations, availability, payments and production maintenance                                             | PORT-011     |
-| Quanby Operational Dashboards           | `operational-dashboards`: visualization, REST APIs and database engineering                                                         | PORT-011     |
-| Quanby Geotagging Application           | `offline-geotagging`: offline collection, geolocation and synchronization                                                           | PORT-011     |
-| AWS and On-Premise Infrastructure       | `hybrid-cloud-sync`: hybrid deployment and continuity                                                                               | PORT-007     |
-| AWS Cross-Account Migration             | `aws-migration-recovery`: RDS snapshots, S3 backups and decommissioning                                                             | PORT-011     |
-| English-to-ASL Translation System       | `english-asl-research`: transformers, neural translation and 3D avatar animation                                                    | PORT-012     |
-| AI-Powered Proof of Delivery Annotation | `pod-annotation`: document/image extraction proof of concept                                                                        | PORT-011     |
-| University Syllabus Management System   | `syllabus-management`: academic processes and reporting                                                                             | PORT-012     |
-| Q-MICROSERVICES                         | [Source-reviewed overview](../../content/projects/microservices.md): NestJS scaffold; runtime/transport incomplete                  | PORT-008     |
-| GitHub Followers Checker                | [Source-reviewed overview](../../content/projects/github-followers-checker.md); broader runtime/attribution acceptance remains open | PORT-008     |
-| Entropy AirQuant                        | [Source-reviewed overview](../../content/projects/entropy-airquant.md); broader runtime/attribution acceptance remains open         | PORT-008/012 |
+| Requested project                       | Existing content and scope to verify                                                                                                | Task                                                                                    |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Hub assignment tool                     | Hotel and Resort Booking System                                                                                                     | `hotel-resort-booking`: reservations, availability, payments and production maintenance | PORT-011 |
+| Quanby Operational Dashboards           | `operational-dashboards`: visualization, REST APIs and database engineering                                                         | PORT-011                                                                                |
+| Quanby Geotagging Application           | `offline-geotagging`: offline collection, geolocation and synchronization                                                           | PORT-011                                                                                |
+| AWS and On-Premise Infrastructure       | `hybrid-cloud-sync`: hybrid deployment and continuity                                                                               | PORT-007                                                                                |
+| AWS Cross-Account Migration             | `aws-migration-recovery`: RDS snapshots, S3 backups and decommissioning                                                             | PORT-011                                                                                |
+| English-to-ASL Translation System       | `english-asl-research`: transformers, neural translation and 3D avatar animation                                                    | PORT-012                                                                                |
+| AI-Powered Proof of Delivery Annotation | `pod-annotation`: document/image extraction proof of concept                                                                        | PORT-011                                                                                |
+| University Syllabus Management System   | `syllabus-management`: academic processes and reporting                                                                             | PORT-012                                                                                |
+| Q-MICROSERVICES                         | [Source-reviewed overview](../../content/projects/microservices.md): NestJS scaffold; runtime/transport incomplete                  | PORT-008                                                                                |
+| GitHub Followers Checker                | [Source-reviewed overview](../../content/projects/github-followers-checker.md); broader runtime/attribution acceptance remains open | PORT-008                                                                                |
+| Entropy AirQuant                        | [Source-reviewed overview](../../content/projects/entropy-airquant.md); broader runtime/attribution acceptance remains open         | PORT-008/012                                                                            |
 
 All professional entries also depend on PORT-001. Separate systems need separate architecture, features, tests, media, and impact evidence. Never infer conflict resolution, retries, loop prevention, or recovery from “bidirectional synchronization.” Keep private repository review notes and sensitive evidence outside this repository.
 

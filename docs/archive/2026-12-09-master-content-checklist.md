@@ -10,7 +10,7 @@ Already present: three source-backed homepage features, 17 published overviews, 
 
 Updated homepage/shared identity, About and GitHub profile introduction to cover enterprise systems, desktop/mobile applications and synchronization. Added context engineering and refactoring to the existing AI workflow description. No routes, navigation, CSS, dependencies or architecture changed.
 
-Separated ITMS DMS (Syncker) from ITMS Desktop App; added Hub Assign and POD extraction POC drafts. Syncker's simultaneous bidirectional synchronization and Rust stack are owner-described, not independently verified. Retry, conflict, loop prevention, recovery, security and performance remain explicit evidence requests. All new/revised professional drafts remain unpublished, without disclosure approval, private implementation details, media or metrics.
+Separated the company sync app from the company desktop app; added Hub Assign and POD extraction POC drafts. The sync app's simultaneous bidirectional synchronization and Rust stack are owner-described, not independently verified. Retry, conflict, loop prevention, recovery, security and performance remain explicit evidence requests. All new/revised professional drafts remain unpublished, without disclosure approval, private implementation details, media or metrics.
 
 Mapped all 17 requested projects to existing content/task IDs and retained source-reviewed public overview limitations. Recorded the owner's editorial order and all requested capability/AI evidence targets. Latest international availability/relocation content requirement supersedes the prior omission; actual wording and work authorization remain unconfirmed.
 
@@ -34,4 +34,4 @@ Browser runtime selected Chrome, but subsequent attachment failed with “Browse
 
 PORT-001 needs approved professional material and private source/history review before professional publication. PORT-004/009 need actual role, career/education/credential evidence, availability wording and approved résumé/live delivery acceptance. PORT-011 needs source-backed implementation, individual contribution, tests, approved demonstrations and impact. No fabricated measurements or completion counters.
 
-Next task: PORT-001 approved evidence; editorial authoring then follows PORT-005, Syncker and C# desktop under PORT-011, and PORT-006. Independent public project verification can continue under PORT-008.
+Next task: PORT-001 approved evidence; editorial authoring then follows PORT-005, sync app and C# desktop under PORT-011, and PORT-006. Independent public project verification can continue under PORT-008.

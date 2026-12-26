@@ -1,5 +1,5 @@
 ---
-title: ITMS Hub Assign
+title: Hub assignment
 summary: Unpublished case-study structure; evidence and contribution details required.
 category: Case study
 classification: Professional
