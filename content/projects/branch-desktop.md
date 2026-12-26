@@ -35,6 +35,15 @@ media:
   - *cover
   - type: diagram
     approved: true
+    title: "Under the hood: three jobs, step by step"
+    description: "Each job saves safely first, then proves the result."
+    src: /projects/company-work/branch-desktop-detail.svg
+    alt: "Three rows showing the steps of courier assignment, batch uploading and validation, then the protections they share."
+    width: 1600
+    height: 1100
+    caption: "Simplified from the real design. Company, client and system details are left out."
+  - type: diagram
+    approved: true
     title: "How the four systems fit together"
     description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
@@ -50,6 +59,7 @@ Built for a logistics company and shared in general terms. Names, client informa
 
 ## Engineering highlights
 
+- More than 250 automated tests, including restart and retry cases.
 - Courier assignment: scan or search accounts, with the rate and operator recorded at save.
 - Batch uploading: images are saved on the computer, sent with automatic retry, then compared with the original.
 - Validation: staff check images against records and flag problems for review.

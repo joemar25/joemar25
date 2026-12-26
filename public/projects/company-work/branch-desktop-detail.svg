@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 800 550" role="img" aria-labelledby="title">
+<title id="title">Three jobs, step by step</title>
+<rect width="800" height="550" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="40" font-size="17" fill="#65e0df" text-anchor="start" font-weight="bold">Courier assignment</text>
+<rect x="32" y="52" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="112.75" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Check access</text>
+<text x="112.75" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">role is read</text>
+<text x="112.75" y="121" font-size="14" fill="#c7bbd1" text-anchor="middle">again</text>
+<path d="M198.5 94h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="223.5" y="52" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="304.25" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Scan accounts</text>
+<text x="304.25" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">pick courier</text>
+<text x="304.25" y="121" font-size="14" fill="#c7bbd1" text-anchor="middle">and area</text>
+<path d="M390 94h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="415" y="52" width="161.5" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="495.75" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Save together</text>
+<text x="495.75" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">accounts, rates</text>
+<text x="495.75" y="121" font-size="14" fill="#c7bbd1" text-anchor="middle">and operator</text>
+<path d="M581.5 94h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="606.5" y="52" width="161.5" height="84" rx="10" fill="#332345" stroke="#f6a1d5" stroke-width="2.5"/>
+<text x="687.25" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Get receipt</text>
+<text x="687.25" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">main system accepts</text>
+<text x="687.25" y="121" font-size="14" fill="#c7bbd1" text-anchor="middle">or asks for review</text>
+<text x="32" y="170" font-size="17" fill="#65e0df" text-anchor="start" font-weight="bold">Batch uploading</text>
+<rect x="32" y="182" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="112.75" y="211" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Copy locally</text>
+<text x="112.75" y="233" font-size="14" fill="#c7bbd1" text-anchor="middle">fingerprint of</text>
+<text x="112.75" y="251" font-size="14" fill="#c7bbd1" text-anchor="middle">each image</text>
+<path d="M198.5 224h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="223.5" y="182" width="161.5" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="304.25" y="211" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Write journal</text>
+<text x="304.25" y="233" font-size="14" fill="#c7bbd1" text-anchor="middle">survives a</text>
+<text x="304.25" y="251" font-size="14" fill="#c7bbd1" text-anchor="middle">restart</text>
+<path d="M390 224h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="415" y="182" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="495.75" y="211" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Send</text>
+<text x="495.75" y="233" font-size="14" fill="#c7bbd1" text-anchor="middle">retry waits up</text>
+<text x="495.75" y="251" font-size="14" fill="#c7bbd1" text-anchor="middle">to 5 minutes</text>
+<path d="M581.5 224h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="606.5" y="182" width="161.5" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="687.25" y="211" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Compare</text>
+<text x="687.25" y="233" font-size="14" fill="#c7bbd1" text-anchor="middle">delivered file</text>
+<text x="687.25" y="251" font-size="14" fill="#c7bbd1" text-anchor="middle">must match</text>
+<text x="32" y="300" font-size="17" fill="#65e0df" text-anchor="start" font-weight="bold">Validation</text>
+<rect x="32" y="312" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="112.75" y="341" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Hold a folder</text>
+<text x="112.75" y="363" font-size="14" fill="#c7bbd1" text-anchor="middle">one person</text>
+<text x="112.75" y="381" font-size="14" fill="#c7bbd1" text-anchor="middle">at a time</text>
+<path d="M198.5 354h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="223.5" y="312" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="304.25" y="341" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Match record</text>
+<text x="304.25" y="363" font-size="14" fill="#c7bbd1" text-anchor="middle">image against</text>
+<text x="304.25" y="381" font-size="14" fill="#c7bbd1" text-anchor="middle">account</text>
+<path d="M390 354h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="415" y="312" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="495.75" y="341" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Save or flag</text>
+<text x="495.75" y="363" font-size="14" fill="#c7bbd1" text-anchor="middle">progress is</text>
+<text x="495.75" y="381" font-size="14" fill="#c7bbd1" text-anchor="middle">kept</text>
+<path d="M581.5 354h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="606.5" y="312" width="161.5" height="84" rx="10" fill="#332345" stroke="#f6a1d5" stroke-width="2.5"/>
+<text x="687.25" y="341" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Admin review</text>
+<text x="687.25" y="363" font-size="14" fill="#c7bbd1" text-anchor="middle">flags are</text>
+<text x="687.25" y="381" font-size="14" fill="#c7bbd1" text-anchor="middle">settled</text>
+<text x="32" y="430" font-size="17" fill="#f6a1d5" text-anchor="start" font-weight="bold">Shared protection</text>
+<rect x="32" y="442" width="236" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="150" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">No internet</text>
+<text x="150" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">runs on the</text>
+<text x="150" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">branch network</text>
+<rect x="282" y="442" width="236" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="400" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Two operators</text>
+<text x="400" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">saves are</text>
+<text x="400" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">queued in order</text>
+<rect x="532" y="442" width="236" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="650" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Account change</text>
+<text x="650" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">work never mixes</text>
+<text x="650" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">between users</text>
+</g>
+</svg>

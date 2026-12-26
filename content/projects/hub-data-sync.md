@@ -35,6 +35,15 @@ media:
   - *cover
   - type: diagram
     approved: true
+    title: "Under the hood: what happens in one sync"
+    description: "Every table is approved, compared, copied and checkpointed."
+    src: /projects/company-work/hub-data-sync-detail.svg
+    alt: "Four rows: approving a table, copying it from a checkpoint, deciding which change wins, and recovering from problems."
+    width: 1600
+    height: 1100
+    caption: "Simplified from the real design. Company, client and system details are left out."
+  - type: diagram
+    approved: true
     title: "How the four systems fit together"
     description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
@@ -50,6 +59,7 @@ Built for a logistics company and shared in general terms. Names, client informa
 
 ## Engineering highlights
 
+- More than 350 automated tests, including conflict and recovery cases.
 - Tables sync only after a person approves each one and its direction.
 - Copies in small batches and continues from a saved checkpoint.
 - Writing back to the cloud is off by default.

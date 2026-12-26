@@ -35,6 +35,15 @@ media:
   - *cover
   - type: diagram
     approved: true
+    title: "Under the hood: how an update survives a lost signal"
+    description: "Saved first, sent once, and closed only with proof from the server."
+    src: /projects/company-work/courier-mobile-detail.svg
+    alt: "Three rows: capturing a delivery offline, sending it safely, and what happens when something goes wrong."
+    width: 1600
+    height: 1100
+    caption: "Simplified from the real design. Company, client and system details are left out."
+  - type: diagram
+    approved: true
     title: "How the four systems fit together"
     description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
@@ -50,6 +59,7 @@ Built for a logistics company and shared in general terms. Names, client informa
 
 ## Engineering highlights
 
+- More than 600 automated tests, including offline and large-data cases.
 - Local database with a queue for updates that have not been sent.
 - Waiting updates send again when the phone reconnects.
 - Barcode scanning, compressed photos, signatures and delivery location.

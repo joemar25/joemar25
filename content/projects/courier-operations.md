@@ -37,6 +37,15 @@ media:
   - *cover
   - type: diagram
     approved: true
+    title: "Under the hood: many teams, one set of rules"
+    description: "Access checks, record locks and approvals protect every number."
+    src: /projects/company-work/courier-operations-detail.svg
+    alt: "Four layers: the people using the system, the main modules, the rules that protect the data, and the work done in the background."
+    width: 1600
+    height: 1100
+    caption: "Simplified from the real design. Company, client and system details are left out."
+  - type: diagram
+    approved: true
     title: "How the four systems fit together"
     description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
@@ -52,9 +61,9 @@ Built for a logistics company and shared in general terms. Names, client informa
 
 ## Engineering highlights
 
+- 43 modules and more than 1,000 automated test files.
 - Role-based access to pages and actions.
 - Barcode-friendly screens made for fast, repeated scanning.
 - If the connection drops mid-session, assignment scans wait in the browser and sync later.
 - Pay rates lock at dispatch. Later rate changes do not affect them, and approved exceptions are logged.
 - Reports, exports and payouts are built to agree with each other.
-- Large automated test suite covering server and screens.

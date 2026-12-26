@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 800 550" role="img" aria-labelledby="title">
+<title id="title">What happens in one sync</title>
+<rect width="800" height="550" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="40" font-size="17" fill="#65e0df" text-anchor="start" font-weight="bold">1. A new table is found</text>
+<rect x="32" y="52" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="112.75" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Read structure</text>
+<text x="112.75" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">columns, keys</text>
+<text x="112.75" y="121" font-size="14" fill="#c7bbd1" text-anchor="middle">and indexes</text>
+<path d="M198.5 94h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="223.5" y="52" width="161.5" height="84" rx="10" fill="#332345" stroke="#f6a1d5" stroke-width="2.5"/>
+<text x="304.25" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Flag sensitive</text>
+<text x="304.25" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">columns need</text>
+<text x="304.25" y="121" font-size="14" fill="#c7bbd1" text-anchor="middle">a clear yes</text>
+<path d="M390 94h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="415" y="52" width="161.5" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="495.75" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Person approves</text>
+<text x="495.75" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">and picks the</text>
+<text x="495.75" y="121" font-size="14" fill="#c7bbd1" text-anchor="middle">direction</text>
+<path d="M581.5 94h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="606.5" y="52" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="687.25" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Create table</text>
+<text x="687.25" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">built to match</text>
+<text x="687.25" y="121" font-size="14" fill="#c7bbd1" text-anchor="middle">the source</text>
+<text x="32" y="170" font-size="17" fill="#65e0df" text-anchor="start" font-weight="bold">2. Each sync cycle</text>
+<rect x="32" y="182" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="112.75" y="211" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Load checkpoint</text>
+<text x="112.75" y="233" font-size="14" fill="#c7bbd1" text-anchor="middle">one per table</text>
+<text x="112.75" y="251" font-size="14" fill="#c7bbd1" text-anchor="middle">and direction</text>
+<path d="M198.5 224h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="223.5" y="182" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="304.25" y="211" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Read a page</text>
+<text x="304.25" y="233" font-size="14" fill="#c7bbd1" text-anchor="middle">only new or</text>
+<text x="304.25" y="251" font-size="14" fill="#c7bbd1" text-anchor="middle">changed rows</text>
+<path d="M390 224h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="415" y="182" width="161.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="495.75" y="211" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Write batch</text>
+<text x="495.75" y="233" font-size="14" fill="#c7bbd1" text-anchor="middle">text is kept</text>
+<text x="495.75" y="251" font-size="14" fill="#c7bbd1" text-anchor="middle">exactly</text>
+<path d="M581.5 224h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="606.5" y="182" width="161.5" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="687.25" y="211" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Move checkpoint</text>
+<text x="687.25" y="233" font-size="14" fill="#c7bbd1" text-anchor="middle">only after rows</text>
+<text x="687.25" y="251" font-size="14" fill="#c7bbd1" text-anchor="middle">are safe</text>
+<text x="32" y="300" font-size="17" fill="#65e0df" text-anchor="start" font-weight="bold">3. Two-way tables: who wins?</text>
+<rect x="32" y="312" width="236" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="150" y="341" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">One side changed</text>
+<text x="150" y="363" font-size="14" fill="#c7bbd1" text-anchor="middle">copy it to</text>
+<text x="150" y="381" font-size="14" fill="#c7bbd1" text-anchor="middle">the other</text>
+<rect x="282" y="312" width="236" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="400" y="341" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Both changed</text>
+<text x="400" y="363" font-size="14" fill="#c7bbd1" text-anchor="middle">the newer</text>
+<text x="400" y="381" font-size="14" fill="#c7bbd1" text-anchor="middle">change wins</text>
+<rect x="532" y="312" width="236" height="84" rx="10" fill="#332345" stroke="#f6a1d5" stroke-width="2.5"/>
+<text x="650" y="341" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Same time</text>
+<text x="650" y="363" font-size="14" fill="#c7bbd1" text-anchor="middle">held until a</text>
+<text x="650" y="381" font-size="14" fill="#c7bbd1" text-anchor="middle">person chooses</text>
+<text x="32" y="430" font-size="17" fill="#f6a1d5" text-anchor="start" font-weight="bold">4. When something goes wrong</text>
+<rect x="32" y="442" width="173.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="118.75" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Connection lost</text>
+<text x="118.75" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">continues from</text>
+<text x="118.75" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">the checkpoint</text>
+<rect x="219.5" y="442" width="173.5" height="84" rx="10" fill="#332345" stroke="#f6a1d5" stroke-width="2.5"/>
+<text x="306.25" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Row will not fit</text>
+<text x="306.25" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">full copy kept,</text>
+<text x="306.25" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">others continue</text>
+<rect x="407" y="442" width="173.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="493.75" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Structure changed</text>
+<text x="493.75" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">missing indexes</text>
+<text x="493.75" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">are added</text>
+<rect x="594.5" y="442" width="173.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="681.25" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Cloud costs</text>
+<text x="681.25" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">reads are paged</text>
+<text x="681.25" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">and limited</text>
+</g>
+</svg>
