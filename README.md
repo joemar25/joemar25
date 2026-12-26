@@ -16,15 +16,15 @@
 | --- | --- | --- |
 | **GitHub Followers Checker** | A Next.js application for exploring GitHub follower relationships. | [Demo](https://github-followers-checker.vercel.app/) · [Source](https://github.com/joemar25/github-followers-checker) |
 | **Track and Trace** | A public shipment-tracking entry point for a logistics service. | [Demo](https://fsi-track-and-trace.vercel.app/) |
-| **Entropy AirQuant** | An exploration of IoT sensor data and air-quality visualization. | [Demo](https://entropy-airquant.vercel.app/) · [Source](https://github.com/joemar25/entropy-fullstack) |
+| **Entropy AirQuant** | An exploration of IoT sensor data and air-quality visualization. | [Demo](https://entropy-airquant.vercel.app/) · [Source](https://github.com/joemar25/Entropy) |
 | **AI-Generated Portfolio** | An earlier portfolio layout experiment created with CodeDesign.ai. | [Demo](https://joemar-j-cardio-portfoliovnyr8ov9ho.codedesign.app/) |
 | **OJT Blog Website** | A collaborative blog project from my on-the-job training. | [Demo](https://adrian-joemar-ojt-blogs.onrender.com/) |
 | **TicTacToe Game** | A browser game with two-player and AI mode controls. | [Demo](https://mar-tic-tac-toe.onrender.com/) |
 | **ZUITT Bootcamp Portfolio** | An early web-development portfolio from the ZUITT bootcamp. | [Demo](https://joemar25.github.io/fcb-portfolio/) · [Source](https://github.com/joemar25/fcb-portfolio) |
 | **Animal Guesser** | A browser guessing game built around animal-name clues. | [Demo](https://mar-guess-the-animals.onrender.com/) |
-| **Alis Go** | A Next.js frontend experiment with Phantom wallet connection. | [Demo](https://alis-go.vercel.app/) |
+| **Alis Go** | A sample souvenir marketplace built with Next.js and a Phantom wallet connection. | [Demo](https://alis-go.vercel.app/) · [Source](https://github.com/joemar25/AlisGoBack) |
 
-Demo pages checked **December 8, 2026**: all nine responded. OJT Blog and Animal Guesser responded on retry after initial timeouts; allow time for them to load. Page availability does not verify sign-in, gameplay, sensor feeds, tracking results, or wallet flows. The AI-generated portfolio is a design prototype with template content, not a source of verified career claims.
+Demo pages checked **December 26, 2026**: all nine responded. OJT Blog and Animal Guesser can take up to a minute to wake up. Page availability does not verify sign-in, gameplay, sensor feeds, tracking results, or wallet flows. The AI-generated portfolio is a design prototype with template content, not a source of verified career claims.
 
 The current portfolio website is being developed in [this repository](https://github.com/joemar25/joemar25). Also explore my [NestJS microservices scaffold (proof of concept)](https://github.com/joemar25/Q-MICROSERVICES).
 

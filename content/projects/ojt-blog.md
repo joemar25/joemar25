@@ -4,9 +4,21 @@ summary: A collaborative blog project from my on-the-job training.
 category: Collaborative project
 demo: "https://adrian-joemar-ojt-blogs.onrender.com/"
 demoStatus: reachable
-checked: "2026-12-08"
+checked: "2026-12-26"
 published: true
 classification: Academic
+cover: &cover
+  type: image
+  approved: true
+  title: "Joemar's daily posts"
+  description: "The list of daily journal entries from the training period."
+  src: /projects/ojt-blog/posts.webp
+  alt: "Blog list showing the entry Day 1 - Juggling Students, Inquiries, And Time-Outs, dated June 14, 2023, with a Read More button."
+  width: 960
+  height: 600
+  caption: "Captured from the public demo on December 26, 2026. Cropped to the post list."
+media:
+  - *cover
 ---
 
 ## Overview

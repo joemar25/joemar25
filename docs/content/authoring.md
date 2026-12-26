@@ -112,7 +112,7 @@ media:
     captions: /projects/example/captions.vtt
 ```
 
-The portfolio's own project includes a source-based architecture diagram. It is labeled as an illustration, not a production screenshot/topology. No fabricated screenshot or company demonstration is supplied.
+The portfolio's own project includes a source-based architecture diagram. It is labeled as an illustration, not a production screenshot/topology. Public demos use real screenshots with a capture date in the caption; recapture them and update `checked` when a demo changes. To use one image as both cover and first gallery item, anchor it (`cover: &cover`, then `- *cover` under `media`).
 
 ## Measurements and credibility
 

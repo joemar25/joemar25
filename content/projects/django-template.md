@@ -17,6 +17,18 @@ capabilities:
   - Application structure
 repository: "https://github.com/joemar25/MarCustomDjangoTemplate"
 published: true
+cover: &cover
+  type: image
+  approved: true
+  title: "Display settings panel"
+  description: "Font, contrast, text size and theme controls included in the template."
+  src: /projects/django-template/settings.webp
+  alt: "Django template page with its settings panel open, showing font type, contrast, font size and theme controls."
+  width: 1600
+  height: 1000
+  caption: "Captured on December 26, 2026 from a local run of the public repository. The hosted copy was returning an error."
+media:
+  - *cover
 ---
 
 ## Scope and implementation
@@ -29,7 +41,7 @@ The source shows rendering views and a structured template/static-asset layout. 
 
 ## Verification and limits
 
-Source and dependency metadata reviewed. The test module contains no implemented tests; accessibility behavior, production configuration, and runtime functionality were not exercised. No production-readiness claim is made.
+Source and dependency metadata reviewed. The test module contains no implemented tests; accessibility behavior and production configuration were not exercised. On December 26, 2026 the template ran locally and its settings panel opened. No production-readiness claim is made.
 
 ## Source evidence
 

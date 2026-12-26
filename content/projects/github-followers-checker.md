@@ -5,7 +5,7 @@ category: Web application
 repository: "https://github.com/joemar25/github-followers-checker"
 demo: "https://github-followers-checker.vercel.app/"
 demoStatus: reachable
-checked: "2026-12-08"
+checked: "2026-12-26"
 published: true
 classification: Personal
 stack:
@@ -19,6 +19,18 @@ capabilities:
   - Paginated API retrieval
   - Retry handling
 featured: true
+cover: &cover
+  type: image
+  approved: true
+  title: "GitConnect sign-in page"
+  description: "The public landing page that comes before GitHub sign-in."
+  src: /projects/github-followers-checker/home.webp
+  alt: "GitConnect landing page reading Find out who unfollowed you on GitHub, beside a Continue with GitHub panel."
+  width: 1600
+  height: 1000
+  caption: "Captured from the public demo on December 26, 2026. No account was connected."
+media:
+  - *cover
 ---
 
 ## Problem and implementation

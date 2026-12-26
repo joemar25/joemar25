@@ -4,11 +4,23 @@ summary: An earlier portfolio layout experiment created with CodeDesign.ai.
 category: Design prototype
 demo: "https://joemar-j-cardio-portfoliovnyr8ov9ho.codedesign.app/"
 demoStatus: reachable
-checked: "2026-12-08"
+checked: "2026-12-26"
 published: true
 classification: Proof of concept
 stack:
   - CodeDesign.ai
+cover: &cover
+  type: image
+  approved: true
+  title: "AI-generated portfolio home page"
+  description: "The opening section of the generated layout."
+  src: /projects/ai-generated-portfolio/home.webp
+  alt: "Dark teal-to-maroon landing page reading Joemar J. Cardiño, Full Stack Developer, with a Download CV button."
+  width: 1600
+  height: 1000
+  caption: "Captured from the public demo on December 26, 2026. Some of its externally hosted images no longer load."
+media:
+  - *cover
 ---
 
 ## Overview

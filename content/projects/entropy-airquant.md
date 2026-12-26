@@ -5,7 +5,7 @@ category: Data visualization
 repository: "https://github.com/joemar25/Entropy"
 demo: "https://entropy-airquant.vercel.app/"
 demoStatus: reachable
-checked: "2026-12-08"
+checked: "2026-12-26"
 published: true
 classification: Personal
 stack:
@@ -18,6 +18,27 @@ capabilities:
   - Device-oriented interfaces
   - Dashboard composition
 featured: true
+cover: &cover
+  type: image
+  approved: true
+  title: "Device code entry"
+  description: "The dashboard starts by asking for an IoT device code."
+  src: /projects/entropy-airquant/home.webp
+  alt: "AIRQuant home page with its logo, a device code field and an Access Dashboard button."
+  width: 1600
+  height: 1000
+  caption: "Captured from the public demo on December 26, 2026. No device code was submitted."
+media:
+  - *cover
+  - type: image
+    approved: true
+    title: "Contaminant reference"
+    description: "A searchable reference for the measured conditions and pollutants."
+    src: /projects/entropy-airquant/contaminants.webp
+    alt: "Contaminant Information page with a search field and expandable entries for temperature, humidity, PM25 and VOC."
+    width: 1600
+    height: 1000
+    caption: "Captured from the public demo on December 26, 2026."
 ---
 
 ## Problem and implementation
