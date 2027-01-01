@@ -8,7 +8,7 @@ import { projectAreas, publishedAreas } from "../lib/project-areas.mjs";
 const origin = process.env.PORTFOLIO_TEST_ORIGIN || "http://127.0.0.1:3000";
 const resumeEnabled = process.env.PORTFOLIO_TEST_RESUME_ENABLED === "true";
 const cases = [
-  ["/", 200, "Software for"],
+  ["/", 200, "View my projects"],
   ["/about", 200, "Joemar"],
   ["/projects", 200, "GitHub Followers Checker"],
   ["/projects/github-followers-checker", 200, "View source on GitHub"],

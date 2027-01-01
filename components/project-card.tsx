@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { LoadingImage } from "@/components/loading-image";
 import { NarrowSource } from "@/components/narrow-source";
 import type { ContentEntry } from "@/lib/content.mjs";
 import { demoStatusLabel } from "@/lib/demo-status";
@@ -22,7 +22,7 @@ export function ProjectCard({
         {project.cover ? (
           <picture>
             <NarrowSource narrow={project.cover.narrow} sizes="88vw" />
-            <Image
+            <LoadingImage
               src={project.cover.thumbnail ?? project.cover.src}
               alt=""
               fill

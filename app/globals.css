@@ -1173,6 +1173,43 @@ h2 {
 .media-image-link {
   display: block;
 }
+.media-image-link picture {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.media-image-link picture > img {
+  position: relative;
+}
+/* A moving band shows that a picture is on its way. */
+picture:has(> img[data-loading]) {
+  background: var(--art-bg);
+}
+picture:has(> img[data-loading])::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    transparent 20%,
+    color-mix(in srgb, var(--ink) 14%, transparent) 50%,
+    transparent 80%
+  );
+}
+@media (prefers-reduced-motion: no-preference) {
+  picture:has(> img[data-loading])::before {
+    animation: image-loading 1.4s ease-in-out infinite;
+  }
+}
+@keyframes image-loading {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
 .media-image-link .text-link {
   display: inline-flex;
   align-items: center;

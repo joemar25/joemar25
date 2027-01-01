@@ -22,3 +22,5 @@ Follow-up the same day: the five simple case-study pictures also have phone vers
 The owner then approved an unnamed Field Inspection App case study. Its page and the mobile filter were checked the same way at 390 and 1280 pixels, with no missing pictures or sideways overflow.
 
 Later, the owner noted that the site looked AI-made. Slogans, all-caps section labels, the generic skill grid and the principles list were removed. The headline and introduction now describe the actual courier and field work.
+
+On 2027-01-01 the owner found the new headline corny, so the home page now leads with the name and role. Project pictures also gained a loading placeholder. It was checked in Chrome at 390 and 1280 px with delayed, cached and failed images, and it stays still when reduced motion is on.

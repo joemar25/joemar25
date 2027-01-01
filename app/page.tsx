@@ -16,11 +16,9 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">
-            <span className="status-dot" /> {profile.name}
+            <span className="status-dot" /> {profile.role}
           </p>
-          <h1>
-            Software for couriers, branches <em>and the field.</em>
-          </h1>
+          <h1>{profile.name}</h1>
           <p className="hero-description">{profile.statement}</p>
           <div className="actions">
             <Link className="button" href="/projects">

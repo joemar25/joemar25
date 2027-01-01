@@ -1,5 +1,5 @@
 import { ResourceLink } from "@/components/resource-link";
-import Image from "next/image";
+import { LoadingImage } from "@/components/loading-image";
 import { NarrowSource } from "@/components/narrow-source";
 import type { ProjectMedia as Media } from "@/lib/project-details.mjs";
 import { ProjectEmbed } from "@/components/project-embed";
@@ -18,7 +18,7 @@ function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
     <ResourceLink className="media-image-link" href={src}>
       <picture>
         <NarrowSource narrow={item.narrow} sizes={image.sizes} />
-        <Image {...image} alt={image.alt} />
+        <LoadingImage {...image} alt={image.alt} />
       </picture>
       <span className="text-link">
         Open{" "}
