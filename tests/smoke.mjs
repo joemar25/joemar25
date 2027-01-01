@@ -287,7 +287,7 @@ assert.deepEqual(
   ]
     .slice(0, 4)
     .map((match) => match[1] ?? match[2]),
-  ["courier-operations", "courier-mobile", "branch-desktop", "hub-data-sync"],
+  ["courier-operations", "courier-mobile", "courier-desktop", "hub-data-sync"],
   "company case studies lead, main system first",
 );
 console.log(

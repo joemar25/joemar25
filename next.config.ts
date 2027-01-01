@@ -3,6 +3,15 @@ import { securityHeaders } from "./lib/security-headers.mjs";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    return [
+      {
+        source: "/projects/branch-desktop",
+        destination: "/projects/courier-desktop",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },

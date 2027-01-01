@@ -3,7 +3,7 @@
 <h3 align="center">Full-Stack Software Engineer</h3>
 <p align="center">Web, mobile and desktop apps, and the data sync between them</p>
 
-<p align="center">Right now I work on a courier system: the web platform, the app couriers carry, the desktop app branches use without internet, and the sync that connects them.</p>
+<p align="center">Right now I work on a courier system: the web platform, the app couriers carry, the desktop app that works without internet, and the sync that connects them.</p>
 <!-- END:introduction -->
 
 <p align="center">

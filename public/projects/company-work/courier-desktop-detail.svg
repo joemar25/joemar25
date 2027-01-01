@@ -66,7 +66,7 @@
 <rect x="32" y="442" width="236" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
 <text x="150" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">No internet</text>
 <text x="150" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">runs on the</text>
-<text x="150" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">branch network</text>
+<text x="150" y="511" font-size="14" fill="#c7bbd1" text-anchor="middle">office network</text>
 <rect x="282" y="442" width="236" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
 <text x="400" y="471" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Two operators</text>
 <text x="400" y="493" font-size="14" fill="#c7bbd1" text-anchor="middle">saves are</text>

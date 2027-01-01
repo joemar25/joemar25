@@ -56,13 +56,13 @@ media:
   - type: diagram
     approved: true
     title: "How the four systems fit together"
-    description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
+    description: "The mobile app talks to the web system. Data sync carries work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
     narrow:
       src: /projects/company-work/company-systems-phone.svg
       width: 800
       height: 500
-    alt: "Mobile app linked to the web system. The web system and the desktop app exchange branch work through the data sync app."
+    alt: "Mobile app linked to the web system. The web system and the desktop app exchange work through the data sync app."
     width: 1600
     height: 1000
     caption: "Simplified illustration of four systems built for the same company."

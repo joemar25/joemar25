@@ -4,7 +4,7 @@
 <g font-family="Arial, sans-serif">
 <text x="32" y="40" font-size="17" fill="#65e0df" text-anchor="start" font-weight="bold">Who uses it</text>
 <rect x="32" y="52" width="173.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
-<text x="118.75" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Branch staff</text>
+<text x="118.75" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Office staff</text>
 <text x="118.75" y="103" font-size="14" fill="#c7bbd1" text-anchor="middle">scan and assign</text>
 <rect x="219.5" y="52" width="173.5" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
 <text x="306.25" y="81" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Couriers</text>

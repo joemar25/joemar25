@@ -1,6 +1,6 @@
 ---
 title: "Hub Data Sync"
-summary: "A desktop app that keeps a branch database in step with the cloud. Inspired by AWS Database Migration Service."
+summary: "A desktop app that keeps an office database in step with the cloud. Inspired by AWS Database Migration Service."
 category: Data synchronization
 classification: Professional
 disclosureApproved: true
@@ -19,20 +19,20 @@ capabilities:
   - "Conflict detection"
   - "Resumable processing"
 brief:
-  purpose: "Let a branch keep working on its own copy of the data when its connection is poor."
+  purpose: "Let an office keep working on its own copy of the data when its connection is poor."
   approach: "It copies only approved tables, remembers where it stopped, and can sync one way or both ways."
   outcome: "If both sides change the same record, the newer change wins. If it cannot tell which is newer, a person decides."
 cover: &cover
   type: diagram
   approved: true
   title: "Two databases, kept in step"
-  description: "Approved data moves between cloud and branch."
+  description: "Approved data moves between cloud and office."
   src: /projects/company-work/hub-data-sync.svg
   narrow:
     src: /projects/company-work/hub-data-sync-phone.svg
     width: 800
     height: 500
-  alt: "Cloud and branch databases joined by a sync app with arrows both ways. When both sides change, the newer one wins and a tie goes to a person."
+  alt: "Cloud and office databases joined by a sync app with arrows both ways. When both sides change, the newer one wins and a tie goes to a person."
   width: 1600
   height: 1000
   caption: "Simplified illustration. Company, client and system details are left out."
@@ -54,13 +54,13 @@ media:
   - type: diagram
     approved: true
     title: "How the four systems fit together"
-    description: "The mobile app talks to the web system. Data sync carries branch work between the desktop app and the web system."
+    description: "The mobile app talks to the web system. Data sync carries work between the desktop app and the web system."
     src: /projects/company-work/company-systems.svg
     narrow:
       src: /projects/company-work/company-systems-phone.svg
       width: 800
       height: 500
-    alt: "Mobile app linked to the web system. The web system and the desktop app exchange branch work through the data sync app."
+    alt: "Mobile app linked to the web system. The web system and the desktop app exchange work through the data sync app."
     width: 1600
     height: 1000
     caption: "Simplified illustration of four systems built for the same company."
