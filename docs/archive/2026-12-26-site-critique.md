@@ -24,3 +24,5 @@ The owner then approved an unnamed Field Inspection App case study. Its page and
 Later, the owner noted that the site looked AI-made. Slogans, all-caps section labels, the generic skill grid and the principles list were removed. The headline and introduction now describe the actual courier and field work.
 
 On 2027-01-01 the owner found the new headline corny, so the home page now leads with the name and role. Project pictures also gained a loading placeholder. It was checked in Chrome at 390 and 1280 px with delayed, cached and failed images, and it stays still when reduced motion is on.
+
+The owner then asked for the page to say what a client gets, without repeating the name, in a humble tone. The headline is now the offer, the name and role appear once in the introduction, a short “Working with me” list was added, and repeated text was removed from About and the share picture. Reviewed in Chrome at 390 and 1280 px.

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     siteName: profile.name,
     title: `${profile.name} — ${profile.role}`,
-    description: profile.statement,
+    description: `${profile.offer} ${profile.statement}`,
   },
   twitter: { card: "summary_large_image" },
 };

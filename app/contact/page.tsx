@@ -18,8 +18,8 @@ export default function Contact() {
             Get in <em>touch.</em>
           </h1>
           <p className="contact-lead">
-            Hiring, or have a project in mind? Send me an email or a message on
-            LinkedIn.
+            Tell me what you need, even if it’s only a rough idea. Email and
+            LinkedIn both reach me.
           </p>
           <span className="contact-location">
             <span aria-hidden="true">◉</span> Based in {profile.location}

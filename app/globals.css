@@ -529,7 +529,8 @@ input:focus-visible {
   margin-right: 10px;
 }
 .hero h1 {
-  font-size: clamp(50px, 5.7vw, 82px);
+  font-size: clamp(44px, 4.9vw, 70px);
+  text-wrap: balance;
   line-height: 1.06;
   letter-spacing: -4px;
   font-weight: 500;
@@ -1374,6 +1375,18 @@ picture:has(> img[data-loading])::before {
   font-size: 12px;
   color: var(--ink);
   padding-top: 12px;
+}
+.working-with-me ul {
+  max-width: 640px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.working-with-me li {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+  font-size: 17px;
+  line-height: 1.6;
 }
 .contact-band {
   background: var(--contact-bg);

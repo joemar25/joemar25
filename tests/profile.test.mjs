@@ -25,6 +25,8 @@ test("personal details are written only in lib/profile.mjs", () => {
     profile.location.replace(/^the /, ""),
     profile.ambition,
     profile.background,
+    profile.offer,
+    ...profile.workingWithMe,
     profile.aiPractice,
     ...profile.focusAreas.map((area) => area.description),
     profile.projectVisibility,

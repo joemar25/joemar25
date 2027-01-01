@@ -15,11 +15,10 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">
-            <span className="status-dot" /> {profile.role}
+          <h1>{profile.offer}</h1>
+          <p className="hero-description">
+            I’m {profile.name}, a full-stack developer. {profile.statement}
           </p>
-          <h1>{profile.name}</h1>
-          <p className="hero-description">{profile.statement}</p>
           <div className="actions">
             <Link className="button" href="/projects">
               View my projects <span aria-hidden="true">→</span>
@@ -29,9 +28,6 @@ export default function Home() {
                 Download my resume <span aria-hidden="true">↓</span>
               </Link>
             )}
-            <Link className="text-link" href="/about">
-              About me <span aria-hidden="true">→</span>
-            </Link>
           </div>
           <p className="location">
             <span aria-hidden="true">◉</span> Based in {profile.location} ·{" "}
@@ -67,8 +63,16 @@ export default function Home() {
           ))}
         </div>
       </section>
+      <section className="section working-with-me">
+        <h2>Working with me</h2>
+        <ul>
+          {profile.workingWithMe.map((habit) => (
+            <li key={habit}>{habit}</li>
+          ))}
+        </ul>
+      </section>
       <section className="section skills-section">
-        <h2>What I work with</h2>
+        <h2>Tools I use</h2>
         <SkillList skills={profile.skills} />
       </section>
       <section className="contact-band">

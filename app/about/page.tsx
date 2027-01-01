@@ -19,16 +19,14 @@ export default function About() {
         </PageIntro>
       </div>
       <section className="prose about-content">
-        <p>{profile.statement}</p>
-        <p>{profile.background}</p>
-        <h2>What I’ve built</h2>
         <p>
-          My main work is four connected systems for courier operations: a{" "}
+          Right now I work on four connected systems for courier operations: a{" "}
           <Link href="/projects/courier-operations">web platform</Link>, a{" "}
           <Link href="/projects/courier-mobile">mobile app</Link>, a{" "}
           <Link href="/projects/branch-desktop">branch desktop app</Link> and{" "}
           <Link href="/projects/hub-data-sync">data sync</Link>.
         </p>
+        <p>{profile.background}</p>
         <p>{profile.projectVisibility}</p>
         <h2>How I use AI</h2>
         <p>

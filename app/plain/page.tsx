@@ -35,6 +35,13 @@ export default function Plain() {
       <p>{profile.statement}</p>
       <p>{profile.background}</p>
 
+      <h2>Working with me</h2>
+      <ul>
+        {profile.workingWithMe.map((habit) => (
+          <li key={habit}>{habit}</li>
+        ))}
+      </ul>
+
       <h2>Contact</h2>
       <ul>
         {profile.emails.map((email, index) => (
