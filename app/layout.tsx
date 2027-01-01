@@ -19,13 +19,13 @@ export const metadata: Metadata = {
     default: `${profile.name} — ${profile.role}`,
     template: `%s | ${profile.name}`,
   },
-  description: `${profile.role} | ${profile.specialization}. ${profile.statement}`,
+  description: `${profile.role}. ${profile.statement}`,
   openGraph: {
     type: "website",
     locale: "en_US",
     siteName: profile.name,
     title: `${profile.name} — ${profile.role}`,
-    description: `${profile.specialization}. ${profile.statement}`,
+    description: profile.statement,
   },
   twitter: { card: "summary_large_image" },
 };
@@ -70,7 +70,6 @@ export default async function RootLayout({
             <footer className="site-footer">
               <div>
                 <Wordmark />
-                <p>Thoughtful software. Real-world purpose.</p>
               </div>
               <div className="footer-links">
                 <ResourceLink href={profile.github}>

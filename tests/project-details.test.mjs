@@ -5,6 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { profile } from "../lib/profile.mjs";
 import { projectDetails, embedUrl } from "../lib/project-details.mjs";
 import { parseDocuments, readCollection } from "../lib/content.mjs";
 import { toolbox, featuredSkills, technologyIcons } from "../lib/toolbox.mjs";
@@ -311,7 +312,7 @@ test("profile synchronization detects drift, preserves other content and handles
   assert.ok(updated.endsWith("Keep this footer\r\n"));
   assert.ok(updated.includes("Next.js"));
   assert.ok(updated.includes("END:introduction -->\r\nKeep this middle\r\n"));
-  assert.ok(updated.includes("Desktop &amp; Mobile"));
+  assert.ok(updated.includes(`>${profile.role}</h3>`));
   assert.equal(run("--check").status, 0);
   fs.writeFileSync(file, "# Missing markers\n");
   assert.notEqual(run().status, 0);

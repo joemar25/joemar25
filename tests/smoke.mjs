@@ -14,14 +14,14 @@ const cases = [
   ["/projects/github-followers-checker", 200, "View source on GitHub"],
   ["/projects/entropy-airquant", 200, "Entropy AirQuant"],
   ["/projects/microservices", 200, "Microservices"],
-  ["/engineering", 200, "Articles."],
+  ["/engineering", 200, "Short notes on how I build software"],
   ["/play", 200, "Pick a game."],
   ["/play/snake", 200, "Avoid the walls"],
   ["/play/2048", 200, "Slide matching tiles"],
   ["/play/neon-drift", 200, "Steer through the gaps"],
   ["/play/tic-tac-toe", 200, "Play against"],
   ["/play/nonexistent", 404, "Page not found"],
-  ["/contact", 200, "Pick your starting point."],
+  ["/contact", 200, "Email and profiles"],
   [
     "/resume",
     resumeEnabled ? 200 : 404,
@@ -118,9 +118,7 @@ for (const [route, status, expected] of cases) {
       `${route}: ↗ is reserved for external links`,
     );
     if (route === "/contact") {
-      assert.ok(
-        body.includes("PRIMARY EMAIL") && body.includes("BACKUP EMAIL"),
-      );
+      assert.ok(body.includes("Main email") && body.includes("Backup email"));
       for (const email of [
         "joemar.cardino00@gmail.com",
         "joemar.cardino000@gmail.com",
@@ -320,7 +318,7 @@ assert.ok(!homepage.includes("Enterprise Logistics Management Platform"));
 const about = await fetch(new URL("/about", origin)).then((response) =>
   response.text(),
 );
-assert.ok(about.includes("AI-assisted engineering"));
+assert.ok(about.includes("How I use AI"));
 console.log(
   "PASS project media, hidden empty sections, draft exclusion and professional positioning",
 );

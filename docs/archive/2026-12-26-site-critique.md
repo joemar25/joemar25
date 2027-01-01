@@ -20,3 +20,5 @@ An automated audit in Chrome at 390 and 1280 pixels, one theme per width, found 
 Follow-up the same day: the five simple case-study pictures also have phone versions with larger text, on cards and project pages. Checked in Chrome at 390 and 1280 pixels; each width loads its own version.
 
 The owner then approved an unnamed Field Inspection App case study. Its page and the mobile filter were checked the same way at 390 and 1280 pixels, with no missing pictures or sideways overflow.
+
+Later, the owner noted that the site looked AI-made. Slogans, all-caps section labels, the generic skill grid and the principles list were removed. The headline and introduction now describe the actual courier and field work.

@@ -3,13 +3,13 @@ export function PageIntro({
   title,
   children,
 }: {
-  label: string;
+  label?: string;
   title: string;
   children: React.ReactNode;
 }) {
   return (
     <header className="page-intro">
-      <p className="eyebrow">{label}</p>
+      {label && <p className="eyebrow">{label}</p>}
       <h1>{title}</h1>
       <div className="intro-copy">{children}</div>
     </header>

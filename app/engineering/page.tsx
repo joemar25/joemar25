@@ -42,60 +42,17 @@ export default async function Engineering({
     <div className="engineering-page">
       <section className="engineering-hero" aria-labelledby="engineering-title">
         <div>
-          <p className="eyebrow">A PERSONAL JOURNAL</p>
-          <h1 id="engineering-title">Writing.</h1>
-          <p className="engineering-tagline">How I think. Why it matters.</p>
-          <p>
-            Useful software starts with understanding people. These are my
-            reflections on decisions, quality, and the details that make a
-            product easier to use.
-          </p>
+          <h1 id="engineering-title">Writing</h1>
+          <p>Short notes on how I build software.</p>
           <ResourceLink className="text-link" href={profile.github}>
             <LinkPeek kind="github" />
             View my GitHub <span aria-hidden="true">↗</span>
           </ResourceLink>
         </div>
-        <div className="engineering-principles">
-          <div className="principles-heading">
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="var(--brand)"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="m5 15 12-12 4 4L9 19l-6 2 2-6ZM14 6l4 4M5 15l4 4" />
-            </svg>
-            <span>WHAT I CARE ABOUT</span>
-          </div>
-          <ol>
-            <li>
-              <span>01</span> Clarity before complexity.
-            </li>
-            <li>
-              <span>02</span> Care in the details.
-            </li>
-            <li>
-              <span>03</span> Trust in the result.
-            </li>
-            <li>
-              <span>04</span> Room to explore.
-            </li>
-          </ol>
-          <div className="principles-footer">
-            <span>A WORKING PERSPECTIVE</span>
-            <span>{String(articles.length).padStart(2, "0")} ARTICLES</span>
-          </div>
-        </div>
       </section>
       <section className="engineering-notes" aria-labelledby="notes-title">
         <div className="notes-heading">
-          <h2 id="notes-title">Articles.</h2>
-          <span>REFLECTIONS ON THE WORK AND THE PEOPLE</span>
+          <h2 id="notes-title">Articles</h2>
         </div>
         {articles.length > 0 && (
           <nav className="note-topics" aria-label="Filter articles by topic">
@@ -138,7 +95,7 @@ export default async function Engineering({
       <section className="engineering-invitation">
         <span aria-hidden="true">↳</span>
         <div>
-          <h2>Have a problem worth untangling?</h2>
+          <h2>Want to talk about any of this?</h2>
           <p>I’d like to hear what you’re building.</p>
         </div>
         <Link className="button" href="/contact">

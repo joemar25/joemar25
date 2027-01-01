@@ -120,13 +120,7 @@ export default function Plain() {
       </ul>
 
       <h2>How I work with AI</h2>
-      <p>{profile.aiPractice.introduction}</p>
-      <ul>
-        {profile.aiPractice.habits.map((habit) => (
-          <li key={habit}>{habit}</li>
-        ))}
-      </ul>
-      <p>{profile.aiPractice.limits}</p>
+      <p>{profile.aiPractice}</p>
 
       <h2>Writing</h2>
       <ul className="plain-entries">

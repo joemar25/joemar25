@@ -14,31 +14,23 @@ export default function Contact() {
     <div className="contact-page">
       <section className="contact-hero" aria-labelledby="contact-title">
         <div>
-          <p className="eyebrow">SAY HELLO / START SOMETHING</p>
           <h1 id="contact-title">
-            Good things
-            <br />
-            start with <em>hello.</em>
+            Get in <em>touch.</em>
           </h1>
           <p className="contact-lead">
-            Have an engineering opportunity or a project in mind? Let’s talk
-            about what we can build.
+            Hiring, or have a project in mind? Send me an email or a message on
+            LinkedIn.
           </p>
           <span className="contact-location">
-            <span aria-hidden="true">◉</span> From {profile.location}. One
-            message away.
+            <span aria-hidden="true">◉</span> Based in {profile.location}
           </span>
         </div>
         <div className="contact-art" aria-hidden="true">
           <div className="contact-art-grid" />
-          <span className="contact-art-caption">
-            IDEAS / CONVERSATIONS / POSSIBILITIES
-          </span>
           <div className="contact-orbit" />
           <div className="contact-monogram">
             j<span>.</span>
           </div>
-          <span className="contact-art-note">Let’s connect the dots.</span>
           <span className="contact-art-envelope">
             <ContactIcon kind="mail" />
           </span>
@@ -49,8 +41,7 @@ export default function Contact() {
         aria-labelledby="contact-methods-title"
       >
         <div className="contact-section-heading">
-          <h2 id="contact-methods-title">Pick your starting point.</h2>
-          <span>01 — GET IN TOUCH</span>
+          <h2 id="contact-methods-title">Email and profiles</h2>
         </div>
         <div className="contact-emails">
           {profile.emails.map((email, index) => (
@@ -59,7 +50,7 @@ export default function Contact() {
                 <span className="contact-icon">
                   <ContactIcon kind="mail" />
                 </span>
-                <span>{index === 0 ? "PRIMARY EMAIL" : "BACKUP EMAIL"}</span>
+                <span>{index === 0 ? "Main email" : "Backup email"}</span>
               </div>
               <div className="contact-email-action">
                 <ResourceLink href={`mailto:${email}`}>{email}</ResourceLink>
@@ -76,9 +67,8 @@ export default function Contact() {
                 <ContactIcon kind="linkedin" />
               </span>
               <span>
-                <small>THE PROFESSIONAL SIDE</small>
                 <strong>
-                  Connect on LinkedIn <span aria-hidden="true">↗</span>
+                  LinkedIn <span aria-hidden="true">↗</span>
                 </strong>
               </span>
             </ResourceLink>
@@ -90,9 +80,8 @@ export default function Contact() {
                 <ContactIcon kind="github" />
               </span>
               <span>
-                <small>THE BUILDING SIDE</small>
                 <strong>
-                  View my GitHub <span aria-hidden="true">↗</span>
+                  GitHub <span aria-hidden="true">↗</span>
                 </strong>
               </span>
             </ResourceLink>
@@ -104,7 +93,6 @@ export default function Contact() {
                 <ContactIcon kind="resume" />
               </span>
               <span>
-                <small>PROFESSIONAL BACKGROUND</small>
                 <strong>
                   Download my resume <span aria-hidden="true">↓</span>
                 </strong>
@@ -113,9 +101,6 @@ export default function Contact() {
           )}
         </div>
       </section>
-      <p className="contact-closing">
-        An idea, a question, a new challenge.<span>I’d like to hear it.</span>
-      </p>
     </div>
   );
 }

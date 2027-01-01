@@ -25,15 +25,12 @@ test("personal details are written only in lib/profile.mjs", () => {
     profile.location.replace(/^the /, ""),
     profile.ambition,
     profile.background,
-    profile.aiPractice.introduction,
-    profile.aiPractice.limits,
-    ...profile.aiPractice.habits,
+    profile.aiPractice,
     ...profile.focusAreas.map((area) => area.description),
     profile.projectVisibility,
     profile.github,
     profile.linkedin,
     profile.resumeFile,
-    ...profile.highlights.map((highlight) => `${highlight}.`),
     ...profile.emails,
   ].map((fact) => fact.toLowerCase());
   for (const file of files) {

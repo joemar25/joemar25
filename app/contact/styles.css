@@ -49,23 +49,6 @@
   background-size: 32px 32px;
   mask-image: radial-gradient(ellipse at center, black, transparent 75%);
 }
-.contact-art-caption,
-.contact-art-note {
-  position: absolute;
-  left: 24px;
-  right: 24px;
-  color: var(--ink);
-  font-size: 11px;
-  letter-spacing: 1px;
-}
-.contact-art-caption {
-  top: 24px;
-}
-.contact-art-note {
-  bottom: 24px;
-  font-size: 12px;
-  letter-spacing: 0;
-}
 .contact-orbit {
   position: absolute;
   width: 72%;
@@ -222,23 +205,6 @@
   margin-left: 8px;
   color: var(--brand);
 }
-.contact-closing {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 16px;
-  border-top: 1px solid var(--line);
-  margin: 64px 0 0;
-  padding: 32px 0 64px;
-  font-size: 20px;
-  letter-spacing: -0.4px;
-}
-.contact-closing > span {
-  font-size: 14px;
-  color: var(--muted);
-  letter-spacing: 0;
-}
 @media (prefers-reduced-motion: no-preference) {
   .contact-social-card,
   .contact-icon,
@@ -272,10 +238,6 @@
   }
   .contact-hero h1 {
     letter-spacing: -2.5px;
-  }
-  .contact-art-caption {
-    font-size: 11px;
-    letter-spacing: 0;
   }
   .contact-emails,
   .contact-socials {
@@ -319,4 +281,7 @@
   .contact-social-card strong {
     font-size: 14px;
   }
+}
+.contact-methods {
+  margin-bottom: 80px;
 }

@@ -5,7 +5,6 @@ import { LinkPeek } from "@/components/link-peek";
 import { PageIntro } from "@/components/page-intro";
 import { profile } from "@/lib/profile.mjs";
 import { Toolbox } from "@/components/toolbox";
-import { EngineeringFocus } from "@/components/engineering-focus";
 import { BreakRoom } from "@/components/break-room";
 import "./styles.css";
 export const metadata: Metadata = { title: "About" };
@@ -13,20 +12,16 @@ export default function About() {
   return (
     <div className="about-layout">
       <div className="about-intro">
-        <PageIntro
-          label="BEHIND THE WORK"
-          title={`Hi, I’m ${profile.firstName}.`}
-        >
+        <PageIntro title={`Hi, I’m ${profile.firstName}.`}>
           <p>
-            {profile.role} | {profile.specialization}
+            {profile.role}. {profile.specialization}.
           </p>
         </PageIntro>
       </div>
       <section className="prose about-content">
-        <h2>Across applications and systems</h2>
         <p>{profile.statement}</p>
         <p>{profile.background}</p>
-        <h2>What I have built</h2>
+        <h2>What I’ve built</h2>
         <p>
           My main work is four connected systems for courier operations: a{" "}
           <Link href="/projects/courier-operations">web platform</Link>, a{" "}
@@ -35,22 +30,11 @@ export default function About() {
           <Link href="/projects/hub-data-sync">data sync</Link>.
         </p>
         <p>{profile.projectVisibility}</p>
-        <h2>AI-assisted engineering</h2>
-        <p>{profile.aiPractice.introduction}</p>
-        <ul className="about-habits">
-          {profile.aiPractice.habits.map((habit) => (
-            <li key={habit}>{habit}</li>
-          ))}
-        </ul>
+        <h2>How I use AI</h2>
         <p>
-          {profile.aiPractice.limits} The{" "}
-          <ResourceLink href={profile.repository}>
-            portfolio repository
-          </ResourceLink>{" "}
-          provides the implementation context for this workflow.
+          {profile.aiPractice} The{" "}
+          <ResourceLink href={profile.repository}>code is public</ResourceLink>.
         </p>
-        <h2>Engineering focus</h2>
-        <EngineeringFocus />
         <Toolbox />
         <p>
           <Link href="/projects">View my projects →</Link>

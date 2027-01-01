@@ -21,7 +21,7 @@ export default async function Projects({
     : projects;
   return (
     <>
-      <PageIntro label="SELECTED WORK" title="Projects.">
+      <PageIntro title="Projects">
         <p>
           Company systems, web apps, automation tools and academic work. Open
           any project to see what it is for, how it works and what it achieved.

@@ -13,9 +13,6 @@ export function ConnectedSystems({ skills }: { skills: readonly string[] }) {
       role="img"
       aria-label={`Connected technology stacks: ${skills.join(", ")}`}
     >
-      <div className="visual-top">
-        <span>ENGINEERING / TECHNOLOGY STACKS</span>
-      </div>
       <div className="orbit orbit-one" />
       <div className="orbit orbit-two" />
       <div
@@ -30,10 +27,6 @@ export function ConnectedSystems({ skills }: { skills: readonly string[] }) {
       >
         {groups.map((group, index) => (
           <div className="systems-slide" key={index}>
-            <span className="visual-counter">
-              {String(index * 3 + 1).padStart(2, "0")} —{" "}
-              {String(Math.min(index * 3 + 3, skills.length)).padStart(2, "0")}
-            </span>
             {group.map((skill, position) => (
               <div
                 className={`system-node ${["node-web", "node-cloud", "node-mobile"][position]}`}
@@ -51,10 +44,6 @@ export function ConnectedSystems({ skills }: { skills: readonly string[] }) {
             ))}
           </div>
         ))}
-      </div>
-      <div className="visual-bottom">
-        <span className="status-dot" />
-        Built to work together.
       </div>
     </div>
   );

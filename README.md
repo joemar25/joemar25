@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Joemar Cardiño</h1>
 <!-- BEGIN:introduction -->
 <h3 align="center">Full-Stack Software Engineer</h3>
-<p align="center">Enterprise Systems, Desktop &amp; Mobile Applications, Cloud &amp; AI-Assisted Engineering</p>
+<p align="center">Web, mobile and desktop apps, and the data sync between them</p>
 
-<p align="center">I build enterprise applications, desktop and mobile tools, and data synchronization systems for real-world business operations, with a focus on reliability, security, and maintainability.</p>
+<p align="center">I’m a full-stack developer. Right now I work on a courier system: the web platform, the app couriers carry, the desktop app branches use without internet, and the sync that connects them.</p>
 <!-- END:introduction -->
 
 <p align="center">
