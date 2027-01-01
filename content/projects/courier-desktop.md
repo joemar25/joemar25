@@ -20,7 +20,7 @@ capabilities:
   - "Durable queues"
 brief:
   purpose: "Keep office work moving when the internet is down."
-  approach: "Courier assignments, image batches and checks are saved on the office network first. Work is sent on when a connection is available."
+  approach: "The app connects to a server inside the office, so staff can keep working without internet. When the connection is back, the data sync app brings the office and the cloud up to date."
   outcome: "Three daily jobs in one app: courier assignment, batch uploading and validation."
 cover: &cover
   type: diagram
@@ -77,5 +77,5 @@ Built for a logistics company and shared in general terms. Names, client informa
 - Batch uploading: images are saved on the computer, sent with automatic retry, then compared with the original.
 - Validation: staff check images against records and flag problems for review.
 - Interrupted uploads continue after a restart.
-- It uses a database on the office's own network, so sign-in works without internet too.
+- It connects to a database server on the office's own network, so sign-in works without internet too.
 - Each user sees only the tools their role allows.

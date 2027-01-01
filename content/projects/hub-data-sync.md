@@ -19,7 +19,7 @@ capabilities:
   - "Conflict detection"
   - "Resumable processing"
 brief:
-  purpose: "Let an office keep working on its own copy of the data when its connection is poor."
+  purpose: "Let staff using the desktop app keep working on the office server when the internet is poor or down."
   approach: "It copies only approved tables, remembers where it stopped, and can sync one way or both ways."
   outcome: "If both sides change the same record, the newer change wins. If it cannot tell which is newer, a person decides."
 cover: &cover
@@ -74,7 +74,8 @@ Built for a logistics company and shared in general terms. Names, client informa
 
 - More than 350 automated tests, including conflict and recovery cases.
 - Tables sync only after a person approves each one and its direction.
-- Copies in small batches and continues from a saved checkpoint.
+- Connects to two database servers, one in the office and one in the cloud.
+- Copies in small batches. If a connection drops, it continues from a saved checkpoint.
 - Writing back to the cloud is off by default.
 - Unresolved ties are logged every cycle until someone chooses a side.
 - Text is copied exactly; a value that cannot be stored is reported, not altered.
