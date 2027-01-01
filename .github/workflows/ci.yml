@@ -23,3 +23,15 @@ jobs:
       - run: npm run build
       - run: npm run build:check
       - run: npm run typecheck
+      - name: Check production links and assets
+        run: |
+          npm start > /tmp/portfolio-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --silent --fail http://127.0.0.1:3000/ > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          npm run links:check

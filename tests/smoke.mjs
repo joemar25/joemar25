@@ -14,7 +14,11 @@ const cases = [
   ["/projects/github-followers-checker", 200, "View source on GitHub"],
   ["/projects/entropy-airquant", 200, "Entropy AirQuant"],
   ["/projects/microservices", 200, "Microservices"],
-  ["/engineering", 200, "Short notes on how I build software"],
+  [
+    "/engineering",
+    200,
+    "Short notes on software, life and what keeps me motivated",
+  ],
   ["/play", 200, "Pick a game."],
   ["/play/snake", 200, "Avoid the walls"],
   ["/play/2048", 200, "Slide matching tiles"],

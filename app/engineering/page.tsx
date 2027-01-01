@@ -10,12 +10,12 @@ import "./styles.css";
 
 export const metadata: Metadata = {
   title: "Writing",
-  description: `Personal reflections by ${profile.name} on thoughtful software, professional responsibility and the details that make a product easier to use.`,
+  description: `Personal reflections by ${profile.name} on software, life and family, and the motivation behind the work.`,
   authors: [{ name: profile.name, url: profile.linkedin }],
   openGraph: {
     title: `Writing by ${profile.name}`,
     description:
-      "The thinking behind the work: personal reflections on building useful software and caring for the people who use it.",
+      "Personal reflections on software, life and family, and what keeps me motivated.",
     type: "website",
     images: "/opengraph-image.png",
   },
@@ -43,7 +43,7 @@ export default async function Engineering({
       <section className="engineering-hero" aria-labelledby="engineering-title">
         <div>
           <h1 id="engineering-title">Writing</h1>
-          <p>Short notes on how I build software.</p>
+          <p>Short notes on software, life and what keeps me motivated.</p>
           <ResourceLink className="text-link" href={profile.github}>
             <LinkPeek kind="github" />
             View my GitHub <span aria-hidden="true">↗</span>

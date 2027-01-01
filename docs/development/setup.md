@@ -22,6 +22,10 @@ npm run typecheck
 
 With the production server running, `node tests/smoke.mjs` checks public routes, metadata, unknown slugs and retired admin/editor endpoints. [Latest local verification](../archive/2026-12-08-nextjs-migration.md) records passing automated checks and remaining visual/tooling limitations.
 
+Run `npm run links:check` against that production server to crawl reachable HTML links, local fragments, images/source sets, scripts, styles and CSS `url()` assets. It follows query-filter links and redirects, deduplicates requests and fails on missing destinations or unsuccessful checks. CI runs this local audit after building. Set `PORTFOLIO_TEST_ORIGIN` to check a different server.
+
+`npm run links:external` also checks external destinations from the rendered site and profile README with timed GET requests. It reports 404/410 as broken, and blocked requests, other errors or timeouts as unverified; both fail the audit until reviewed. External checks stay outside CI because third-party availability and bot restrictions are variable. These checks do not verify email delivery, client-only navigation, external application features or external fragment targets. The [January 1 link audit](../archive/2027-01-01-link-audit.md) records current results and launch limitations.
+
 ## Structure and content
 
 - `app/`: homepage, about, projects and project detail pages, engineering notes and article pages, contact, metadata, and 404.
