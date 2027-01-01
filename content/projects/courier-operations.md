@@ -1,13 +1,13 @@
 ---
-title: "Courier Operations Platform"
-summary: "A web system that runs courier work from client pickup to courier pay."
+title: "Logistics Operations Platform"
+summary: "The main system of a logistics company, from client pickup to courier pay."
 category: Enterprise web system
 classification: Professional
 disclosureApproved: true
 published: true
 featured: true
 order: 1
-role: "Main developer of the web system."
+role: "Solo developer, with a few contributions from others."
 stack:
   - "PHP"
   - "Laravel"
@@ -70,7 +70,9 @@ media:
 
 ## About this case study
 
-Built for a logistics company and shared in general terms. Names, client information and technical details that could identify the company or its systems are left out.
+The company's old system was no longer maintained and was failing. This one was built from scratch, following the stories of the people who use it every day.
+
+The work is shared in general terms. Names, client information and technical details that could identify the company or its systems are left out.
 
 ## Engineering highlights
 

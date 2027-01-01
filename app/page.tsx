@@ -17,7 +17,7 @@ export default function Home() {
         <div className="hero-copy">
           <h1>{profile.offer}</h1>
           <p className="hero-description">
-            I’m {profile.name}, a full-stack developer. {profile.statement}
+            I’m {profile.name}. {profile.statement}
           </p>
           <div className="actions">
             <Link className="button" href="/projects">

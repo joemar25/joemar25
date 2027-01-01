@@ -1,5 +1,5 @@
 ---
-title: "Courier Desktop App"
+title: "Logistics Desktop App"
 summary: "A Windows app for office staff to assign couriers, upload image batches and check records without internet."
 category: Desktop application
 classification: Professional
@@ -7,7 +7,7 @@ disclosureApproved: true
 published: true
 featured: true
 order: 3
-role: "Sole developer."
+role: "Solo developer."
 stack:
   - "C#"
   - ".NET"

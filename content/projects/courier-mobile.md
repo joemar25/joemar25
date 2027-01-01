@@ -7,7 +7,7 @@ disclosureApproved: true
 published: true
 featured: true
 order: 2
-role: "Sole developer."
+role: "Solo developer."
 stack:
   - "Flutter"
   - "Dart"
