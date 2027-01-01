@@ -315,3 +315,18 @@
     font-size: 24px;
   }
 }
+.article-body ul,
+.article-body ol {
+  margin: 16px 0 24px;
+  padding-left: 22px;
+}
+.article-body ul {
+  list-style: disc;
+}
+.article-body ol {
+  list-style: decimal;
+}
+.article-body li {
+  margin-bottom: 10px;
+  padding-left: 4px;
+}

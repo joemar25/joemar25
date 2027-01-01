@@ -70,7 +70,7 @@ media:
 
 ## About this case study
 
-The company's old system was no longer maintained and was failing. This one was built from scratch, following the stories of the people who use it every day.
+The company's old system was no longer maintained and was failing. This one was built from scratch, following the stories of the people who use it every day. [Read how it was rebuilt](/engineering/rebuilding-a-system-alone).
 
 The work is shared in general terms. Names, client information and technical details that could identify the company or its systems are left out.
 
