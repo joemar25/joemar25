@@ -20,10 +20,10 @@ export default function About() {
       </div>
       <section className="prose about-content">
         <p>
-          I work alone as the developer for a logistics company. The system they
-          had was failing and nobody was maintaining it. I started again from
-          scratch, followed the users’ stories and built the new one piece by
-          piece. It works much better than the one before.
+          I’m the sole developer at a logistics company. The system they had was
+          failing and nobody was maintaining it. I started again from scratch,
+          followed the users’ stories and built the new one piece by piece. It
+          works much better than the one before.
         </p>
         <p>
           Today it is four systems that work together: a{" "}

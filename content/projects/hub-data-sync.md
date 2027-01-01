@@ -7,7 +7,7 @@ disclosureApproved: true
 published: true
 featured: true
 order: 4
-role: "Solo developer."
+role: "Sole developer."
 stack:
   - "Rust"
   - "Tauri"

@@ -7,7 +7,7 @@ disclosureApproved: true
 published: true
 featured: true
 order: 1
-role: "Solo developer, with a few contributions from others."
+role: "Sole developer."
 stack:
   - "PHP"
   - "Laravel"
@@ -71,6 +71,8 @@ media:
 ## About this case study
 
 The company's old system was no longer maintained and was failing. This one was built from scratch, following the stories of the people who use it every day. [Read how it was rebuilt](/engineering/rebuilding-a-system-alone).
+
+Staff at the main office assign mail packs to couriers as dispatches. The mail packs then go out to each area for delivery. That is why courier assignment is at the center of the system.
 
 The work is shared in general terms. Names, client information and technical details that could identify the company or its systems are left out.
 

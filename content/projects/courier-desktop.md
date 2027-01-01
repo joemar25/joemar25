@@ -1,13 +1,13 @@
 ---
 title: "Logistics Desktop App"
-summary: "A Windows app for office staff to assign couriers, upload image batches and check records without internet."
+summary: "A Windows app for main office staff to assign mail packs to couriers, upload image batches and check records without internet."
 category: Desktop application
 classification: Professional
 disclosureApproved: true
 published: true
 featured: true
 order: 3
-role: "Solo developer."
+role: "Sole developer."
 stack:
   - "C#"
   - ".NET"

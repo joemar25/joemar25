@@ -3,7 +3,7 @@
 <h3 align="center">Full-Stack Software Engineer</h3>
 <p align="center">Web, mobile and desktop apps, and the data sync between them</p>
 
-<p align="center">I’m the solo full-stack developer at a logistics company. Their old system was no longer maintained, so I rebuilt it from scratch: web, mobile, desktop, and the sync that connects them.</p>
+<p align="center">I’m the sole full-stack developer at a logistics company. Their old system was no longer maintained, so I rebuilt it from scratch: web, mobile, desktop, and the sync that connects them.</p>
 <!-- END:introduction -->
 
 <p align="center">
