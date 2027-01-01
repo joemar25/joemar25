@@ -216,7 +216,10 @@ assert.ok(
   homepage.includes('aria-haspopup="menu"'),
   "Custom theme menu missing",
 );
-assert.equal((homepage.match(/class="project-card"/g) || []).length, 4);
+assert.equal(
+  (homepage.match(/class="project-card(?:\s[^"]*)?"/g) || []).length,
+  4,
+);
 const projectCount = readCollection("projects").length;
 for (const area of projectAreas) {
   const href = `/projects?area=${area.id}`;
@@ -294,12 +297,14 @@ console.log(
 );
 
 const evidencePage = await fetch(
-  new URL("/projects/portfolio-engineering", origin),
+  new URL("/projects/courier-operations", origin),
 ).then((response) => response.text());
 assert.ok(evidencePage.includes("A closer look"));
-assert.ok(evidencePage.includes("/projects/portfolio/content-and-resume.svg"));
+assert.ok(
+  evidencePage.includes("/projects/company-work/courier-operations-detail.svg"),
+);
 const diagram = await fetch(
-  new URL("/projects/portfolio/content-and-resume.svg", origin),
+  new URL("/projects/company-work/courier-operations-detail.svg", origin),
 );
 assert.equal(diagram.status, 200);
 assert.match(diagram.headers.get("content-type"), /image\/svg\+xml/);

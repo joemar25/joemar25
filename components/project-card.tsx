@@ -7,12 +7,17 @@ import { demoStatusLabel } from "@/lib/demo-status";
 export function ProjectCard({
   project,
   index,
+  layout = "card",
 }: {
   project: ContentEntry;
   index: number;
+  layout?: "card" | "row";
 }) {
   return (
-    <Link href={`/projects/${project.slug}`} className="project-card">
+    <Link
+      href={`/projects/${project.slug}`}
+      className={`project-card${layout === "row" ? " project-card-row" : ""}`}
+    >
       <div className="project-art" aria-hidden="true">
         {project.cover ? (
           <picture>
@@ -21,7 +26,11 @@ export function ProjectCard({
               src={project.cover.thumbnail ?? project.cover.src}
               alt=""
               fill
-              sizes="(max-width: 600px) 88vw, 30vw"
+              sizes={
+                layout === "row"
+                  ? "(max-width: 700px) 88vw, 44vw"
+                  : "(max-width: 600px) 88vw, 30vw"
+              }
               unoptimized={project.cover.type === "gif"}
             />
           </picture>
@@ -39,7 +48,8 @@ export function ProjectCard({
           {project.category}
         </p>
         <h3>
-          {project.title} <span aria-hidden="true">→</span>
+          {project.title}
+          {layout === "card" && <span aria-hidden="true">→</span>}
         </h3>
         <p>{project.summary}</p>
         {project.stack.length > 0 && (
@@ -53,6 +63,11 @@ export function ProjectCard({
           <p className="project-status">
             {demoStatusLabel(project.demoStatus, project.checked)}
           </p>
+        )}
+        {layout === "row" && (
+          <span className="project-card-cta">
+            Explore project <span aria-hidden="true">→</span>
+          </span>
         )}
       </div>
     </Link>

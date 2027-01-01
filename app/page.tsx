@@ -64,7 +64,7 @@ export default function Home() {
           </Link>
         ))}
       </nav>
-      <section className="section">
+      <section className="section selected-projects">
         <div className="section-heading">
           <div>
             <p className="eyebrow">A LOOK AT MY WORK</p>
@@ -76,9 +76,14 @@ export default function Home() {
             View all projects →
           </Link>
         </div>
-        <div className="project-grid">
+        <div className="selected-project-list">
           {projects.map((project, index) => (
-            <ProjectCard key={project.slug} project={project} index={index} />
+            <ProjectCard
+              key={project.slug}
+              project={project}
+              index={index}
+              layout="row"
+            />
           ))}
         </div>
       </section>

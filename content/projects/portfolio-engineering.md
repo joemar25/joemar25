@@ -20,7 +20,9 @@ capabilities:
   - Failure-path testing
   - AI-assisted implementation
 repository: "https://github.com/joemar25/joemar25"
-published: true
+# Hidden at the owner's request: this is the showcase itself, not a separate project.
+# Keep this case study and its implementation for future reference or reuse.
+published: false
 cover: &cover
   type: image
   approved: true

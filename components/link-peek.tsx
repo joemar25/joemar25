@@ -80,6 +80,7 @@ export function LinkPeek({ kind }: { kind: IconKind }) {
     const source = rope.current?.querySelector(".water-source");
     const ripple = rope.current?.querySelector(".water-ripple");
     const droplets = rope.current?.querySelectorAll(".water-droplet");
+    const radius = parseFloat(getComputedStyle(link).borderTopLeftRadius) || 0;
     function draw(time: number) {
       const box = element.getBoundingClientRect();
       const icon = tile.current?.getBoundingClientRect();
@@ -97,6 +98,7 @@ export function LinkPeek({ kind }: { kind: IconKind }) {
           y: icon.top + icon.height / 2 - box.top,
         },
         time,
+        radius,
       );
       strands?.forEach((strand) => strand.setAttribute("d", path));
       [source, ripple].forEach((circle) => {

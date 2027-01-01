@@ -1,5 +1,25 @@
 # Random downward swings and water tether — PORT-010
 
+## Header attachment correction
+
+Owner screenshot showed a gap between the Contact pill and water source. The
+source incorrectly used the 10px wave-clearance box as its attachment boundary.
+It now projects onto the actual rounded outline, using the link's computed
+corner radius, and joins a short outward lead to the cleared wave path. Theme
+colors, chase and navigation behavior are preserved.
+
+Design-critic source pass: compared the supplied screenshot with the geometry;
+checked the pill contour and separate wave clearance. Added a regression using
+the screenshot's pill dimensions. Source review completed; rendered
+desktop/mobile review pending. Existing browser limitation remains open.
+
+Correction verification: `node --test tests/link-water.test.mjs` passed 4/4;
+`npm test` passed 76/76; `npm run lint`, `npm run build` (36 pages),
+`npm run typecheck` and `npm run docs:check` (87 Markdown files) passed.
+`npm run format:check` retains the unrelated generated cache warning; focused
+changed-file formatting and `git diff --check` passed. Next: PORT-010 rendered
+attachment, motion and layout acceptance; no commit or deployment created.
+
 ## Current water refinement
 
 The owner's follow-up requested a tether that moves to a convenient attachment

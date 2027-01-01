@@ -1027,8 +1027,90 @@ h2 {
   display: block;
   min-width: 0;
 }
+.project-art > picture {
+  display: block;
+  position: absolute;
+  inset: 0;
+}
 .project-art img {
   object-fit: cover;
+}
+.selected-project-list {
+  display: grid;
+  gap: 0;
+}
+.project-card-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 64px);
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+}
+.project-card-row:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.project-card-row .card-copy {
+  padding: 12px 0;
+}
+.project-card-row .card-copy h3 {
+  font-size: clamp(25px, 2.8vw, 36px);
+  line-height: 1.15;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+  text-wrap: balance;
+}
+.project-card-row .card-copy > p:not(.eyebrow) {
+  font-size: 15px;
+  color: var(--muted);
+  max-width: 42ch;
+}
+.project-card-row .card-copy .eyebrow {
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+.project-card-row .card-stack {
+  gap: 4px 14px;
+  margin-top: 20px;
+}
+.project-card-row .card-stack li {
+  border: 0;
+  padding: 0;
+}
+.project-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.project-card-row:is(:hover, :focus-visible) .project-card-cta {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+@media (max-width: 700px) {
+  .selected-projects .section-heading {
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 8px 24px;
+  }
+  .selected-projects .section-heading > .text-link {
+    padding-top: 0;
+    font-size: 13px;
+  }
+  .project-card-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 28px 0;
+  }
+  .project-card-row .card-copy {
+    padding: 0;
+  }
+  .project-card-cta {
+    margin-top: 20px;
+  }
 }
 .card-copy > p {
   line-height: 1.7;

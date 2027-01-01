@@ -8,23 +8,23 @@ test("water source slides to the nearest edge or corner as the icon moves", () =
   for (const [end, expected] of [
     [
       { x: 160, y: 40 },
-      { x: 160, y: 90 },
+      { x: 160, y: 100 },
     ],
     [
       { x: 160, y: 220 },
-      { x: 160, y: 160 },
+      { x: 160, y: 150 },
     ],
     [
       { x: 30, y: 120 },
-      { x: 90, y: 120 },
+      { x: 100, y: 120 },
     ],
     [
       { x: 300, y: 120 },
-      { x: 230, y: 120 },
+      { x: 220, y: 120 },
     ],
     [
       { x: 300, y: 220 },
-      { x: 230, y: 160 },
+      { x: 220, y: 150 },
     ],
   ]) {
     const { start, points } = waterTether(label, end, 0);
@@ -37,10 +37,10 @@ test("water source slides to the nearest edge or corner as the icon moves", () =
 test("the smoothed water stream clears the label throughout a full orbit", () => {
   function outside(point) {
     assert.ok(
-      point.x <= label.left - 4 ||
-        point.x >= label.right + 4 ||
-        point.y <= label.top - 4 ||
-        point.y >= label.bottom + 4,
+      point.x <= label.left ||
+        point.x >= label.right ||
+        point.y <= label.top ||
+        point.y >= label.bottom,
       `Stream entered the label clearance: ${JSON.stringify(point)}`,
     );
   }
@@ -93,5 +93,22 @@ test("water ripples change over time, with finite geometry at zero length", () =
   );
   const still = waterTether(label, { x: 230, y: 120 }, 500);
   assert.doesNotMatch(still.path, /NaN|Infinity/);
-  assert.ok(still.points.every((point) => point.x === 230 && point.y === 120));
+  assert.deepEqual(still.start, { x: 220, y: 120 });
+  assert.ok(
+    still.points.slice(1).every((point) => point.x === 230 && point.y === 120),
+  );
+});
+
+test("the header tether meets the visible pill outline rather than its empty corner", () => {
+  const pill = { left: 92, top: 14, right: 200, bottom: 57 };
+  const end = { x: 55, y: 140 };
+  const { start, path } = waterTether(pill, end, 0, 999);
+  const radius = (pill.bottom - pill.top) / 2;
+  const center = { x: pill.left + radius, y: (pill.top + pill.bottom) / 2 };
+  assert.ok(
+    Math.abs(Math.hypot(start.x - center.x, start.y - center.y) - radius) <
+      0.001,
+  );
+  assert.ok(start.x > pill.left && start.y < pill.bottom);
+  assert.ok(path.startsWith(`M${start.x.toFixed(2)} ${start.y.toFixed(2)}L`));
 });
