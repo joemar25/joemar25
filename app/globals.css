@@ -1350,6 +1350,55 @@ picture:has(> img[data-loading])::before {
 .toolbox-list img {
   object-fit: contain;
 }
+.tools-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.tools-toggle svg {
+  display: block;
+  flex-shrink: 0;
+  transition: transform 320ms ease;
+}
+.tools-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    grid-template-rows 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms ease,
+    visibility 360ms;
+}
+.tools-panel-content {
+  min-height: 0;
+  overflow: hidden;
+}
+.tools-disclosure[data-expanded="true"] .tools-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+}
+.tools-disclosure[data-expanded="true"] .tools-toggle svg {
+  transform: rotate(180deg);
+}
+.tools-disclosure[data-expanded="true"] .skills-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tools-panel,
+  .tools-toggle svg {
+    transition: none;
+  }
+}
 .project-facts,
 .project-media,
 .project-metrics {

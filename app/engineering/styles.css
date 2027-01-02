@@ -84,30 +84,26 @@
   letter-spacing: 0.7px;
 }
 .note-card-mark {
-  position: relative;
+  --mark-size: 80px;
+  justify-self: center;
+  width: var(--mark-size);
   display: grid;
   place-items: center;
-  font:
-    72px/1 ui-monospace,
-    monospace;
   color: var(--brand);
-  min-height: 150px;
-  margin: 20px 0;
+  min-height: 112px;
+  margin: 16px 0 24px;
 }
-.note-card-mark::before {
-  content: "";
-  width: 112px;
-  height: 112px;
-  border-radius: 50%;
-  position: absolute;
-  border: 1px dashed var(--line);
+.note-card-mark svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
-.note-card-mark > span {
-  position: absolute;
-  top: 12px;
-  right: 14px;
-  font-size: 24px;
-  color: var(--ink);
+.note-mark-detail {
+  opacity: 0.5;
 }
 .note-category {
   display: inline-block;
@@ -161,15 +157,9 @@
   margin-bottom: 24px;
 }
 .note-card-featured .note-card-mark {
-  min-height: 200px;
-  font-size: 100px;
+  --mark-size: 128px;
+  min-height: 180px;
   color: var(--ink);
-}
-.note-card-featured .note-card-mark::before {
-  width: 180px;
-  height: 180px;
-  border-color: var(--ink);
-  opacity: 0.3;
 }
 .note-card-featured h3 {
   font-size: clamp(28px, 3vw, 40px);
@@ -235,12 +225,8 @@
   border-top: 1px solid var(--line);
 }
 .related-notes .note-card-mark {
-  min-height: 100px;
-  font-size: 56px;
-}
-.related-notes .note-card-mark::before {
-  height: 80px;
-  width: 80px;
+  --mark-size: 64px;
+  min-height: 88px;
 }
 .article-contact {
   display: flex;
@@ -257,27 +243,25 @@
   letter-spacing: -0.5px;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .note-card,
-  .note-card-action > span,
-  .note-card-mark {
+  .note-card-action > span {
+    transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .note-card {
     transition:
-      transform 200ms ease,
+      transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
       border-color 200ms ease;
   }
   @media (hover: hover) {
     .note-card:hover {
-      transform: translateY(-4px);
+      transform: translateY(-2px);
       border-color: var(--brand);
     }
-    .note-card:hover .note-card-mark {
-      transform: rotate(-6deg);
-    }
     .note-card:hover .note-card-action > span {
-      transform: translate(3px, -3px);
+      transform: translateX(3px);
     }
   }
   .note-card:focus-visible .note-card-action > span {
-    transform: translate(3px, -3px);
+    transform: translateX(3px);
   }
 }
 @media (max-width: 700px) {
@@ -301,12 +285,8 @@
     margin-bottom: 0;
   }
   .note-card-featured .note-card-mark {
-    min-height: 140px;
-    font-size: 76px;
-  }
-  .note-card-featured .note-card-mark::before {
-    width: 112px;
-    height: 112px;
+    --mark-size: 80px;
+    min-height: 112px;
   }
   .engineering-invitation .button {
     margin-left: 0;

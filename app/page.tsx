@@ -4,6 +4,8 @@ import { readCollection } from "@/lib/content.mjs";
 import { profile } from "@/lib/profile.mjs";
 import { ProjectCard } from "@/components/project-card";
 import { SkillList } from "@/components/skill-list";
+import { ToolsDisclosure } from "@/components/tools-disclosure";
+import { Toolbox } from "@/components/toolbox";
 import { ConnectedSystems } from "@/components/connected-systems";
 import { publishedAreas } from "@/lib/project-areas.mjs";
 import { resumeDownloadEnabled } from "@/lib/resume-server";
@@ -72,8 +74,9 @@ export default function Home() {
         </ul>
       </section>
       <section className="section skills-section">
-        <h2>Tools I use</h2>
-        <SkillList skills={profile.skills} />
+        <ToolsDisclosure preview={<SkillList skills={profile.skills} />}>
+          <Toolbox compact />
+        </ToolsDisclosure>
       </section>
       <section className="contact-band">
         <h2>Hiring, or have a project?</h2>
