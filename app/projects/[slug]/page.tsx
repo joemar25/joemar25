@@ -74,9 +74,10 @@ export default async function Project({
           {project.demo && (
             <p className="project-status">
               {demoStatusLabel(project.demoStatus, project.checked)}.{" "}
-              {project.demoStatus === "reachable"
-                ? "The page loaded; sign-in and full features were not tested."
-                : "It did not respond when last checked and may need time to start."}
+              {project.demoNote ??
+                (project.demoStatus === "reachable"
+                  ? "The page loaded; sign-in and full features were not tested."
+                  : "It did not respond when last checked and may need time to start.")}
             </p>
           )}
         </div>

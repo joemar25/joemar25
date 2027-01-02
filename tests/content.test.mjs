@@ -81,6 +81,7 @@ test("demo links reject unsafe URLs and incomplete availability evidence", () =>
     demo.replace("https://example.com/", "http://example.com/"),
     demo.replace("https://example.com/", "https://user:secret@example.com/"),
     demo.replace("reachable", "working"),
+    demo + "demoNote: 5\n",
     demo.replace("checked: '2026-12-08'\n", ""),
     demo.replace("demo: https://example.com/\n", ""),
   ]) {

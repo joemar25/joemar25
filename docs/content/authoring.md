@@ -69,6 +69,7 @@ Create original/synthetic or approved anonymized assets in `public/projects/<slu
 | ------------------- | -------------------------------------------------------------------------------------------------------- |
 | `cover`             | Approved image/GIF/diagram object; animated covers require a static `thumbnail`                          |
 | `media: image`      | Screenshot, optional thumbnail; opens to fill the screen                                                 |
+| `demoNote`          | Optional sentence under a demo link, only for what was really tried on the live demo                     |
 | `media: gif`        | Animation behind a user-controlled disclosure                                                            |
 | `media: diagram`    | Architecture/workflow illustration; opens to fill the screen                                             |
 | `media: comparison` | Before/after images using `src`, `after`, and `afterAlt`                                                 |

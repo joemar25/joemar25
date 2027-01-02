@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1368" viewBox="0 0 360 684" role="img" aria-labelledby="title">
+<title id="title">How every follower is read, even with thousands of accounts</title>
+<rect width="360" height="684" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="14" y="33" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">Get every page</text>
+<rect x="14" y="46" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="72" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. First page</text>
+<text x="94" y="94" font-size="14" fill="#c7bbd1" text-anchor="middle">read 100</text>
+<text x="94" y="112" font-size="14" fill="#c7bbd1" text-anchor="middle">accounts</text>
+<rect x="186" y="46" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="72" font-size="14" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Last page number</text>
+<text x="266" y="94" font-size="14" fill="#c7bbd1" text-anchor="middle">GitHub sends it</text>
+<text x="266" y="112" font-size="14" fill="#c7bbd1" text-anchor="middle">with the first page</text>
+<rect x="14" y="138" width="160" height="80" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="94" y="164" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Other pages</text>
+<text x="94" y="186" font-size="14" fill="#c7bbd1" text-anchor="middle">requested at the</text>
+<text x="94" y="204" font-size="14" fill="#c7bbd1" text-anchor="middle">same time</text>
+<rect x="186" y="138" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="164" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">4. One list</text>
+<text x="266" y="186" font-size="14" fill="#c7bbd1" text-anchor="middle">pages joined</text>
+<text x="266" y="204" font-size="14" fill="#c7bbd1" text-anchor="middle">in order</text>
+<text x="14" y="255" font-size="16" fill="#f6a1d5" text-anchor="start" font-weight="bold">When a later page fails</text>
+<rect x="14" y="268" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="294" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Try again</text>
+<text x="94" y="316" font-size="14" fill="#c7bbd1" text-anchor="middle">after 1 second</text>
+<rect x="186" y="268" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="294" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. Try again</text>
+<text x="266" y="316" font-size="14" fill="#c7bbd1" text-anchor="middle">after 2 seconds</text>
+<rect x="14" y="360" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="386" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Try again</text>
+<text x="94" y="408" font-size="14" fill="#c7bbd1" text-anchor="middle">after 4 seconds</text>
+<rect x="186" y="360" width="160" height="80" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="266" y="386" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">4. Stop</text>
+<text x="266" y="408" font-size="14" fill="#c7bbd1" text-anchor="middle">and report</text>
+<text x="266" y="426" font-size="14" fill="#c7bbd1" text-anchor="middle">the error</text>
+<text x="14" y="477" font-size="16" fill="#f6a1d5" text-anchor="start" font-weight="bold">When trying again would not help</text>
+<rect x="14" y="490" width="160" height="80" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="94" y="516" font-size="14" fill="#faf3fa" text-anchor="middle" font-weight="bold">Sign-in expired</text>
+<text x="94" y="538" font-size="14" fill="#c7bbd1" text-anchor="middle">stops at once</text>
+<rect x="186" y="490" width="160" height="80" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="266" y="516" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Limit reached</text>
+<text x="266" y="538" font-size="14" fill="#c7bbd1" text-anchor="middle">GitHub's request</text>
+<text x="266" y="556" font-size="14" fill="#c7bbd1" text-anchor="middle">limit stops at once</text>
+<rect x="14" y="582" width="332" height="80" rx="9" fill="#332345" stroke="#f6a1d5" stroke-width="2"/>
+<text x="180" y="608" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Unfollow failed</text>
+<text x="180" y="630" font-size="14" fill="#c7bbd1" text-anchor="middle">shows a message and</text>
+<text x="180" y="648" font-size="14" fill="#c7bbd1" text-anchor="middle">reloads the list</text>
+</g>
+</svg>

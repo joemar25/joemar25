@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1812" viewBox="0 0 360 906" role="img" aria-labelledby="title">
+<title id="title">Sign in, read both lists, compare them, and unfollow when you choose</title>
+<rect width="360" height="906" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="14" y="33" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">1. Sign in</text>
+<rect x="14" y="46" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="72" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Visitor</text>
+<text x="94" y="94" font-size="14" fill="#c7bbd1" text-anchor="middle">clicks Continue</text>
+<text x="94" y="112" font-size="14" fill="#c7bbd1" text-anchor="middle">with GitHub</text>
+<rect x="186" y="46" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="72" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. GitHub</text>
+<text x="266" y="94" font-size="14" fill="#c7bbd1" text-anchor="middle">asks you to allow</text>
+<text x="266" y="112" font-size="14" fill="#c7bbd1" text-anchor="middle">profile, follow access</text>
+<rect x="14" y="138" width="332" height="80" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="180" y="164" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Encrypted cookie</text>
+<text x="180" y="186" font-size="14" fill="#c7bbd1" text-anchor="middle">keeps the session,</text>
+<text x="180" y="204" font-size="14" fill="#c7bbd1" text-anchor="middle">no database</text>
+<text x="14" y="255" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">2. Read both lists</text>
+<rect x="14" y="268" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="294" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. Dashboard</text>
+<text x="94" y="316" font-size="14" fill="#c7bbd1" text-anchor="middle">asks for followers</text>
+<text x="94" y="334" font-size="14" fill="#c7bbd1" text-anchor="middle">and following</text>
+<rect x="186" y="268" width="160" height="80" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="266" y="294" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. App server</text>
+<text x="266" y="316" font-size="14" fill="#c7bbd1" text-anchor="middle">uses your session</text>
+<text x="266" y="334" font-size="14" fill="#c7bbd1" text-anchor="middle">to ask GitHub</text>
+<rect x="14" y="360" width="332" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="180" y="386" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. GitHub API</text>
+<text x="180" y="408" font-size="14" fill="#c7bbd1" text-anchor="middle">sends up to 100</text>
+<text x="180" y="426" font-size="14" fill="#c7bbd1" text-anchor="middle">people per page</text>
+<text x="14" y="477" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">3. Compare</text>
+<rect x="14" y="490" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="516" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Followers</text>
+<text x="94" y="538" font-size="14" fill="#c7bbd1" text-anchor="middle">everyone who</text>
+<text x="94" y="556" font-size="14" fill="#c7bbd1" text-anchor="middle">follows you</text>
+<rect x="186" y="490" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="516" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Following</text>
+<text x="266" y="538" font-size="14" fill="#c7bbd1" text-anchor="middle">everyone you</text>
+<text x="266" y="556" font-size="14" fill="#c7bbd1" text-anchor="middle">follow</text>
+<rect x="14" y="582" width="332" height="80" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="180" y="608" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">Two lists</text>
+<text x="180" y="630" font-size="14" fill="#c7bbd1" text-anchor="middle">not following back,</text>
+<text x="180" y="648" font-size="14" fill="#c7bbd1" text-anchor="middle">and mutual</text>
+<text x="14" y="699" font-size="16" fill="#65e0df" text-anchor="start" font-weight="bold">4. Unfollow</text>
+<rect x="14" y="712" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="94" y="738" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">1. You click</text>
+<text x="94" y="760" font-size="14" fill="#c7bbd1" text-anchor="middle">one person</text>
+<text x="94" y="778" font-size="14" fill="#c7bbd1" text-anchor="middle">at a time</text>
+<rect x="186" y="712" width="160" height="80" rx="9" fill="#332345" stroke="#8c668c" stroke-width="2"/>
+<text x="266" y="738" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">2. App server</text>
+<text x="266" y="760" font-size="14" fill="#c7bbd1" text-anchor="middle">asks GitHub</text>
+<text x="266" y="778" font-size="14" fill="#c7bbd1" text-anchor="middle">to unfollow</text>
+<rect x="14" y="804" width="332" height="80" rx="9" fill="#1c444c" stroke="#65e0df" stroke-width="2"/>
+<text x="180" y="830" font-size="15.5" fill="#faf3fa" text-anchor="middle" font-weight="bold">3. Confirmation</text>
+<text x="180" y="852" font-size="14" fill="#c7bbd1" text-anchor="middle">the list and totals</text>
+<text x="180" y="870" font-size="14" fill="#c7bbd1" text-anchor="middle">update at once</text>
+</g>
+</svg>

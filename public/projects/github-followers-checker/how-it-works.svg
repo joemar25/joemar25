@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1128" viewBox="0 0 800 564" role="img" aria-labelledby="title">
+<title id="title">Sign in, read both lists, compare them, and unfollow when you choose</title>
+<rect width="800" height="564" fill="#241b35"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="40" font-size="18" fill="#65e0df" text-anchor="start" font-weight="bold">1. Sign in</text>
+<rect x="32" y="54" width="225.33333333333334" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="144.66666666666669" y="83" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Visitor</text>
+<text x="144.66666666666669" y="106" font-size="14" fill="#c7bbd1" text-anchor="middle">clicks Continue</text>
+<text x="144.66666666666669" y="124" font-size="14" fill="#c7bbd1" text-anchor="middle">with GitHub</text>
+<path d="M262.33333333333337 96h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="287.33333333333337" y="54" width="225.33333333333334" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="400.00000000000006" y="83" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">GitHub</text>
+<text x="400.00000000000006" y="106" font-size="14" fill="#c7bbd1" text-anchor="middle">asks you to allow</text>
+<text x="400.00000000000006" y="124" font-size="14" fill="#c7bbd1" text-anchor="middle">profile, follow access</text>
+<path d="M517.6666666666667 96h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="542.6666666666667" y="54" width="225.33333333333334" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="655.3333333333334" y="83" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Encrypted cookie</text>
+<text x="655.3333333333334" y="106" font-size="14" fill="#c7bbd1" text-anchor="middle">keeps the session,</text>
+<text x="655.3333333333334" y="124" font-size="14" fill="#c7bbd1" text-anchor="middle">no database</text>
+<text x="32" y="174" font-size="18" fill="#65e0df" text-anchor="start" font-weight="bold">2. Read both lists</text>
+<rect x="32" y="188" width="225.33333333333334" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="144.66666666666669" y="217" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Dashboard</text>
+<text x="144.66666666666669" y="240" font-size="14" fill="#c7bbd1" text-anchor="middle">asks for followers</text>
+<text x="144.66666666666669" y="258" font-size="14" fill="#c7bbd1" text-anchor="middle">and following</text>
+<path d="M262.33333333333337 230h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="287.33333333333337" y="188" width="225.33333333333334" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="400.00000000000006" y="217" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">App server</text>
+<text x="400.00000000000006" y="240" font-size="14" fill="#c7bbd1" text-anchor="middle">uses your session</text>
+<text x="400.00000000000006" y="258" font-size="14" fill="#c7bbd1" text-anchor="middle">to ask GitHub</text>
+<path d="M517.6666666666667 230h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="542.6666666666667" y="188" width="225.33333333333334" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="655.3333333333334" y="217" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">GitHub API</text>
+<text x="655.3333333333334" y="240" font-size="14" fill="#c7bbd1" text-anchor="middle">sends up to 100</text>
+<text x="655.3333333333334" y="258" font-size="14" fill="#c7bbd1" text-anchor="middle">people per page</text>
+<text x="32" y="308" font-size="18" fill="#65e0df" text-anchor="start" font-weight="bold">3. Compare</text>
+<rect x="32" y="322" width="225.33333333333334" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="144.66666666666669" y="351" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Followers</text>
+<text x="144.66666666666669" y="374" font-size="14" fill="#c7bbd1" text-anchor="middle">everyone who</text>
+<text x="144.66666666666669" y="392" font-size="14" fill="#c7bbd1" text-anchor="middle">follows you</text>
+<rect x="287.33333333333337" y="322" width="225.33333333333334" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="400.00000000000006" y="351" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Following</text>
+<text x="400.00000000000006" y="374" font-size="14" fill="#c7bbd1" text-anchor="middle">everyone you</text>
+<text x="400.00000000000006" y="392" font-size="14" fill="#c7bbd1" text-anchor="middle">follow</text>
+<path d="M517.6666666666667 364h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="542.6666666666667" y="322" width="225.33333333333334" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="655.3333333333334" y="351" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Two lists</text>
+<text x="655.3333333333334" y="374" font-size="14" fill="#c7bbd1" text-anchor="middle">not following back,</text>
+<text x="655.3333333333334" y="392" font-size="14" fill="#c7bbd1" text-anchor="middle">and mutual</text>
+<text x="32" y="442" font-size="18" fill="#65e0df" text-anchor="start" font-weight="bold">4. Unfollow</text>
+<rect x="32" y="456" width="225.33333333333334" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="144.66666666666669" y="485" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">You click</text>
+<text x="144.66666666666669" y="508" font-size="14" fill="#c7bbd1" text-anchor="middle">one person</text>
+<text x="144.66666666666669" y="526" font-size="14" fill="#c7bbd1" text-anchor="middle">at a time</text>
+<path d="M262.33333333333337 498h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="287.33333333333337" y="456" width="225.33333333333334" height="84" rx="10" fill="#332345" stroke="#8c668c" stroke-width="2.5"/>
+<text x="400.00000000000006" y="485" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">App server</text>
+<text x="400.00000000000006" y="508" font-size="14" fill="#c7bbd1" text-anchor="middle">asks GitHub</text>
+<text x="400.00000000000006" y="526" font-size="14" fill="#c7bbd1" text-anchor="middle">to unfollow</text>
+<path d="M517.6666666666667 498h20m-8-7 8 7-8 7" fill="none" stroke="#65e0df" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="542.6666666666667" y="456" width="225.33333333333334" height="84" rx="10" fill="#1c444c" stroke="#65e0df" stroke-width="2.5"/>
+<text x="655.3333333333334" y="485" font-size="17" fill="#faf3fa" text-anchor="middle" font-weight="bold">Confirmation</text>
+<text x="655.3333333333334" y="508" font-size="14" fill="#c7bbd1" text-anchor="middle">the list and totals</text>
+<text x="655.3333333333334" y="526" font-size="14" fill="#c7bbd1" text-anchor="middle">update at once</text>
+</g>
+</svg>
