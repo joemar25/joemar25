@@ -1,11 +1,11 @@
 ---
 title: GitHub Followers Checker
-summary: A Next.js application for exploring GitHub follower relationships.
+summary: See who does not follow you back on GitHub, and unfollow them from the same page.
 category: Web application
 repository: "https://github.com/joemar25/github-followers-checker"
 demo: "https://github-followers-checker.vercel.app/"
 demoStatus: reachable
-checked: "2026-12-26"
+checked: "2027-01-02"
 published: true
 classification: Personal
 stack:
@@ -18,18 +18,40 @@ capabilities:
   - OAuth account integration
   - Paginated API retrieval
   - Retry handling
-cover: &cover
+cover:
   type: image
   approved: true
-  title: "GitConnect sign-in page"
-  description: "The public landing page that comes before GitHub sign-in."
-  src: /projects/github-followers-checker/home.webp
-  alt: "GitConnect landing page reading Find out who unfollowed you on GitHub, beside a Continue with GitHub panel."
+  title: "Dashboard"
+  description: "Your totals, who does not follow you back, and who does. You can unfollow someone without leaving the page."
+  src: /projects/github-followers-checker/dashboard.webp
+  thumbnail: /projects/github-followers-checker/dashboard-card.webp
+  alt: "Dashboard with four totals, a Not Following Back list with Unfollow buttons, a Mutual Follows list and a message confirming an unfollow."
   width: 1600
-  height: 1000
-  caption: "Captured from the public demo on December 26, 2026. No account was connected."
+  height: 927
+  caption: "My own account on January 2, 2027. Other people's names and photos are blurred."
 media:
-  - *cover
+  - type: image
+    approved: true
+    title: "Dashboard"
+    description: "Your totals, who does not follow you back, and who does. You can unfollow someone without leaving the page."
+    src: /projects/github-followers-checker/dashboard.webp
+    narrow:
+      src: /projects/github-followers-checker/dashboard-phone.webp
+      width: 620
+      height: 542
+    alt: "Dashboard with four totals, a Not Following Back list with Unfollow buttons, a Mutual Follows list and a message confirming an unfollow."
+    width: 1600
+    height: 927
+    caption: "My own account on January 2, 2027. Other people's names and photos are blurred."
+  - type: image
+    approved: true
+    title: "GitConnect sign-in page"
+    description: "The public landing page that comes before GitHub sign-in."
+    src: /projects/github-followers-checker/home.webp
+    alt: "GitConnect landing page reading Find out who unfollowed you on GitHub, beside a Continue with GitHub panel."
+    width: 1600
+    height: 1000
+    caption: "Captured from the public demo on December 26, 2026. No account was connected."
 brief:
   purpose: "See who does not follow you back on GitHub."
   approach: "Sign in with GitHub and it reads both of your lists page by page, then compares them."
@@ -46,7 +68,7 @@ Fetching every page matters when an account has more followers than a single API
 
 ## Verification and limits
 
-The landing page responded. Authentication, account actions, caching/privacy behavior, and end-to-end results were not exercised. No production impact or performance improvement is claimed.
+On January 2, 2027 I used the live app with my own account: sign-in worked, both lists loaded and an unfollow was confirmed. Caching, privacy behavior and GitHub rate limits were not tested. No production impact or performance improvement is claimed.
 
 ## Source evidence
 
