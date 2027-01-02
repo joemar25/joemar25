@@ -28,6 +28,12 @@ The owner reported missing screenshots. The gallery had only the original settin
 
 Overview and example were captured from starter commit `eff86be`; preferences from `5da2ce7`, the pushed dropdown alignment fix. Both were temporary local runs. The starter's 4 Django and 4 JavaScript tests passed.
 
+## Picture viewer, all projects — January 2, 2027
+
+The owner asked to replace the full-size text link with an icon on the picture, and to open the picture large with animation. `components/zoomable-image.tsx` opens a native dialog; the picture grows from its place to 96% of the screen width or 90% of its height, whichever comes first. The trigger stays a link so grabbing a picture still scrolls the page and Ctrl-click still opens the file.
+
+Design-critic pass in local Chrome (1920, 1440, 1280 and 390 px, both themes, reduced motion): open, Esc, close button, click to close, keyboard open, interrupted animation, focus return, no scrolling behind, grab-scroll from a picture, no sideways overflow and no console errors. Finding fixed: pale pictures blended into the light theme, so the backdrop is dark in both themes. Safari and Firefox were not tested.
+
 ## Remaining scope
 
 Next task: PORT-008 — rendered desktop/mobile review of this presentation when browser attachment works, plus the existing selected-public-project source/history, attribution and runtime acceptance. PORT-010 retains the launch/metadata/formatting limitations. The owner approved publishing this change to `main` later on January 2, 2027.

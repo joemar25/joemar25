@@ -3,6 +3,7 @@ import { LoadingImage } from "@/components/loading-image";
 import { NarrowSource } from "@/components/narrow-source";
 import type { ProjectMedia as Media } from "@/lib/project-details.mjs";
 import { ProjectEmbed } from "@/components/project-embed";
+import { ZoomableImage } from "@/components/zoomable-image";
 
 function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
   const src = after ? item.after! : item.src;
@@ -14,18 +15,25 @@ function FullImage({ item, after = false }: { item: Media; after?: boolean }) {
     sizes: "(max-width: 850px) 88vw, 750px",
     unoptimized: item.type === "gif",
   };
+  const narrow = after ? undefined : item.narrow;
   return (
-    <ResourceLink className="media-image-link" href={src}>
+    <ZoomableImage
+      href={src}
+      title={item.title}
+      ratio={image.width / image.height}
+      narrowRatio={narrow && narrow.width / narrow.height}
+      large={
+        <picture>
+          <NarrowSource narrow={narrow} sizes="96vw" />
+          <LoadingImage {...image} src={src} alt={image.alt} sizes="96vw" />
+        </picture>
+      }
+    >
       <picture>
-        <NarrowSource narrow={item.narrow} sizes={image.sizes} />
+        <NarrowSource narrow={narrow} sizes={image.sizes} />
         <LoadingImage {...image} alt={image.alt} />
       </picture>
-      <span className="text-link">
-        Open{" "}
-        {after ? "after" : item.type === "comparison" ? "before" : "full-size"}{" "}
-        image →
-      </span>
-    </ResourceLink>
+    </ZoomableImage>
   );
 }
 

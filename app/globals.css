@@ -1173,6 +1173,8 @@ h2 {
 }
 .media-image-link {
   display: block;
+  position: relative;
+  cursor: zoom-in;
 }
 .media-image-link picture {
   display: block;
@@ -1211,10 +1213,81 @@ picture:has(> img[data-loading])::before {
     transform: translateX(100%);
   }
 }
-.media-image-link .text-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+.media-zoom-icon,
+.lightbox-close {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+}
+.media-zoom-icon {
+  right: 12px;
+  bottom: 12px;
+  transition: scale 180ms ease;
+}
+.media-zoom-icon svg,
+.lightbox-close svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (hover: hover) {
+  .media-image-link:hover .media-zoom-icon {
+    scale: 1.12;
+  }
+}
+.lightbox {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: rgb(10 8 16 / 88%);
+  overscroll-behavior: contain;
+  cursor: zoom-out;
+}
+.lightbox[open] {
+  display: grid;
+  place-items: center;
+}
+.lightbox::backdrop {
+  background: none;
+}
+/* As large as the screen allows, without changing the picture's shape. */
+.lightbox-frame {
+  width: min(96vw, 90dvh * var(--ratio));
+  aspect-ratio: var(--ratio);
+  border-radius: 6px;
+  background: var(--art-bg) 0 0 / 100% 100%;
+  transform-origin: 0 0;
+  overflow: hidden;
+}
+.lightbox .lightbox-frame picture {
+  display: block;
+  position: relative;
+  height: 100%;
+  background: none;
+}
+@media (max-width: 600px) {
+  .lightbox-frame {
+    width: min(96vw, 90dvh * var(--narrow-ratio));
+    aspect-ratio: var(--narrow-ratio);
+  }
+}
+.lightbox-close {
+  top: 12px;
+  right: 12px;
+  cursor: pointer;
 }
 .media-comparison {
   display: grid;

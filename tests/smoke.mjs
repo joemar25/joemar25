@@ -305,6 +305,8 @@ assert.ok(evidencePage.includes("A closer look"));
 assert.ok(
   evidencePage.includes("/projects/company-work/courier-operations-detail.svg"),
 );
+assert.match(evidencePage, /<dialog[^>]*class="lightbox"/);
+assert.ok(!evidencePage.includes("full-size"));
 const diagram = await fetch(
   new URL("/projects/company-work/courier-operations-detail.svg", origin),
 );

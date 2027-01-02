@@ -68,9 +68,9 @@ Create original/synthetic or approved anonymized assets in `public/projects/<slu
 | Field/type          | Supported content                                                                                        |
 | ------------------- | -------------------------------------------------------------------------------------------------------- |
 | `cover`             | Approved image/GIF/diagram object; animated covers require a static `thumbnail`                          |
-| `media: image`      | Screenshot, optional thumbnail, full-size original link                                                  |
+| `media: image`      | Screenshot, optional thumbnail; opens to fill the screen                                                 |
 | `media: gif`        | Animation behind a user-controlled disclosure                                                            |
-| `media: diagram`    | Architecture/workflow illustration and full-size link                                                    |
+| `media: diagram`    | Architecture/workflow illustration; opens to fill the screen                                             |
 | `media: comparison` | Before/after images using `src`, `after`, and `afterAlt`                                                 |
 | `media: video`      | MP4/WebM, controls, muted, no autoplay, optional poster; captions or text transcript required            |
 | `media: embed`      | Exact YouTube privacy-enhanced `/embed/<id>` or Vimeo `/video/<id>` URL; iframe loads only after a click |
