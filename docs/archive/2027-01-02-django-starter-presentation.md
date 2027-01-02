@@ -22,6 +22,12 @@ Task: [PORT-008](../BACKLOG.md). The owner asked for a better representation of 
 - Source critic: the existing card supports wrapping and uses a zero minimum width; the label uses the same text treatment as other categories. Removed repetitive historical wording from the brief and caption. Original assets and full-size-image access remain intact. No new controls, motion or focus-order changes.
 - Browser attachment was attempted through the browser skill and rejected with a network-policy requirement. No rendered screenshots, responsive measurements or keyboard-interaction acceptance are claimed. **Source review completed; rendered desktop/mobile review pending.**
 
+## Screenshot follow-up — January 2, 2027
+
+The owner reported missing screenshots. The gallery had only the original settings panel while the starter now has three pages. Added desktop and phone captures of the overview, example and preferences pages (light and dark), and a new card image. The original panel stays as the last gallery image. Captions and text say the current look was refreshed with AI help; the category still describes the original work.
+
+Overview and example were captured from starter commit `eff86be`; preferences from `5da2ce7`, the pushed dropdown alignment fix. Both were temporary local runs. The starter's 4 Django and 4 JavaScript tests passed.
+
 ## Remaining scope
 
 Next task: PORT-008 — rendered desktop/mobile review of this presentation when browser attachment works, plus the existing selected-public-project source/history, attribution and runtime acceptance. PORT-010 retains the launch/metadata/formatting limitations. The owner approved publishing this change to `main` later on January 2, 2027.

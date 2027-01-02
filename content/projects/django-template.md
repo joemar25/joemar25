@@ -20,18 +20,70 @@ published: true
 cover:
   type: image
   approved: true
-  title: "The original display-settings interface"
-  description: "One panel groups the template's theme, font, text-size and contrast controls."
-  src: /projects/django-template/settings.webp
-  alt: "Django template page with its settings panel open, showing font type, contrast, font size and theme controls."
+  title: "Overview page"
+  description: "The starting page explains what the starter gives you."
+  src: /projects/django-template/overview.webp
+  alt: "Starter overview page with a heading, two links and a sample project card."
   width: 1600
   height: 1000
-  caption: "Captured on December 26, 2026 from a local run of the public repository."
-  thumbnail: /projects/django-template/settings-card.webp
+  caption: "Current interface, refreshed with AI help in January 2027. Captured on January 2, 2027 from a local run."
+  thumbnail: /projects/django-template/overview-card.webp
 media:
   - type: image
     approved: true
-    title: "The original display-settings interface"
+    title: "Overview page"
+    description: "The starting page explains what the starter gives you."
+    src: /projects/django-template/overview.webp
+    narrow:
+      src: /projects/django-template/overview-phone.webp
+      width: 780
+      height: 1240
+    alt: "Starter overview page with a heading, two links and a sample project card."
+    width: 1600
+    height: 1000
+    caption: "Current interface, refreshed with AI help in January 2027. Captured on January 2, 2027 from a local run."
+  - type: image
+    approved: true
+    title: "Example page"
+    description: "A working Django page, next to the view code behind it."
+    src: /projects/django-template/example.webp
+    narrow:
+      src: /projects/django-template/example-phone.webp
+      width: 780
+      height: 1240
+    alt: "Example page showing values sent by a Django view beside a short code sample."
+    width: 1600
+    height: 1000
+    caption: "Current interface, refreshed with AI help in January 2027. Captured on January 2, 2027 from a local run."
+  - type: image
+    approved: true
+    title: "Preferences page"
+    description: "Change the theme, font, text size or contrast and see the result beside it."
+    src: /projects/django-template/preferences.webp
+    narrow:
+      src: /projects/django-template/preferences-phone.webp
+      width: 780
+      height: 1240
+    alt: "Preferences page with four dropdowns on the left and a live text preview on the right."
+    width: 1600
+    height: 1000
+    caption: "Current interface, refreshed with AI help in January 2027. Captured on January 2, 2027 from a local run."
+  - type: image
+    approved: true
+    title: "Preferences in the dark theme"
+    description: "The same page after choosing Dark. The choice stays in the browser."
+    src: /projects/django-template/preferences-dark.webp
+    narrow:
+      src: /projects/django-template/preferences-dark-phone.webp
+      width: 780
+      height: 1240
+    alt: "The same preferences page shown in dark colors."
+    width: 1600
+    height: 1000
+    caption: "Current interface, refreshed with AI help in January 2027. Captured on January 2, 2027 from a local run."
+  - type: image
+    approved: true
+    title: "The original settings panel"
     description: "One panel groups the template's theme, font, text-size and contrast controls."
     src: /projects/django-template/settings.webp
     alt: "Django template page with its settings panel open, showing font type, contrast, font size and theme controls."
@@ -46,7 +98,7 @@ brief:
 
 ## Before I used AI coding tools
 
-I built the original starter before I used AI coding tools. The screenshot shows that original interface. It brings reusable page layouts and common display controls into one foundation for new Django websites.
+I built the original starter before I used AI coding tools. In January 2027 I refreshed its look with AI help. The last picture shows the original panel, and the others show the starter today. It brings reusable page layouts and common display controls into one foundation for new Django websites.
 
 ## Scope and implementation
 
@@ -58,7 +110,7 @@ The source shows rendering views and a structured template/static-asset layout. 
 
 ## Verification and limits
 
-Source and dependency metadata reviewed. The test module contains no implemented tests; accessibility behavior and production configuration were not exercised. On December 26, 2026 the template ran locally and its settings panel opened. No production-readiness claim is made.
+Source and dependency metadata reviewed. On January 2, 2027 the starter ran locally, its three pages opened, and its 4 Django tests and 4 JavaScript tests passed. Accessibility behavior and production configuration were not tested. No production-readiness claim is made.
 
 ## Source evidence
 
