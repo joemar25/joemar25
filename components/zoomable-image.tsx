@@ -32,6 +32,7 @@ export function ZoomableImage({
   const link = useRef<HTMLAnchorElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const frame = useRef<HTMLDivElement>(null);
+  const exit = useRef<HTMLButtonElement>(null);
   const closing = useRef(false);
 
   function animate(opening: boolean) {
@@ -63,6 +64,7 @@ export function ZoomableImage({
       },
       timing,
     );
+    exit.current!.animate({ opacity: opening ? [0, 1] : [1, 0] }, timing);
     return picture.animate(
       still
         ? { opacity: opening ? [0, 1] : [Number(now.opacity), 0] }
@@ -131,14 +133,21 @@ export function ZoomableImage({
         }}
         onClose={closed}
       >
-        <div ref={frame} className="lightbox-frame">
-          {large}
+        <div className="lightbox-stage">
+          <div ref={frame} className="lightbox-frame">
+            {large}
+          </div>
+          <button
+            ref={exit}
+            type="button"
+            className="lightbox-close"
+            aria-label="Close"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m6 6 12 12M18 6 6 18" />
+            </svg>
+          </button>
         </div>
-        <button type="button" className="lightbox-close" aria-label="Close">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="m6 6 12 12M18 6 6 18" />
-          </svg>
-        </button>
       </dialog>
     </>
   );

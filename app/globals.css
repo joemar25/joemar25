@@ -1264,9 +1264,14 @@ picture:has(> img[data-loading])::before {
   background: none;
 }
 /* As large as the screen allows, without changing the picture's shape. */
-.lightbox-frame {
-  width: min(96vw, 90dvh * var(--ratio));
+.lightbox-stage {
+  --room: min(90dvh, 100dvh - 112px);
+  position: relative;
+  width: min(96vw, var(--room) * var(--ratio));
   aspect-ratio: var(--ratio);
+}
+.lightbox-frame {
+  height: 100%;
   border-radius: 6px;
   background: var(--art-bg) 0 0 / 100% 100%;
   transform-origin: 0 0;
@@ -1279,14 +1284,15 @@ picture:has(> img[data-loading])::before {
   background: none;
 }
 @media (max-width: 600px) {
-  .lightbox-frame {
-    width: min(96vw, 90dvh * var(--narrow-ratio));
+  .lightbox-stage {
+    width: min(96vw, var(--room) * var(--narrow-ratio));
     aspect-ratio: var(--narrow-ratio);
   }
 }
+/* Just above the picture's corner, so it covers nothing. */
 .lightbox-close {
-  top: 12px;
-  right: 12px;
+  right: 0;
+  bottom: calc(100% + 6px);
   cursor: pointer;
 }
 .media-comparison {
