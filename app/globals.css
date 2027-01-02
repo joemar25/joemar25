@@ -1265,9 +1265,8 @@ picture:has(> img[data-loading])::before {
 }
 /* As large as the screen allows, without changing the picture's shape. */
 .lightbox-stage {
-  --room: min(90dvh, 100dvh - 112px);
   position: relative;
-  width: min(96vw, var(--room) * var(--ratio));
+  width: min(96vw, 90dvh * var(--ratio));
   aspect-ratio: var(--ratio);
 }
 .lightbox-frame {
@@ -1285,15 +1284,29 @@ picture:has(> img[data-loading])::before {
 }
 @media (max-width: 600px) {
   .lightbox-stage {
-    width: min(96vw, var(--room) * var(--narrow-ratio));
+    width: min(96vw, 90dvh * var(--narrow-ratio));
     aspect-ratio: var(--narrow-ratio);
   }
 }
-/* Just above the picture's corner, so it covers nothing. */
+/* A small dark circle that shows on any picture, inside a 44px tap area. */
 .lightbox-close {
-  right: 0;
-  bottom: calc(100% + 6px);
+  top: 2px;
+  right: 2px;
+  border: 0;
+  background: none;
+  color: white;
   cursor: pointer;
+}
+.lightbox-close svg {
+  width: 32px;
+  height: 32px;
+  padding: 7px;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 50%;
+  background: rgb(10 8 16 / 85%);
+}
+.lightbox-close:focus-visible {
+  outline-offset: -3px;
 }
 .media-comparison {
   display: grid;

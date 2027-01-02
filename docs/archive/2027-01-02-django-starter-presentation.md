@@ -30,7 +30,7 @@ Overview and example were captured from starter commit `eff86be`; preferences fr
 
 ## Picture viewer, all projects — January 2, 2027
 
-The owner asked to replace the full-size text link with an icon on the picture, and to open the picture large with animation. `components/zoomable-image.tsx` opens a native dialog; the picture grows from its place to 96% of the screen width or 90% of its height, whichever comes first, leaving room above for the close button. The owner found the button misplaced in the screen corner, so it now sits just above the picture's top-right edge. The trigger stays a link so grabbing a picture still scrolls the page and Ctrl-click still opens the file.
+The owner asked to replace the full-size text link with an icon on the picture, and to open the picture large with animation. `components/zoomable-image.tsx` opens a native dialog; the picture grows from its place to 96% of the screen width or 90% of its height, whichever comes first. After owner feedback on two earlier positions, the close button sits inside the picture's top-right corner, dark in both themes. The trigger stays a link so grabbing a picture still scrolls the page and Ctrl-click still opens the file.
 
 Design-critic pass in local Chrome (1920, 1440, 1280 and 390 px, both themes, reduced motion): open, Esc, close button, click to close, keyboard open, interrupted animation, focus return, no scrolling behind, grab-scroll from a picture, no sideways overflow and no console errors. Finding fixed: pale pictures blended into the light theme, so the backdrop is dark in both themes. Safari and Firefox were not tested.
 
