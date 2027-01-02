@@ -1,9 +1,9 @@
 ---
 title: Django Application Starter
 summary: >-
-  A Django template with reusable page structure and display-settings
-  interfaces.
-category: Reusable web foundation
+  A Django starter with reusable page layouts and a settings panel for
+  themes, fonts, text size and contrast.
+category: Built before I used AI coding tools
 classification: Proof of concept
 stack:
   - Python
@@ -20,8 +20,8 @@ published: true
 cover:
   type: image
   approved: true
-  title: "Display settings panel"
-  description: "Font, contrast, text size and theme controls included in the template."
+  title: "The original display-settings interface"
+  description: "One panel groups the template's theme, font, text-size and contrast controls."
   src: /projects/django-template/settings.webp
   alt: "Django template page with its settings panel open, showing font type, contrast, font size and theme controls."
   width: 1600
@@ -31,18 +31,22 @@ cover:
 media:
   - type: image
     approved: true
-    title: "Display settings panel"
-    description: "Font, contrast, text size and theme controls included in the template."
+    title: "The original display-settings interface"
+    description: "One panel groups the template's theme, font, text-size and contrast controls."
     src: /projects/django-template/settings.webp
     alt: "Django template page with its settings panel open, showing font type, contrast, font size and theme controls."
     width: 1600
     height: 1000
-    caption: "Captured on December 26, 2026 from a local run of the public repository."
+    caption: "The original interface, captured on December 26, 2026 from a local run of the public repository."
 brief:
-  purpose: "Skip the repeated setup when starting a new Django website."
-  approach: "Shared page layouts come with a settings panel for font, contrast, text size and theme."
-  outcome: "A reusable starter with display settings already built in."
+  purpose: "Start a Django website without rebuilding the same page structure and display controls."
+  approach: "Shared layouts and one settings panel bring theme, font, text-size and contrast controls together."
+  outcome: "A reusable foundation with display controls already in place."
 ---
+
+## Before I used AI coding tools
+
+I built the original starter before I used AI coding tools. The screenshot shows that original interface. It brings reusable page layouts and common display controls into one foundation for new Django websites.
 
 ## Scope and implementation
 
