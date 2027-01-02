@@ -39,7 +39,9 @@ export function ToolsDisclosure({
           </svg>
         </button>
       </div>
-      {preview}
+      <div className="tools-preview" inert={expanded} aria-hidden={expanded}>
+        <div className="tools-preview-content">{preview}</div>
+      </div>
       <div
         className="tools-panel"
         id={panelId}

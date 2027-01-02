@@ -12,6 +12,8 @@ Owner screenshot follow-up: the font chevron looked small and misaligned beside 
 
 Follow-up verification: `npm run lint`, `npm test` (82 passing), `npm run build`, `npm run typecheck`, `npm run docs:check`, `npx prettier --check components/tools-disclosure.tsx app/globals.css docs/BACKLOG.md` and `git diff --check` passed. The existing metadataBase and line-ending warnings remain. No disclosure logic or route changed; browser review remains the next PORT-010 action.
 
+Owner follow-up: the featured row repeated tools already shown in the open list. It now collapses and fades while the full list opens, using the same 360ms grid-height/240ms opacity transition, and returns on Show less. The hidden row is inert, hidden from assistive technology and its scroll is paused; reduced motion switches instantly. Source review completed; rendered desktop/mobile review pending (browser extension not connected).
+
 ## Verification — 2027-01-02
 
 - Inspected working tree, affected source/tests and recent profile commits, including `7a47095`.
